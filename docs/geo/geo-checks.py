@@ -115,6 +115,8 @@ def expected_urls():
         urls.add(path_to_url(f"{lang}/index.html"))
         for d in MAIN_EN[1:]:
             urls.add(path_to_url(f"{lang}/{d}index.html"))
+        for a in ANSWER_PAGES:
+            urls.add(path_to_url(f"{lang}/{a}"))
     return urls
 
 

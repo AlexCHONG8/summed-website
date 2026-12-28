@@ -1,0 +1,17 @@
+[PASS] T00 文件清单非空
+[PASS] T01 无假备案号占位符
+[PASS] T02 每个 footer-legal 都有 ICP 链接
+[PASS] T03 ICP 链接与号码格式正确
+[PASS] T03b footer-legal 页面数 = 43
+[PASS] T04 EN/RU 页脚含法律主体全称
+[PASS] T05 全站无台湾地址/域名残留
+[PASS] T06 全站无 Shanghai 公司地址表述
+[PASS] T07 CN 页脚保留中文版权行
+[PASS] T08 无错误中文主体名变体
+[PASS] T09 Organization JSON-LD 均带 legalName
+[PASS] T09b Organization 块数 = 18
+[PASS] T10 canonical 规范（无双斜杠/无 github.io/指向生产域）
+[PASS] T10b canonical 数量 > 0
+
+== ICP-CHECKS: ALL PASS (14 passed) ==
+GREEN_EXIT=0

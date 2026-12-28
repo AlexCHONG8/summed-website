@@ -60,6 +60,16 @@ exit=0
 - 未 push、未 merge（不 push main 红线）；AGENTS.md 未入库
 
 ## 遗留/超纲事项
-1. 派单写 'answers-checks → 16 PASS'：实测基线 16 项（含 A7/A7b），加 A15 后 17 项全 PASS——16 是加检查前的基数，非偏差
+1. 派单写 'answers-checks → 16 PASS'：实测基线 16 项（含 A7/A7b），加禁词检查后 17 项全 PASS——16 是加检查前的基数，非偏差
 2. cn 状态词沿用现站 '在研'（nav badge/hero badge），body 含 '研发中'；未统一改成'研发中'（现站全站口径一致性优先）
-3. DNS 生产切换本体待 Alex 按runbook 执行（agent 无凭据，红线）
+3. DNS 生产切换本体待 Alex 按 runbook 执行（agent 无凭据，红线）
+4. newsinfo 正文数量对账：旧 runbook/派单口径 24 条系对 sitemap 49 的误拆；复审机械对账 48 旧 URL=25 顶级+23 newsinfo（差额='/'）。交付报告按双口径并列
+5. （复审 minor#5，遗留）兄弟产品页跨产品卡 h3 仍为裸 'Dual Chamber'（products/{simject,esimject,multtipen,esyrpen}×3 语言，~L139/153）——合规（不挂 eSyrpen 品牌名、不在派单改法清单内），建议下次统一为 eSimDuo
+
+## 门④ 独立复审结论（plans/2026-12-29-esimduo-term-and-runbook-oss.review.md）
+- 结论：放行 PASS，0 blocker / 0 major / 5 minor
+- minor#1 已修：检查标签 A15→A16（answers-checks.py + 文档头），复跑 17 PASS exit 0
+- minor#2/#3 已修：runbook v2 P2/§5/§8 数量口径改为 144=48(25顶级+23 newsinfo)×3，§8 补 '差额=/' 对账
+- minor#4 已修：§3.2 '自动申请+续期' 断言撤下，并入 §7 U4 未验证表
+- minor#5 未修（记遗留第 5 条，超派单范围且合规）
+- 复审真实性证据：RED 用父提交复算 86 命中=86、时间线 RED 07:02→GREEN 07:08→commit 07:08 自洽；复审人未改树（唯一新增=review 报告）

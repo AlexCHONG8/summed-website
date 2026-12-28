@@ -19,7 +19,7 @@
   A12 关键数字逐页对照 EN（1,000/50,000/044730/Type III/8 N/0.75/0.5 等，按语言书写约定）
   A13 hub 页列全 6 个内容页入口
   A14 CN/RU 页 lang-switch 三语按钮互通且目标存在
-  A15 全站禁挂旧名（item 63，Alex 12-20 定）：双腔产品商品名=eSimDuo，
+  A16 全站禁挂旧名（item 63，Alex 12-20 定；复审后由 A15 改号去重）：双腔产品商品名=eSimDuo，
       "eSyrpen Dual" / "eSyrpen 双腔" / "eSyrpen двухкамерн" 全站 *.html 0 命中
       （大小写不敏感，口径同 grep -rni；eSyrpen 单独出现仅限可重复使用平台语境）
 """
@@ -446,7 +446,7 @@ def main():
         hits = [k for k in term_tokens if k.lower() in t.lower()]
         if hits:
             term_bad.append(f"{rel}:{hits}")
-    check("A15 site-wide banned legacy dual-chamber name absent (product = eSimDuo)",
+    check("A16 site-wide banned legacy dual-chamber name absent (product = eSimDuo)",
           not term_bad, "; ".join(term_bad[:5]))
 
     failed = [n for n, ok, _ in results if not ok]

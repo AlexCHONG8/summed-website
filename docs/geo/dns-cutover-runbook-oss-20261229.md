@@ -21,7 +21,7 @@
 | # | 检查 | 做法 | 通过标准 | 状态 |
 |---|---|---|---|---|
 | P1 | staging 门禁全绿 | `bash tools/gate-all.sh`（18+30+14 PASS）+ `python3 docs/geo/answers-checks.py`（16 PASS） | 全 PASS | □ |
-| P2 | stub 跳转层已上线 | `python3 docs/geo/redirect-checks.py` → ALL PASS；144 stub（48 旧顶级 URL + newsinfo）meta-refresh 落新页/`/news/` | 全 PASS | □ |
+| P2 | stub 跳转层已上线 | `python3 docs/geo/redirect-checks.py` → ALL PASS；144 stub = 48 条旧 URL（25 顶级 + 23 newsinfo）× 3 语言，meta-refresh 落新页/`/news/` | 全 PASS | □ |
 | P3 | **ICP 接入商 = 阿里云** | 登录阿里云 → 「ICP 备案」控制台（`beian.aliyun.com`）直接看本账号名下备案；或 beian.miit.gov.cn 信息查询 `浙ICP备2021012962号` → 主办单位「浙江森迈合创医疗科技有限公司」→ 看接入商列 | 接入商 = 阿里云（**未验证-需控制台确认**，见 §8） | □ |
 | P4 | 接入备案迁移（仅 P3 不过时） | 阿里云 ICP 控制台提交「新增接入备案」，把接入商变更为阿里云 | 管局审核通过（时限以控制台为准，**未验证**）。审核期间 CDN 加速域名可能无法绑定 → **阻断项，先做** | □ |
 | P5 | DNS 快照在手 | `/tmp/dns-backup-20261229.txt` + 本文 §5 表（2026-12-29 02:41 CST 权威 NS 实查） | 两处一致 | ✅ |
@@ -95,7 +95,7 @@ Bucket → **基础设置 → 静态页面**：
 
 ### 3.2 HTTPS 免费证书
 
-域名管理 → 该域名 → **HTTPS 配置 → 开启 → 免费证书**（阿里云 DigiCert 免费版，自动申请+续期）：
+域名管理 → 该域名 → **HTTPS 配置 → 开启 → 免费证书**（阿里云 DigiCert 免费版；「自动申请+续期」**未验证**，并入 §7 U4）：
 1. 选「免费证书」→ 确认申请（域名验证走阿里云内部，因为域名 DNS 也在阿里云）。
 2. 等证书状态「已生效」（通常几分钟到 1 小时；**时限未验证**）。
 3. 强制 HTTPS 跳转：开。
@@ -147,7 +147,7 @@ Bucket → **基础设置 → 静态页面**：
 bash docs/geo/dns-cutover-check.sh post      # 全绿才算切成功
 ```
 
-`post` 清单（脚本已固化）：`https://www.summed-medtech.com/` 200 且含 Anji 无 Shanghai；apex 301 → www；robots.txt 放行 OAI-SearchBot/PerplexityBot/Googlebot/Bingbot；sitemap ≥30 URL；48 旧顶级 URL + newsinfo 逐条命中 meta-refresh stub；FAQ 页 200；MX 仍 `mxbiz1.qq.com`；SPF 未动；TLS 有效。
+`post` 清单（脚本已固化）：`https://www.summed-medtech.com/` 200 且含 Anji 无 Shanghai；apex 301 → www；robots.txt 放行 OAI-SearchBot/PerplexityBot/Googlebot/Bingbot；sitemap ≥30 URL；48 条旧 URL（25 顶级 + 23 newsinfo）逐条命中 meta-refresh stub；FAQ 页 200；MX 仍 `mxbiz1.qq.com`；SPF 未动；TLS 有效。
 
 增量三项（脚本外，Hunter 手工）：
 1. **IndexNow**：站点根放 `indexnow-<KEY>.txt`（key 免费申请）→ `bash tools/indexnow-submit.sh` → 退出码 0（全 200/202）。
@@ -177,7 +177,7 @@ bash docs/geo/dns-cutover-check.sh post      # 全绿才算切成功
 | U1 | 浙ICP备2021012962号 **接入商是否阿里云**（旧站即阿里云智能站，大概率是；本机 MIIT 接口 500/403 查不了） | 不是 → 先走 P4 接入备案迁移，阻断内地 CDN | 阿里云 ICP 备案控制台 / beian.miit.gov.cn |
 | U2 | 万网控制台 `@`（apex）**CNAME 类型是否放行**（与 MX/SPF TXT 共存的权威侧行为） | 决定 §3.4 走 A 还是 B | 云解析控制台试保存一条 `@` CNAME |
 | U3 | 「显性 URL」转发返回 **301 还是 302** | 影响 SEO 信号 | 配完 `curl -sI https://summed-medtech.com/` 看 status |
-| U4 | CDN 免费证书申请入口/签发时限（现控制台版本措辞） | §3.2 时间预估 | CDN 域名 → HTTPS 配置 |
+| U4 | CDN 免费证书申请入口/签发时限/「自动申请+续期」行为（现控制台版本措辞） | §3.2 时间预估与续期预期 | CDN 域名 → HTTPS 配置 |
 | U5 | CDN「业务类型」枚举措辞（图片小文件/静态站点） | §3.1 填单 | CDN 添加域名页 |
 | U6 | OSS 静态页面开关的控制台字段名（默认首页/404/子目录首页分栏） | §2.2 填单 | Bucket → 基础设置 |
 | U7 | bucket 默认域名访问 html 强制下载（官方文档行为，未本机复验） | 自测路径选择 | OSS 控制台文件详情外链 |
@@ -185,7 +185,7 @@ bash docs/geo/dns-cutover-check.sh post      # 全绿才算切成功
 
 ## 8. 数据迁移边界（Alex 拍板第 4 条落档）
 
-- **旧新闻正文不迁移**：旧站 sitemap 实抓 49 条 = 25 顶级 + **24 条 `newsinfo/*.html` 正文页**（见旧 runbook §1）。正文页在现站**不再可达**——`newsinfo/*` 全部为 meta-refresh stub、统一落到 `/news/`（仓库 newsinfo stub 去重 23 个 id × 3 语言，`docs/geo/redirect-manifest.txt` 同口径）。**「正文丢失」已列入交付报告声明**；如未来要找回，唯一来源是旧站 CDN 源/互联网存档快照，另行立项。
+- **旧新闻正文不迁移**：旧站 sitemap 实抓 49 条 = 「/」+ 48 条旧 URL；48 = 25 顶级 + **23 条 `newsinfo/*.html` 正文页**（复审机械对账：redirect-manifest / redirect-map / dns-cutover-check.sh 三方一致；旧 runbook §1 写「24 条 newsinfo」是对 49 的误拆，差额即 `/` 本身）。正文页在现站**不再可达**——`newsinfo/*` 全部为 meta-refresh stub、统一落到 `/news/`（23 id × 3 语言 = 69 文件）。**「正文丢失」已列入交付报告声明**；如未来要找回，唯一来源是旧站 CDN 源/互联网存档快照，另行立项。
 - 跳转形态维持 **meta-refresh 软跳转**（Alex 拍板第 3 条）；CDN 边缘 301 本期不做，U3 的 apex URL 转发是唯一的服务端跳转点。
 
 ## 9. 切换后 24 小时清单（Hunter）

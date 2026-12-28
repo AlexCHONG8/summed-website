@@ -1,0 +1,23 @@
+[PASS] T00 文件清单非空
+[FAIL] T01 无假备案号占位符 — 残留: ['cn/404.html', 'cn/Contact/index.html', 'cn/about/index.html', 'cn/capabilities/index.html', 'cn/index.html']
+[FAIL] T02 每个 footer-legal 都有 ICP 链接 — 缺: ['404.html', 'Contact/index.html', 'about/index.html', 'answers/anji-plant-audit-quality-system/index.html', 'answers/disposable-vs-reusable-pen-injector/index.html']
+[PASS] T03 ICP 链接与号码格式正确
+[PASS] T03b footer-legal 页面数 = 43
+[FAIL] T04 EN/RU 页脚含法律主体全称 — 缺: ['404.html', 'Contact/index.html', 'about/index.html', 'answers/anji-plant-audit-quality-system/index.html', 'answers/disposable-vs-reusable-pen-injector/index.html']
+[PASS] T05 全站无台湾地址/域名残留
+[PASS] T06 全站无 Shanghai 公司地址表述
+[FAIL] T07 CN 页脚保留中文版权行 — 缺: ['cn/404.html', 'cn/Contact/index.html', 'cn/about/index.html', 'cn/capabilities/index.html', 'cn/index.html']
+[FAIL] T08 无错误中文主体名变体 — 残留: ["cn/404.html:['浙江森迈医疗科技有限公司']", "cn/Contact/index.html:['浙江森迈医疗科技有限公司']", "cn/about/index.html:['浙江森迈医疗科技有限公司']", "cn/capabilities/index.html:['浙江森迈医疗科技有限公司']", "cn/index.html:['浙江森迈医疗科技有限公司', '浙江森迈合创医疗有限公司']"]
+[FAIL] T09 Organization JSON-LD 均带 legalName — 缺: ['cn/index.html', 'cn/products/dual-chamber/index.html', 'cn/products/esimject/index.html', 'cn/products/esyrpen/index.html', 'cn/products/multtipen/index.html']
+[PASS] T09b Organization 块数 = 18
+[FAIL] T10 canonical 规范（无双斜杠/无 github.io/指向生产域） — 异常: ['answers/index.html:双斜杠 https://www.summed-medtech.com/answers//']
+[PASS] T10b canonical 数量 > 0
+
+== ICP-CHECKS: 7 FAILED (7 passed) ==
+RED_EXIT=1
+
+--- provenance ---
+RED reproduced on 2026-12-29 by checking out the pre-fix commit 09a1884 (parent of
+cb23eaf) into a throwaway worktree, copying the final docs/geo/icp-checks.py into it,
+and running it there. Same script, pre-fix tree. Result: 7 FAILED (exit 1).
+Not the original live RED capture — a reproduction of it.

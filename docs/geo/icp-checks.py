@@ -22,6 +22,8 @@ ROOT = Path(__file__).resolve().parents[2]
 ICP_NO = "浙ICP备2021012962号"
 ICP_LINK = "https://beian.miit.gov.cn/"
 LEGAL_EN = "Zhejiang Summed Medtech Co., Ltd."
+LEGAL_CN = "浙江森迈合创医疗科技有限公司"
+STALE_CN_VARIANTS = ["浙江森迈医疗科技有限公司", "浙江森迈合创医疗有限公司"]
 PLACEHOLDER = "浙ICP备XXXXXXXX"
 TAIWAN_TOKENS = ["Taoyuan", "Taiwan", "summed-tech.com.tw", "台湾", "桃園", "桃园"]
 FOOTER_MARK = 'class="footer-legal"'
@@ -108,9 +110,31 @@ def main():
         if not rel.startswith("cn/"):
             continue
         t = read(p)
-        if FOOTER_MARK in t and "浙江森迈医疗科技有限公司" not in t:
+        if FOOTER_MARK in t and LEGAL_CN not in t:
             cn_bad.append(rel)
     check("T07 CN 页脚保留中文版权行", not cn_bad, "缺: {}".format(cn_bad[:5]))
+
+    # T08 中文法律主体名全站唯一（不留漏「合创」/漏「科技」的变体）
+    stale = []
+    for rel, p in files:
+        t = read(p)
+        hits = [k for k in STALE_CN_VARIANTS if k in t]
+        if hits:
+            stale.append("{}:{}".format(rel, hits))
+    check("T08 无错误中文主体名变体", not stale, "残留: {}".format(stale[:5]))
+
+    # T09 Organization JSON-LD 带 legalName（AI 实体锚点）
+    org_no_legal, n_org = [], 0
+    for rel, p in files:
+        t = read(p)
+        for m in re.finditer(r'"@type":\s*"Organization"', t):
+            n_org += 1
+            seg = t[m.start(): m.start() + 600]
+            if '"legalName"' not in seg:
+                org_no_legal.append(rel)
+    check("T09 Organization JSON-LD 均带 legalName", not org_no_legal,
+          "缺: {}".format(sorted(set(org_no_legal))[:5]))
+    check("T09b Organization 块数 = 18", n_org == 18, "实际 {}".format(n_org))
 
     failed = [r for r in results if not r[1]]
     for name, ok, detail in results:

@@ -169,35 +169,66 @@ def c03_canonical(files):
 
 
 # ---------- C04 hreflang ----------
+def _alternates(html):
+    """取 <link rel="alternate" hreflang=… href=…>，属性顺序不敏感。"""
+    out = {}
+    for tag in re.findall(r"<link\b[^>]*>", html):
+        if not re.search(r"""rel=["']alternate["']""", tag):
+            continue
+        m = re.search(r"""hreflang=["']([^"']+)["']""", tag)
+        h = re.search(r"""href=["']([^"']+)["']""", tag)
+        if m and h:
+            out[m.group(1)] = h.group(1)
+    return out
+
+
+def _site_exists(local):
+    """站内相对路径是否存在（目录式 / 文件式 / 根）。"""
+    local = local.strip("/")
+    if not local:
+        local = "index.html"
+    cands = [ROOT / local, ROOT / f"{local}/index.html", ROOT / f"{local}index.html"]
+    return any(c.exists() for c in cands)
+
+
 def c04_hreflang(files):
     bad = []
     for rel in files:
-        if "404" in rel or rel.startswith("answers/"):
+        if "404" in rel:
             continue
-        alts = dict(re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"', read(rel)))
-        if set(alts) != {"en", "zh-CN", "ru"}:
-            bad.append(f"{rel} langs={sorted(alts)}")
-            continue
-        # 该页三语对应路径必须互指一致且文件存在
+        is_answer = rel.startswith(("answers/", "cn/answers/", "ru/answers/"))
         d = rel
         for pref in ("cn/", "ru/"):
             if rel.startswith(pref):
                 d = rel[len(pref):]
                 break
         expect = {"en": path_to_url(d), "zh-CN": path_to_url("cn/" + d), "ru": path_to_url("ru/" + d)}
+        # 答案页：只有三语版本全部落地后才强制三语互指（翻译做出来之前不误报；
+        # 翻译一旦落地，本检查自动收紧 —— 见 2026-12-29 CN/RU Answer Hub 变更）
+        if is_answer and not all(_site_exists(u.replace(DOMAIN + "/", "")) for u in expect.values()):
+            continue
+        alts = _alternates(read(rel))
+        if set(alts) != {"en", "zh-CN", "ru"}:
+            bad.append(f"{rel} langs={sorted(alts)}")
+            continue
         for lang, url in expect.items():
             if alts.get(lang) != url:
                 bad.append(f"{rel} {lang}={alts.get(lang)} expect={url}")
             local = url.replace(DOMAIN + "/", "").rstrip("/")
-            cands = [ROOT / local, ROOT / f"{local}/index.html", ROOT / f"{local}index.html"]
-            if not any(c.exists() for c in cands):
+            if not _site_exists(local):
                 bad.append(f"{rel} target missing: {local}")
     check("C04 EN/CN/RU hreflang trio reciprocal, production domain, targets exist",
           not bad, "; ".join(bad[:4]))
-    # answer 页不得指向不存在语言版本
-    bad2 = [rel for rel in files if rel.startswith("answers/")
-            and re.search(r'<link rel="alternate" hreflang="(zh-CN|ru)"', read(rel))]
-    check("C04 answer pages declare no broken zh/ru alternates", not bad2, str(bad2))
+    # 答案页声明的任何 alternate 都必须指向真实存在的文件（禁止指向未建的语言版本）
+    bad2 = []
+    for rel in files:
+        if not rel.startswith(("answers/", "cn/answers/", "ru/answers/")):
+            continue
+        for lang, url in _alternates(read(rel)).items():
+            local = url.replace(DOMAIN + "/", "").rstrip("/")
+            if not _site_exists(local):
+                bad2.append(f"{rel} {lang} -> {local} missing")
+    check("C04 answer pages declare no broken zh/ru alternates", not bad2, str(bad2[:4]))
 
 
 # ---------- C05 address 口径 ----------

@@ -136,6 +136,24 @@ def main():
           "缺: {}".format(sorted(set(org_no_legal))[:5]))
     check("T09b Organization 块数 = 18", n_org == 18, "实际 {}".format(n_org))
 
+    # T10 canonical 规范：无双斜杠、无 github.io 残留、指向生产域
+    canon_bad = []
+    n_canon = 0
+    for rel, p in files:
+        t = read(p)
+        for m in re.finditer(r'<link[^>]+rel="canonical"[^>]+href="([^"]+)"', t):
+            n_canon += 1
+            u = m.group(1)
+            if "//" in u[len("https://"):]:
+                canon_bad.append("{}:双斜杠 {}".format(rel, u))
+            elif "github.io" in u:
+                canon_bad.append("{}:github.io {}".format(rel, u))
+            elif not u.startswith("https://www.summed-medtech.com"):
+                canon_bad.append("{}:非生产域 {}".format(rel, u))
+    check("T10 canonical 规范（无双斜杠/无 github.io/指向生产域）", not canon_bad,
+          "异常: {}".format(canon_bad[:5]))
+    check("T10b canonical 数量 > 0", n_canon > 0, "实际 {}".format(n_canon))
+
     failed = [r for r in results if not r[1]]
     for name, ok, detail in results:
         print("[{}] {}".format("PASS" if ok else "FAIL", name) + ("" if ok else " — " + detail))

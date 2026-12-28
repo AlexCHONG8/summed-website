@@ -1,0 +1,20 @@
+{
+ "text": "Gemini 说\n\nSure. First, I'll need your permission to turn on the Gmail app.\n\nGmail\n获取个性化帮助和洞见，查询 Gmail、Google 文档、云端硬盘及其他 Workspace 应用中的信息。 了解详情\n在新窗口中打开\n不用了\n关联",
+ "links": [
+  "https://support.google.com/gemini?p=lm_pi_reconnect_apps"
+ ],
+ "pageLinks": [
+  "https://www.google.com.hk/intl/zh-CN/about/products",
+  "https://support.google.com/gemini?p=lm_pi_reconnect_apps"
+ ],
+ "rect": {
+  "x": 300,
+  "y": 188,
+  "w": 1158,
+  "h": 287
+ },
+ "query": "pen injector supplier contact email",
+ "engine": "gemini",
+ "n": 12,
+ "url": "https://gemini.google.com/app/5f62326740e4c001"
+}

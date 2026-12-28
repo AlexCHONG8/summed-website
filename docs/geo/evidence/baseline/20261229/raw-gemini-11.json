@@ -1,0 +1,17 @@
+{
+ "text": "Gemini 说\n\nA 50,000-unit commercial order sits right in the standard OEM/CDMO production tier for pen injectors, where 50,000–100,000 units is a common minimum order quantity (MOQ) for disposable platforms.\n   \ngo4WorldBusiness\n\nCommercial Scope & Pricing Realities\n\nDevice-Only vs. Full Combination: Standard OEM quotes usually cover the empty pen mechanism only—cartridges, pen needles, secondary cartons, labeling, and drug fill-finish are billed separately.\n   \nPeptide & Dual-Chamber Pens | REVAPEN\n\nIndicative Unit Economics: Public B2B listings for manual disposable OEM pens often cluster around $3–$4/unit (FOB) at 50k+ volume, though smart/electronic pens, custom tooling amortization, and ISO 13485 cleanroom assembly shift total landed cost sharply.\n   \ngo4WorldBusiness\n\nPackaging & Accessories: Custom cartons scale down with volume (for example, OEM guides show custom-logo boxes dropping from ~$3.00 at 100 units to ~$1.70 at 5,000+ units), and needle hubs must match ISO 11608-2 threads.\n   \nPeptide & Dual-Chamber Pens | REVAPEN\n\nVerification & Regulatory Gates\n\nStandards & DHF Alignment: Expect verification against ISO 11608 (dose accuracy, glide/break-loose force, ergonomics/human factors under EN ISO 62366-1), ISO 14971 risk files, and target-market submissions (FDA, EMA MDR 2017/745, NMPA eRPS).\n   \nShijiazhuang Xinfuda Medical Packaging Co., Ltd.\n\nPrimary Container Compatibility: Confirm plunger/septum friction, leachables, and dimensional tolerances across your exact cartridge or pre-filled syringe lots and supplier batches before locking a 50k release.\n\nLead Times & Batch Splits: Off-the-shelf platforms move fastest; custom color/label runs, mold qualification, and PQ/PV lot release can add months—Mordor Intelligence notes regulatory and ISO 11608 compliance can stretch new-line launches up to 18 months.\n   \nMordor Intelligence\n\nRFQ Checklist for 50,000 Units\n\nPlatform Type: Disposable multi-dose, fixed-dose, reusable, or smart/connected injector, plus dose increments and reservoir volume.\n\nSupply Boundaries: Unassembled sub-assemblies, finished empty pens, or CMO/CDMO cartridge assembly and serialization.\n\nQA & Release Terms: Required CoA/CoC packets, retention samples, cold-chain/Incoterms (EXW, FOB, CIF/DDP), and split-shipment schedule.\n\nHow would you like to narrow this RFQ?\nDisposable multi-dose pen injector RFQ checklist\nISO 11608 verification testing plan\nCDMO vs OEM pen assembly comparison",
+ "links": [],
+ "pageLinks": [
+  "https://www.google.com.hk/intl/zh-CN/about/products"
+ ],
+ "rect": {
+  "x": 300,
+  "y": 188,
+  "w": 1158,
+  "h": 1313
+ },
+ "query": "pen injector 50000 units commercial order",
+ "engine": "gemini",
+ "n": 11,
+ "url": "https://gemini.google.com/app/e6678e97ab4c76ed"
+}

@@ -1,0 +1,17 @@
+{
+ "text": "Gemini 说\n\nWeight-loss injection pens (primarily GLP-1 / GIP receptor agonists and related peptide therapies) are manufactured across two distinct tiers: originator/biosimilar pharmaceutical manufacturers (which own the drug and combination-product marketing authorizations) and device OEM/ODM & CDMO manufacturers (which supply pen injectors, auto-injectors, sub-assemblies, or contract assembly).\n\n1. Pharmaceutical / Drug-Product Manufacturers\n\nNovo Nordisk: Semaglutide (Wegovy, Ozempic) and liraglutide (Saxenda, Victoza) pens.\n   \nEveryDayMeds\n\nEli Lilly: Tirzepatide (Zepbound, Mounjaro) auto-injectors and multi-dose pens (e.g., KwikPen).\n   \nEveryDayMeds\n\nGMP Peptide / Biosimilar & Regional Suppliers: Various regional manufacturers supply GLP-1/GIP prefilled pens (such as semaglutide, liraglutide, or tirzepatide) with market-specific CTD/DMF/COPP dossiers depending on local registration status.\n   \nARTEMISINE Artemisine Medicines\n\n2. Device OEM/ODM & Combination-Product Manufacturers\n\nFor programs sourcing hardware, sub-assemblies, or contract manufacturing rather than finished branded drugs:\n\nGlobal MedTech / Drug-Delivery CDMOs: Examples include Phillips Medisize (cartridge-based pen platforms such as Envoi, DVT/clinical batch support, and FDA/EMA technical files), alongside other established global device players (e.g., Ypsomed, SHL Medical, Owen Mumford, Haselmeier—worth verifying current platform availability and IP freedom-to-operate).\n   \nPhillips Medisize\n\nAsia-Pacific OEM/ODM Pen & Sub-Assembly Suppliers: Companies such as Wanhai Medical, Wuxi NEST Biotechnology, Penacta, Enjosim Medical Technology, and Cinvige Medical Technology list disposable multi-dose pens, reusable cartridge pens, and/or auto-injector platforms designed around standard 1.5 mL–3 mL cartridges or pre-filled formats.\n   \nWanhai Medical\n\nKey Sourcing & Technical Checks\n\nArchitecture & Container Fit: Multi-dose cartridge pens (e.g., 3 mL with 0.01 mL increments) vs. fixed-dose disposable auto-injectors built around 1 mL long PFS geometries.\n   \nPenacta\n\nInterface & Lubricant Compatibility: Siliconization/break-loose/glide forces, elastomer extractables/leachables, and needle-shield interactions across specific syringe or cartridge vendors.\n   \nNEST Biotechnology Co., Ltd.\n\nRegulatory & Quality Scope: ISO 13485 certification, ISO 11608 / ISO 14971 / human-factors evidence, DMF/510(k)/MDR readiness, and clear delineation of DHF/change-control ownership between device and fill-finish partners.\n   \nPenacta\n\nIf you have a specific angle in mind—such as shortlisting OEM sub-assembly vendors for a target market, comparing multi-dose vs. auto-injector architectures, or checking regulatory pathways—share those constraints and I can narrow it down.",
+ "links": [],
+ "pageLinks": [
+  "https://www.google.com.hk/intl/zh-CN/about/products"
+ ],
+ "rect": {
+  "x": 300,
+  "y": 188,
+  "w": 1158,
+  "h": 1326
+ },
+ "query": "weight loss injection pen manufacturer",
+ "engine": "gemini",
+ "n": 15,
+ "url": "https://gemini.google.com/app/4c750135bc229e76"
+}

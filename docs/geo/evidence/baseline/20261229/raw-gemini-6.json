@@ -1,0 +1,17 @@
+{
+ "text": "Gemini 说\n\nWhen sourcing an auto-injector manufacturer with a US FDA Master File, it is important to note a key regulatory distinction:\n\nType III Drug Master Files (DMFs): Managed by CDER/CBER for container closure/packaging systems (often used by Asian and emerging device suppliers or primary container manufacturers).\n\nMaster Access Files (MAFs): Managed by CDRH for medical devices and device sub-assemblies used in drug-device combination products (commonly held by established global Tier-1 auto-injector OEMs).\n\nIn both cases, a pharmaceutical sponsor references the supplier's confidential technical, manufacturing, and validation documentation in an IND, NDA, BLA, or ANDA via a Letter of Authorization (LoA).\n\n1. Manufacturers with Active US FDA Type III DMFs for Auto-Injectors\n\nSeveral manufacturers hold active Type III DMFs explicitly listed under \"AUTOINJECTOR\" or \"AUTOINJECTOR ASSEMBLY\" on the FDA's public DMF registry:\n\nESC Medtech (Suzhou) Co., Ltd. (China)\n\nDMF #: 040816 (Type III – Subject: AUTOINJECTOR; Active, submitted Nov 2024)\n\nNotes: Also holds active Type III DMF 042838 for AUTO PEN INJECTOR.\n\nSuzhou Jingwei Medical Technology Co., Ltd. (China)\n\nDMF #: 041467 (Type III – Subject: AUTOINJECTOR; Active, submitted Mar 2025)\n\nJiangsu Enjosim Medical Technology Co., Ltd. (China)\n\nDMF #: 043516 (Type III – Subject: AUTO INJECTOR; Active, submitted Jan 2026)\n\nNotes: Also holds active Type III DMFs for disposable pen injectors (044654 and 043385).\n\nCinvige Medical Technology (Shandong) Co., Ltd. (China)\n\nDMF #: 044871 (Type III – Subject: AUTOINJECTOR ASSEMBLY; Active, submitted Sep 2026)\n\nEM-Tech Co., Ltd. (㈜이엠텍) (South Korea)\n\nDMF #: 041394 (Type III – Product: AI-1 AUTOINJECTOR)\n\n2. Major Global Tier-1 Auto-Injector OEMs (FDA MAF / DMF Holders)\n\nLarge global device CDMOs typically maintain CDRH Device Master Files (MAFs)—and Type III DMFs for primary container components (such as pre-fillable syringes)—rather than listing complete mechanical auto-injectors under CDER Type III DMFs. They routinely issue Letters of Authorization (LoAs) for US combination product submissions:\n\nSHL Medical (Switzerland / Global) – Flagship platforms include Molly® and DAI®.\n\nYpsomed AG (Switzerland) – Flagship platforms include YpsoMate® (1.0 mL and 2.",
+ "links": [],
+ "pageLinks": [
+  "https://www.google.com.hk/intl/zh-CN/about/products"
+ ],
+ "rect": {
+  "x": 300,
+  "y": 188,
+  "w": 1158,
+  "h": 1236
+ },
+ "query": "auto injector manufacturer with US DMF",
+ "engine": "gemini",
+ "n": 6,
+ "url": "https://gemini.google.com/app/01c93d8b758ec629"
+}

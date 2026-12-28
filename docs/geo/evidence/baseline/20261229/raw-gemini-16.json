@@ -1,0 +1,17 @@
+{
+ "text": "Gemini 说\n\nFor an epinephrine auto-injector (EAI) anaphylaxis combination product, \"DMF\" is usually split across three distinct regulatory/supply-chain layers rather than a single \"EAI DMF\":\n\n1. Drug Substance & Excipient DMFs (CDER Type II / Type IV)\n\nType II (API – Epinephrine): Covers drug substance synthesis, impurity/enantiomer (l-isomer) control, particle/stability data. Suppliers listed in commercial DMF/CEP directories include EUROAPI, Cambrex, Malladi Drugs & Pharmaceuticals, Moehs Ibérica, and Transo-Pharm (verify active U.S. DMF status and LOA willingness directly with each holder).\n   \nPharmaCompass.com\n\nType IV (Excipients / Antioxidants / Buffers): Buffers, tonicity agents, preservatives, and oxidation stabilizers (e.g., sodium metabisulfite/bisulfite).\n\n2. Primary Container Closure & Device Constituent Filings (Type III DMF / MAF)\n\nType III DMF (Packaging / Primary Container Closure): Covers pre-filled syringes (PFS) or cartridges, elastomeric plungers/needle shields, extractables/leachables, and siliconization/lubrication profiles.\n\nDevice Master Files (MAFs) / Type V DMFs: Auto-injector platforms and sub-assemblies (springs, drive mechanisms, needle shields, front/rear sub-assemblies) are typically supported via CDRH Master Files (MAFs) or Type V DMFs (or direct DHF/cross-reference in the NDA/ANDA/505(b)(2) module 3.2.R / 535), rather than relying solely on a generic Type III listing.\n\n3. Combination Product CDMOs & Finished EAI Suppliers\n\nDrug-device sponsors (NDA, 505(b)(2), ANDA) generally contract fill-finish + final assembly under 21 CFR 210/211 and ISO 13485 (e.g., specialized sterile/nitrogen-purged fill-finish and auto-injector assembly CDMOs such as MayMag Biologics), while keeping device design verification/validation (ISO 11608, ISO 14971, human factors/62366, through-clothing needle integrity) tied to the specific drug-constituent pairing.\n\nMayMag Biologics\nPractical Vetting Checklist for Sourcing\n\nConfirm filing type & LoA scope: Ask whether the vendor holds a Type II/III/V DMF or a CDRH MAF, and confirm they issue a Letter of Authorization (LoA) for your exact application type (ANDA vs. 505(b)(2) vs. NDA).\n\nCross-check FDA quarterly DMF lists: Pull the current FDA DMF list (active vs. inactive status, holder name, subject) and verify inspection/Form 483 history before locking suppliers.\n   \nFDA\n\nQ1/Q2 & oxidation controls: For generic/ANDA pathways, verify formulation sameness expectations (e.g., FDA PSG for epinephrine), dissolved-oxygen/light protection, and extractables/leachables with the exact syringe/elastomer lot.\n   \naccessdata.fda.gov - FDA\n\nCompatibility & siliconization: Confirm unlubricated/low-silicone or validated syringe-to-subassembly tolerances across multiple lots.\n\nIf you share your target pathway (ANDA vs. 505(b)(2)), region (US/EU/NMPA), or whether you need API, PFS/elastomer, or auto-injector sub-assembly sources, I can narrow the search criteria.",
+ "links": [],
+ "pageLinks": [
+  "https://www.google.com.hk/intl/zh-CN/about/products"
+ ],
+ "rect": {
+  "x": 300,
+  "y": 188,
+  "w": 1158,
+  "h": 1403
+ },
+ "query": "anaphylaxis EAI FDA DMF supplier",
+ "engine": "gemini",
+ "n": 16,
+ "url": "https://gemini.google.com/app/08bd4035da7e2f7f"
+}

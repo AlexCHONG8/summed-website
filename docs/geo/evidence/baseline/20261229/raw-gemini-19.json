@@ -1,0 +1,17 @@
+{
+ "text": "Gemini 说\n\nNo public FDA Drug Master File (DMF) record for 044730 associated with Summed Medtech (or Multtipen®) appears in current open search results.\n\nWhat Is Publicly Verified\n\nDevice: Multtipen® is listed by Summed Tech Co., Ltd. as a disposable, dose-adjustable multi-dose pen injector (dimensions listed as 155 mm × Ø19 mm).\n   \nCPHI Online\n\nDMF Visibility Limit: FDA Type III / Type V (or other non-public) DMF numbers, holder names, submission dates, and Letters of Authorization (LOAs) are generally not published in full on open web pages; FDA’s public DMF lists only cover select active/available lists (typically Type II or specific public extracts) rather than complete proprietary cross-references.\n\nHow to Confirm DMF 044730\n\nCross-reference verification: Ask the DMF holder/regulatory team for a redacted cover page or Letter of Authorization (LOA) referencing DMF 044730, exact holder entity name, and your applicant/NDA/BLA/ANDA number.\n\nFDA / eCTD checks: Confirm the DMF number and Type in your eCTD Module 1 DMF cross-reference table and verify completeness/status via official FDA communications or regulatory correspondence.\n\nEntity spelling check: Confirm whether the filing is under Summed Medtech, Summed Tech Co., Ltd., or a regional subsidiary/affiliate.",
+ "links": [],
+ "pageLinks": [
+  "https://www.google.com.hk/intl/zh-CN/about/products"
+ ],
+ "rect": {
+  "x": 300,
+  "y": 188,
+  "w": 1158,
+  "h": 673
+ },
+ "query": "Summed Medtech Multtipen DMF 044730",
+ "engine": "gemini",
+ "n": 19,
+ "url": "https://gemini.google.com/app/92cd40e373c126eb"
+}

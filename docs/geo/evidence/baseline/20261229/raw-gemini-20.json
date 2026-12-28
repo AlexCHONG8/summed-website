@@ -1,0 +1,17 @@
+{
+ "text": "Gemini 说\n\n浙江森迈合创医疗科技有限公司（Summed Medtech）是一家专注于药物递送装置（Drug Delivery Systems）研发、设计与制造的企业，产品线涵盖笔式注射器、自动注射器、注射辅助装置及智能电子给药系统。\n   \nCPHI Online\n\n核心笔式注射器与相关产品方向\n\n一次性多剂量笔式注射器（如 Multtipen™ 等平台）：\n面向慢病与代谢类制剂（如糖尿病/减重/GLP-1、生长激素、骨质疏松等场景），强调旋钮式剂量设定、剩余剂量提示、听觉/视觉反馈及外观/刻度/颜色定制。\n   \nCPHI Online\n+ 1\n\n笔式注射器组合件 / 包材协同：\n公开行业信息中提及一次性笔式注射器组合件及 CDE 登记相关信息（如 B20230000891 等，具体以最新药监登记与组合产品注册状态为准）。\n   \nCPHI Online\n+ 1\n\n自动注射器与电子化延展（如 Syrpen / e-Syrpen / e-Simject 等方向）：\n向两步式操作、隐针/防二次扎伤保护、蓝牙/数据记录等方向延伸。\n   \nCPHI Online\n+ 1\n\n研发与合规关注点（药械组合视角）\n\n若用于药企管线推进或 CDMO/OEM 评估，通常围绕以下维度核对：\n\n包材与接口兼容性：卡式瓶（如 3 mL Cartridge）或预灌封注射器（PFS）的尺寸公差、胶塞滑动/启动力（Breakloose & Glide Force）及无硅油/低硅油适配。\n   \nSummed Medtech\n\n人因与可用性（HFE）：剂量拨盘阻尼、剂量窗可读性、注射起止声光反馈、误操作防护（对应 IEC/EN 62366-1 思路）。\n   \n制药机械\n\n机械与环境验证：跌落、温湿度老化、剂量精度与重复性、针头护罩锁定力（对应 ISO 11608 系列及风险管理 ISO 14971）。\n   \n制药机械\n\n注册路径：国内 CDE 关联审评/组合器械资料、欧盟 MDR（2017/745）及 FDA 对应 Guidance 的设计历史文件（DHF）追溯。\n\n你目前是想了解某一款具体型号的参数/定制方案、做竞品对比，还是准备梳理关联审评与验证清单？",
+ "links": [],
+ "pageLinks": [
+  "https://www.google.com.hk/intl/zh-CN/about/products"
+ ],
+ "rect": {
+  "x": 300,
+  "y": 188,
+  "w": 1158,
+  "h": 859
+ },
+ "query": "森迈合创 笔式注射器",
+ "engine": "gemini",
+ "n": 20,
+ "url": "https://gemini.google.com/app/c803ab2e5f8d0a8b"
+}

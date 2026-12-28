@@ -1,5 +1,8 @@
 # 生产 DNS 切换 Runbook（summed-medtech.com → GitHub Pages）
 
+> ⚠️ **本方案已被 v2 取代**（item 67，Alex 2026-12-29 拍板：托管 = 阿里云 OSS+CDN，GitHub Pages 降级为 staging/源码托管）。
+> **现行版本：`docs/geo/dns-cutover-runbook-oss-20261229.md`**。本文件保留，作 GitHub Pages 路线历史方案 + 旧 DNS 记录快照（§2）与回滚参数（§5）参考。
+
 **状态：** 待执行 · **授权：** item 63 禁区节「公开/不可逆动作仅限 Alex 已批准范围：① 生产 DNS 切换」；Alex 2026-12-29「按这个走，安吉工厂」。
 **执行人：** 阿里云控制台操作需 Alex（本机无阿里云凭据：keychain / `~/.aliyun` / env 均为空，实测 `dns.console.aliyun.com` 停在登录页）。
 **前置条件（缺一不动 DNS）：**

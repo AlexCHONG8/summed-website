@@ -42,3 +42,30 @@
 - 不写 CRM 生产表。
 - 不改 stub 的 meta-refresh / canonical 目标（redirect-checks R13/R14 依赖）。
 - 不给 43 页补 `og:url` / `sameAs`（复审列为建议项，但那是新增功能、需独立评审，本轮不夹带）。
+- 不改 `~/Summed` 里 18 份历史商务文件（合同/报价/旧邮件草稿）里的中文主体名 —— 合同签约方名必须以营业执照为准，属 B11 待 Alex 拍板项，不在本轮单方面改。
+
+## 执行结果（2026-12-29 06:0x）
+
+| # | 状态 | 验收实测 |
+|---|---|---|
+| B1 | ✅ 已修 | `grep -rn '浙江森迈合创医疗有限公司' docs/geo/external/ plans/` → **0 命中**（`docs/geo/icp-checks.py:27` 的 `STALE_CN_VARIANTS` 禁用清单、`docs/geo/evidence/icp-checks-RED.txt` 历史 RED 证据、本文件自身除外） |
+| B2 | ✅ 已修 | 注入 `Our Shanghai base` 到 `about/index.html` → T06 红；`gate-all.sh` 现在跑三门：`ICP-CHECKS 17` + `GEO-CHECKS 30` + `REDIRECT-CHECKS 14` → `GATE-ALL: ALL PASS` |
+| B3 | ✅ 已修 | `class="footer-legal"` → `class="footer-legal footer-legal--answers"` 后，旧精确串命中 **0**、新正则命中 **1**；再删掉 ICP 锚点 → T02/T03b/T03c 同时红（锚点 42 vs 页脚页数 43） |
+| B4 | ✅ 已修 | T03b = 「每页恰 1 个 ICP 锚点」；T03c = 「全站锚点数 == footer-legal 页数」；T09b = 「有 Organization 块 + Brand 块不带 legalName」（真 JSON 解析，非正则窗口） |
+| B5 | ✅ 已修 | `grep -n CN_COPY tools/fix-icp.py` → **0 命中**；`python3 tools/fix-icp.py` → `changed 0 file(s)`（幂等） |
+| B6 | ✅ 已修 | `grep -n '浙ICP备X' AGENTS.md` → **0 命中**（`AGENTS.md` 不入库，已手动同步各 worktree） |
+| B7 | ✅ 已修 | `grep -c canonical 404.html ru/404.html cn/404.html` → 各 1；`grep -c noindex` → 各 1；新增 T10c/T10d 两道门把 404 页纳入检查 |
+| B8 | ✅ 已修 | `grep -rn 'github.io' README.md` → **0 命中**（改为指路句，指向 runbook） |
+| B9 | ✅ 已修 | 144 个 stub 全部带法律主体全称 + ICP 锚点（按 manifest 逐个核，含 3 个 git-index-only 大小写冲突页）：**缺 ICP: 0**；全站 on-disk 184 页 = footer-legal 184 页 = ICP 锚点 184 个 |
+| B10 | ✅ 已修 | `grep -n 森迈合创 ~/Documents/Craft/shared-harness/memory/CORE.md` → 带「科技」；`sync-shared.py` → 5 个 harness 副本 `OK(已一致)` |
+| B11 | ⏳ 待 Alex | 见 item 67 决策卡（备案号后缀 / 营业执照中文全称 / 桃园办公室性质） |
+
+## 本轮门禁改动的负例证据（证明新检查有牙齿，不是空跑）
+
+| 注入的缺陷 | 期望 | 实测 |
+|---|---|---|
+| `about/index.html` 注入 `Our Shanghai base` | T06 红 | `[FAIL] T06 … 残留: ["about/index.html:['Shanghai']"]` |
+| `cn/about/index.html` 页脚 class 加修饰 `--answers` | 旧实现漏检、新实现命中 | 旧精确串 **0** 命中 / 新正则 **1** 命中 |
+| 同上页删掉 ICP 锚点 | T02 + T03b + T03c 红 | 3 条全红（`锚点 42 vs 页脚页数 43`） |
+
+三处负例全部还原后 `gate-all.sh` → `ALL PASS`。

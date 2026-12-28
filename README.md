@@ -2,7 +2,10 @@
 
 Redesign of www.summed-medtech.com. Static HTML/CSS/vanilla JS, no build step.
 
-**Staging (GitHub Pages):** https://alexchong8.github.io/summed-website/
+**Staging:** GitHub Pages 默认域名（当前 owner 账号下的 Pages 站点；地址见 `docs/geo/dns-cutover-runbook-20261229.md`）。
+
+> 站址口径：全站 canonical 一律 `https://www.summed-medtech.com`；Pages 默认域名只作 staging，
+> 不写进页面、不写进提交资料——同一内容两个可达域面对 SEO 和 AI 抓取都是负资产（`docs/geo/icp-checks.py` T10 卡这一条）。
 
 ## Structure
 
@@ -13,6 +16,7 @@ Redesign of www.summed-medtech.com. Static HTML/CSS/vanilla JS, no build step.
 - `assets/` — css/js/img
 - `tools/check_site.py` — page gate (overflow/overlap/images/viewport ladder/content policy)
 - `tools/gate-all.sh` — run gate over every page
+- `docs/geo/` — GEO/实体/备案门禁与证据（`gate-all.sh` 一次跑 geo-checks + icp-checks + redirect-checks）
 
 ## Development
 

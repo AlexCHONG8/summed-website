@@ -114,9 +114,9 @@ $ diff <(payload legal name) <(company-info.md Company Name (EN))
 > Zhejiang Summed Medtech CO., Ltd. |
 差异：`Co.,` vs `CO.,`（大小写）。提交件用常规写法 `Co., Ltd.`，请 Alex 确认营业执照英文拼写后统一。
 
-另：CN 法定名 company-info.md 写「浙江森迈合创医疗科技有限公司」，官网 JSON-LD alternateName 与 me.md 写「浙江森迈合创医疗有限公司」——**后缀不一致（科技 vs 无科技）**。
+另：CN 法定名 —— company-info.md 与官网 JSON-LD 现已**同口径**为「浙江森迈合创医疗科技有限公司」。
 
-**2026-12-29 更新（commit `b9ead86`）**：官网全站中文法律主体名已统一为「浙江森迈合创医疗科技有限公司」（含 Organization JSON-LD `legalName`），本包三个字段（L12 / L57 / 本段）已同步改成带「科技」的口径。**待 Alex 确认的唯一项**：以营业执照为准 —— 若执照上无「科技」二字，回改本包与官网全站。
+**2026-12-29 更新（commit `b9ead86`）**：官网全站中文法律主体名已统一为「浙江森迈合创医疗科技有限公司」（含 Organization JSON-LD `legalName`），本包三个字段（L12 / L57 / 本段）已同步改成带「科技」的口径。共享记忆真源 `~/Documents/Craft/shared-harness/memory/CORE.md:13` 同日同步（原先漏「科技」）。**待 Alex 确认的唯一项**：以营业执照为准 —— 若执照上无「科技」二字，回改本包、官网全站与共享记忆。
 ```
 
 官网口径出处（2026-12-29 grep 证据）：

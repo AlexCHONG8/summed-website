@@ -31,6 +31,13 @@ BD_MAIL = "bd@summed-medtech.com"
 EN_ADDR = ("Room 201, 2nd Floor, Building 1, No. 1387, East Section of Sunshine Avenue, "
            "Dipu Street, Anji County, Huzhou City, Zhejiang Province, China")
 CN_ADDR = "浙江省湖州市安吉县递铺街道阳光大道东段1387号"
+# 法律主体 + 备案：stub 页也带，避免爬虫落到旧 URL 时只读到无消歧短名。
+# 2026-12-29：原 stub 页脚只有 '© 2026 Summed Medtech. All rights reserved.'，
+# 无法律主体全称、无 ICP 锚点 → AI 引擎不执行 JS 而抓 stub 时拿不到实体锚点。
+LEGAL_EN = "Zhejiang Summed Medtech Co., Ltd."
+LEGAL_CN = "浙江森迈合创医疗科技有限公司"
+ICP_NO = "浙ICP备2021012962号"
+ICP_LINK = "https://beian.miit.gov.cn/"
 
 # ---- 映射真源 ------------------------------------------------------------
 # (旧路径[无前导斜杠, 大写照抄], 新目标[根相对], 旧站 title[Alex 实测], 类型注释)
@@ -107,6 +114,7 @@ COPY = {
         "moved_a": "automatically.",
         "cont": "If you are not redirected within a few seconds, use the links below.",
         "foot": "Injection devices, engineered for your molecule.",
+        "copy": "© 2026 {} All rights reserved.".format(LEGAL_EN),
     },
     "cn/": {
         "lang": "zh-CN", "addr": CN_ADDR, "lp": "cn/",
@@ -115,6 +123,7 @@ COPY = {
         "moved_a": "。",
         "cont": "如数秒后仍未跳转，请通过下方链接继续访问，或直接访问产品与新闻板块获取最新内容。",
         "foot": "为您的分子而生的注射装置。",
+        "copy": "© 2026 {} 版权所有".format(LEGAL_CN),
     },
     "ru/": {
         "lang": "ru", "addr": EN_ADDR, "lp": "ru/",
@@ -123,6 +132,7 @@ COPY = {
         "moved_a": "автоматически.",
         "cont": "Если переадресация не сработала за несколько секунд, продолжите по ссылкам ниже.",
         "foot": "Инъекционные устройства, созданные под вашу молекулу.",
+        "copy": "© 2026 {} Все права защищены.".format(LEGAL_EN),
     },
 }
 
@@ -177,7 +187,7 @@ def stub_html(old, target, lang=""):
 <p><a href="mailto:{BD_MAIL}">{BD_MAIL}</a></p>
 <hr>
 </main>
-<footer><p>{c["foot"]}</p><p>© 2026 Summed Medtech. All rights reserved.</p></footer>
+<footer><p>{c["foot"]}</p><div class="footer-legal"><span>{c["copy"]}</span> <a href="{ICP_LINK}" rel="noopener" target="_blank">{ICP_NO}</a></div></footer>
 </div>
 </body>
 </html>

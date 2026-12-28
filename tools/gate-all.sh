@@ -1,5 +1,5 @@
 #!/bin/bash
-# gate-all.sh — run check_site.py over every HTML page; exit 1 on any failure
+# gate-all.sh — run check_site.py over every HTML page + the four static checkers; exit 1 on any failure
 cd "$(dirname "$0")/.."
 fail=0
 # geo-redirects: 静态跳转 stub 页按清单跳过（meta 0s 跳走会让 check_site 判 EMPTY）。
@@ -15,7 +15,26 @@ while IFS= read -r f; do
   echo "== $f"
   /usr/bin/python3 tools/check_site.py "$f" | tail -1 | grep -q "ALL PASS" || { echo "GATE FAILED: $f"; fail=1; }
 done < <(find . -name "*.html" -not -path "./.superpowers/*" -not -path "./tools/fixtures/*" | sort)
-# geo-icp: 备案号 / 法律主体消歧断言（防占位符回流、防台湾地址混入）
-python3 docs/geo/icp-checks.py | tail -1 | grep -q "ALL PASS" || { echo "GATE FAILED: icp-checks"; fail=1; }
+
+# ---- 四道静态门（2026-12-29 复审后补齐）----
+# 此前只有 icp-checks 接入 gate-all，geo-checks / redirect-checks 从未跑过 →
+# 「上海时期表述」「canonical 双斜杠」「死链」「sitemap 覆盖」全部逃逸出唯一入口。
+# 现在四门全接：任何一道红 → GATE-ALL: FAILED → 退出码 1。
+run_gate () {
+  local script="$1" label="$2"
+  local out
+  out="$(/usr/bin/python3 "$script" 2>&1)"
+  local rc=$?
+  echo "$out" | tail -1
+  if [ $rc -ne 0 ] || ! echo "$out" | tail -1 | grep -q "ALL PASS"; then
+    echo "GATE FAILED: $label"
+    echo "$out" | grep "^\[FAIL\]" | head -8
+    fail=1
+  fi
+}
+run_gate docs/geo/icp-checks.py     icp-checks      # 备案号 / 法律主体消歧 / 台湾·上海残留
+run_gate docs/geo/geo-checks.py     geo-checks      # canonical / hreflang / sitemap / 禁词 / Answer Hub
+run_gate docs/geo/redirect-checks.py redirect-checks # 144 跳转 stub 的大小写与清单一致性
+
 [ "$fail" -eq 0 ] && echo "GATE-ALL: ALL PASS" || echo "GATE-ALL: FAILED"
 exit $fail

@@ -13,6 +13,7 @@
 
 用法： python3 docs/geo/icp-checks.py   （退出码 0 = 全过）
 """
+import json
 import re
 import sys
 from pathlib import Path
@@ -26,7 +27,17 @@ LEGAL_CN = "浙江森迈合创医疗科技有限公司"
 STALE_CN_VARIANTS = ["浙江森迈医疗科技有限公司", "浙江森迈合创医疗有限公司"]
 PLACEHOLDER = "浙ICP备XXXXXXXX"
 TAIWAN_TOKENS = ["Taoyuan", "Taiwan", "summed-tech.com.tw", "台湾", "桃園", "桃园"]
-FOOTER_MARK = 'class="footer-legal"'
+# 页脚主体块：class 里带 footer-legal 即可（允许 footer-legal--answers 等修饰 class）。
+# 2026-12-29：原实现用精确串 'class="footer-legal"'，CN/RU Answer Hub 的
+# 'class="footer-legal footer-legal--answers"' 全部静默漏检 → 21 个新页的
+# ICP 锚点 / 主体名 / 版权行一个都不验。改为正则匹配 class 列表。
+FOOTER_MARK_RE = re.compile(r'class="[^"]*\bfooter-legal\b[^"]*"')
+# 上海时期表述：站点级禁词（与 geo-checks C05 同口径）。
+# 2026-12-29：原实现只在 ±120 字符内出现 Changning/Tianshan 时才判红，
+# 裸写 "Our Shanghai base" 逃逸 → 改为命中任一 token 即判红。
+SHANGHAI_TOKENS = ["Shanghai", "上海", "Шанха", "Changning", "Tianshan",
+                   "长宁", "思创大厦", "台北", "台北市"]
+
 
 results = []
 
@@ -39,7 +50,7 @@ def html_files():
     out = []
     for p in sorted(ROOT.rglob("*.html")):
         rel = p.relative_to(ROOT).as_posix()
-        if rel.startswith(("docs/", "plans/")):
+        if rel.startswith(("docs/", "plans/", "tools/")):
             continue
         out.append((rel, p))
     return out
@@ -47,6 +58,40 @@ def html_files():
 
 def read(p):
     return p.read_text(encoding="utf-8", errors="replace")
+
+
+def is_404_page(rel):
+    """真正的 404 页面。
+
+    不能用 `'404' in rel` —— newsinfo/11440447.html 这类旧新闻 ID 里含 '404'
+    但它是跳转 stub，不是 404 页。只认 basename 恰为 404.html。
+    """
+    return rel.rsplit("/", 1)[-1] == "404.html"
+
+
+def ld_nodes(html):
+    """解析所有 ld+json 块，返回节点列表（递归展开 @graph）。"""
+    out = []
+    for m in re.findall(r'<script type="application/ld\+json">\s*(.*?)\s*</script>', html, re.S):
+        try:
+            blk = json.loads(m)
+        except json.JSONDecodeError:
+            continue
+        out.extend(blk.get("@graph", [blk]) if isinstance(blk, dict) else [blk])
+    return out
+
+
+def _walk(node):
+    """深度优先遍历 JSON-LD 节点树（含嵌套的 brand 等对象）。"""
+    if isinstance(node, dict):
+        yield node
+        for v in node.values():
+            for x in _walk(v):
+                yield x
+    elif isinstance(node, list):
+        for v in node:
+            for x in _walk(v):
+                yield x
 
 
 def main():
@@ -58,28 +103,37 @@ def main():
     check("T01 无假备案号占位符", not bad, "残留: {}".format(bad[:5]))
 
     # T02 / T03 页脚 ICP
-    missing, wrong, n_footer = [], [], 0
+    missing, wrong, n_footer, multi_anchor = [], [], 0, []
     icp_re = re.compile(
         r'<a[^>]+href="' + re.escape(ICP_LINK) + r'"[^>]*>\s*' + re.escape(ICP_NO)
     )
     for rel, p in files:
         t = read(p)
-        if FOOTER_MARK not in t:
+        if not FOOTER_MARK_RE.search(t):
             continue
         n_footer += 1
         if ICP_LINK not in t or ICP_NO not in t:
             missing.append(rel)
         elif not icp_re.search(t):
             wrong.append(rel)
+        if t.count(ICP_LINK) != 1:
+            multi_anchor.append("{}:{} 处 ICP 锚点".format(rel, t.count(ICP_LINK)))
     check("T02 每个 footer-legal 都有 ICP 链接", not missing, "缺: {}".format(missing[:5]))
     check("T03 ICP 链接与号码格式正确", not wrong, "格式错: {}".format(wrong[:5]))
-    check("T03b footer-legal 页面数 = 43", n_footer == 43, "实际 {}".format(n_footer))
+    # T03b 不写死页数：任何新增页都会合法地推高计数，写死等于给后来人埋雷。
+    # 改为断言「每个 footer-legal 页恰有 1 个 ICP 锚点」+「全站 ICP 锚点数 == footer-legal 页数」。
+    check("T03b 每个 footer-legal 页恰有 1 个 ICP 锚点", not multi_anchor,
+          "异常: {}".format(multi_anchor[:4]))
+    n_anchor_total = sum(read(p).count(ICP_LINK) for _rel, p in files)
+    check("T03c 全站 ICP 锚点总数 == footer-legal 页数（无游离锚点）",
+          n_anchor_total == n_footer,
+          "锚点 {} vs 页脚页数 {}".format(n_anchor_total, n_footer))
 
     # T04 EN/RU 法律主体全称
     no_legal = []
     for rel, p in files:
         t = read(p)
-        if FOOTER_MARK not in t or rel.startswith("cn/"):
+        if not FOOTER_MARK_RE.search(t) or rel.startswith("cn/"):
             continue
         if LEGAL_EN not in t:
             no_legal.append(rel)
@@ -94,15 +148,14 @@ def main():
             tw.append("{}:{}".format(rel, hits))
     check("T05 全站无台湾地址/域名残留", not tw, "残留: {}".format(tw[:5]))
 
-    # T06 Shanghai 表述
+    # T06 上海时期表述：站点级禁词，命中任一 token 即判红（不再依赖邻近词）
     sh = []
     for rel, p in files:
         t = read(p)
-        for m in re.finditer(r"Shanghai", t):
-            seg = t[max(0, m.start() - 120): m.start() + 120]
-            if "Changning" in seg or "Tianshan" in seg:
-                sh.append("{}:{}".format(rel, seg[:80]))
-    check("T06 全站无 Shanghai 公司地址表述", not sh, "残留: {}".format(sh[:5]))
+        hits = [k for k in SHANGHAI_TOKENS if k.lower() in t.lower()]
+        if hits:
+            sh.append("{}:{}".format(rel, hits))
+    check("T06 全站无 Shanghai/上海时期表述（站点级禁词）", not sh, "残留: {}".format(sh[:5]))
 
     # T07 CN 版权行
     cn_bad = []
@@ -110,7 +163,7 @@ def main():
         if not rel.startswith("cn/"):
             continue
         t = read(p)
-        if FOOTER_MARK in t and LEGAL_CN not in t:
+        if FOOTER_MARK_RE.search(t) and LEGAL_CN not in t:
             cn_bad.append(rel)
     check("T07 CN 页脚保留中文版权行", not cn_bad, "缺: {}".format(cn_bad[:5]))
 
@@ -125,16 +178,28 @@ def main():
 
     # T09 Organization JSON-LD 带 legalName（AI 实体锚点）
     org_no_legal, n_org = [], 0
+    brand_with_legal = []
     for rel, p in files:
         t = read(p)
-        for m in re.finditer(r'"@type":\s*"Organization"', t):
-            n_org += 1
-            seg = t[m.start(): m.start() + 600]
-            if '"legalName"' not in seg:
-                org_no_legal.append(rel)
+        # 用真 JSON 解析，不用正则窗口 —— 正则会跨节点串味
+        # （例如 Product.brand 的 Brand 节点后面 600 字符内出现 Organization 的 legalName，
+        #   就会把 Brand 误判成「带了 legalName」）。
+        for node in ld_nodes(t):
+            ty = node.get("@type")
+            tys = ty if isinstance(ty, list) else [ty]
+            if "Organization" in tys:
+                n_org += 1
+                if "legalName" not in node:
+                    org_no_legal.append(rel)
+            if "Brand" in tys and "legalName" in node:
+                brand_with_legal.append(rel)
     check("T09 Organization JSON-LD 均带 legalName", not org_no_legal,
           "缺: {}".format(sorted(set(org_no_legal))[:5]))
-    check("T09b Organization 块数 = 18", n_org == 18, "实际 {}".format(n_org))
+    # T09b 不写死块数（加页会合法推高计数）。改为断言「存在 Organization 块」，
+    # 并加一条反向断言：Brand 块不得带 legalName（schema.org 的 Brand 没有 legalName 属性）。
+    check("T09b 存在 Organization 块且 Brand 块不带 legalName",
+          n_org > 0 and not brand_with_legal,
+          "org={} brand误带={}".format(n_org, sorted(set(brand_with_legal))[:4]))
 
     # T10 canonical 规范：无双斜杠、无 github.io 残留、指向生产域
     canon_bad = []
@@ -153,6 +218,28 @@ def main():
     check("T10 canonical 规范（无双斜杠/无 github.io/指向生产域）", not canon_bad,
           "异常: {}".format(canon_bad[:5]))
     check("T10b canonical 数量 > 0", n_canon > 0, "实际 {}".format(n_canon))
+    # T10c 404 页也必须有 canonical 且指向生产域 404 路径。
+    # 旧实现：geo-checks C03 显式跳过 404、T10b 只查总数 → 404 页对两道门都是隐形，
+    # 既可以没有 canonical，也可以挂非生产域。这里补上。
+    bad404 = []
+    for rel, p in files:
+        if not is_404_page(rel):
+            continue
+        t = read(p)
+        cs = re.findall(r'<link[^>]+rel="canonical"[^>]+href="([^"]+)"', t)
+        if len(cs) != 1:
+            bad404.append("{}: canonical 数={}".format(rel, len(cs)))
+        elif not cs[0].startswith("https://www.summed-medtech.com"):
+            bad404.append("{}: 非生产域 {}".format(rel, cs[0]))
+    check("T10c 404 页有 canonical 且指向生产域", not bad404, "异常: {}".format(bad404[:4]))
+    # T10d 404 页必须 noindex（否则软 404 会被索引）
+    bad404i = []
+    for rel, p in files:
+        if not is_404_page(rel):
+            continue
+        if "noindex" not in read(p):
+            bad404i.append(rel)
+    check("T10d 404 页带 robots noindex", not bad404i, "缺: {}".format(bad404i[:4]))
 
     failed = [r for r in results if not r[1]]
     for name, ok, detail in results:

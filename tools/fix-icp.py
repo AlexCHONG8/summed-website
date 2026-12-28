@@ -22,9 +22,11 @@ ICP_LINK = "https://beian.miit.gov.cn/"
 ICP_ANCHOR = '<a href="{}" rel="noopener" target="_blank">{}</a>'.format(ICP_LINK, ICP_NO)
 PLACEHOLDER = "浙ICP备XXXXXXXX号-1"
 LEGAL_EN = "Zhejiang Summed Medtech Co., Ltd."
-FOOTER_MARK = 'class="footer-legal"'
+LEGAL_CN = "浙江森迈合创医疗科技有限公司"
+# class 列表里带 footer-legal 即可（允许 footer-legal--answers 等修饰 class）。
+# 用精确串 'class="footer-legal"' 会静默漏掉带修饰 class 的页 → 2026-12-29 已修。
+FOOTER_MARK_RE = re.compile(r'class="[^"]*\bfooter-legal\b[^"]*"')
 
-CN_COPY = "© 2026 浙江森迈医疗科技有限公司 版权所有"
 EN_COPY_OLD = "© 2026 Summed Medtech. All rights reserved."
 EN_COPY_NEW = "© 2026 {} All rights reserved.".format(LEGAL_EN)
 RU_COPY_OLD = "© 2026 Summed Medtech. Все права защищены."
@@ -38,7 +40,7 @@ def target_files():
         if rel.startswith(("docs/", "plans/")):
             continue
         t = p.read_text(encoding="utf-8", errors="replace")
-        if FOOTER_MARK in t:
+        if FOOTER_MARK_RE.search(t):
             out.append((rel, p, t))
     return out
 

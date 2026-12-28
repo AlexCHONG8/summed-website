@@ -29,5 +29,6 @@ geo-checks @ /Users/alexm5/orca/workspaces/09_Website/geo-week1 — 43 html file
 [PASS] C10 answer pages: question H1 + 40-80 word answer + links + author/date
 [PASS] C10 MOQ/DMF/lead-time page carries approved figures (1,000 / 50,000 / 044730 / 4-6 weeks)
 [PASS] C11 answers hub linked from every page (nav/footer)
+[PASS] C11 answers links resolve to existing files (no dead hrefs)
 
-== GEO-CHECKS: ALL PASS (29 passed) ==
+== GEO-CHECKS: ALL PASS (30 passed) ==

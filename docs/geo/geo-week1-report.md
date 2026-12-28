@@ -23,11 +23,11 @@ Week 0–1 六项交付全部落地，三道闸全绿，已推 staging。**站�
 
 | 闸门 | 命令 | 结果 | 证据文件 |
 |---|---|---|---|
-| GEO 检查器 | `python3 docs/geo/geo-checks.py` | exit 0，`== GEO-CHECKS: ALL PASS (29 passed) ==` | `docs/geo/evidence/geo-checks-GREEN.txt` |
+| GEO 检查器 | `python3 docs/geo/geo-checks.py` | exit 0，`== GEO-CHECKS: ALL PASS (30 passed) ==` | `docs/geo/evidence/geo-checks-GREEN.txt` |
 | 全站渲染闸（5 视口/页） | `bash tools/gate-all.sh` | exit 0，`GATE-ALL: ALL PASS` | `docs/geo/evidence/gate-all-GREEN.txt` |
 | 设计闸 Impeccable | `bash tools/design-check.sh` | exit 0 | `docs/geo/evidence/design-check-GREEN.txt` · 例外理由见 `.impeccable/config.json` |
 
-修复记录（RED→GREEN 过程中真实发现）：
+修复记录（RED→GREEN 过程中真实发现 + Gate④ 独立复审轮）：
 1. 12-FAQ 页曾含可见 "NDA" 与 "cartridge-based" —— 已改为 "mutual confidentiality agreement" 与 "3 mL containers"（检查器 C08 拦截，答案页生成后复跑发现）。
 2. 4 列平台表在 390px 视口溢出（scrollWidth 442/457）—— `site.css` 增加 ≤640px 表格紧凑规则后 `GATE-ALL: ALL PASS`。
 3. news 三语页缺 Answers 链接 —— 导航+页脚补链（C11）。
@@ -66,3 +66,22 @@ Week 0–1 六项交付全部落地，三道闸全绿，已推 staging。**站�
 2. 基线 100 格补测（SOP 就绪）→ 产出竞品压制率与品牌词命中率。
 3. CN/RU Answer Hub 翻译（内容已冻结，翻译即可部署）。
 4. 每周复跑 `docs/geo/geo-checks.py` + `tools/gate-all.sh` 防回归（闸已可一键复验）。
+
+## 七、Gate④ 独立复审轮（2026-12-29，reviewer 判定 FAIL → 修复后转 PASS-with-notes）
+
+| 发现 | 处置 | 证据 |
+|---|---|---|
+| F1：6 个答案详情页正文链接少一层 `../`（23 处断链） | ✅ 已修：正文链接全部 `../../`；answers/ 目录单层 href 归零 | `grep -rc 'href="\./\./[^\./]' answers/*/index.html` = 0 |
+| F2：CN/RU 页问答/Ответы 链接指向不存在的 `cn|ru/answers/`（48 处） | ✅ 已修：按页面实际目录深度指到仓库根 `answers/`（cn/news=2 层、cn/products/x=3 层等） | 新增 C11 死链检查 ALL PASS；全站相对 href 审计 0 死链（404 页除外，见下） |
+| F3：可见文本 "3 mL glass container" ×10 行 = 白名单外数字 | ✅ 已修（保守口径）：全部去数字改 "standard glass container(s)"，属"数字未获批=不出现"的默认执行；若 Alex 拍板放行 "3 mL" 作容器格式描述词可一键恢复 | `grep -rn "3 mL" answers/` = 0 |
+| F4："three-year accelerated ageing…every six months" | ✅ 保留：出处 = Alex 本人批准稿 `~/Summed/06_BD-Commercial/LinkedIn/geo-faq-article-2026-12-23.md` line 21 原文逐字 | 该文件 |
+| F5："shipping formally for more than a year" | ✅ 保留：同上 line 61 原文逐字 | 该文件 |
+| S1：Simject JSON-LD 连字符 "multi-dose" ×3 | ✅ 已统一为 "multi dose" | EN/CN/RU simject 三页 |
+| S2：ru/products DMF 卡缺 "(Type III)"（父提交残留） | ✅ 已补 | ru/products/index.html |
+| S3：CN/RU 页 JSON-LD description 为英文 | ⏳ Week2 随 CN/RU Hub 本地化（不可见元数据，不拦截） | — |
+| S4：Q7 点名 SHL/Gerresheimer/Ypsomed | ✅ 保留：任务指令明示"keep SHL/Gerresheimer/Ypsomed market mention"，出自 Alex 批准稿 | geo-faq-article-2026-12-23.md |
+| S5：导航 Reusable 分组挂法 | ⏳ uiux 分支既有设计，不在本 commit 范围 | — |
+| 检查器盲区：C11 只做子串检查 | ✅ 已升级：解析 answers 链接 href + 目标文件存在性校验（C10 注释 40-60→40-80 一并修正） | geo-checks 30 checks |
+| 404 页相对链接按任意路径服务必然断 | ⏳ 既有全站行为（整个 404 页均为相对链接），不改；custom domain 落地后建议改 root-relative | — |
+
+复审后复跑：`gate-all.sh` exit 0 · `design-check.sh` exit 0 · `geo-checks.py` exit 0（30 passed）。

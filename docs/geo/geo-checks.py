@@ -6,7 +6,7 @@ geo-checks.py — GEO MVP Week 0-1 验收门（静态校验，纯 stdlib）
 覆盖: robots / sitemap / canonical / hreflang / JSON-LD / 地址口径 /
       bd@ 可抓取 / 禁词(客户名/NDA/FTO/FDA批准/价格/Multtiject/未放行规格) /
       术语(Dual Chamber=Pen Injector, Reusable 专属 eSyrpen/eSimject) /
-      Answer Hub 结构(6页, H1问句, 40-60词直接答案, FAQPage schema, 作者/日期, 互链)
+      Answer Hub 结构(6页, H1问句, 40-80词直接答案, FAQPage schema, 作者/日期, 互链)
 """
 import json
 import re
@@ -379,6 +379,21 @@ def c11_interlink(files):
     missing = [rel for rel in files if "answers/" not in read(rel)]
     check("C11 answers hub linked from every page (nav/footer)", not missing,
           f"missing on {len(missing)}: {missing[:5]}")
+    # 断链检查: 解析每个 answers 链接 href, 相对页面目录解析后目标文件必须存在 (Gate④ F1/F2 盲区修复)
+    broken = []
+    for rel in files:
+        page_dir = (ROOT / rel).parent
+        for href in re.findall(r'href="([^"]*answers/[^"]*)"', read(rel)):
+            if href.startswith(("http://", "https://", "mailto:", "#")):
+                target = href[len(DOMAIN):].lstrip("/") if href.startswith(DOMAIN) else None
+                if target is None:
+                    continue
+            else:
+                target = (page_dir / href).resolve().relative_to(ROOT)
+            if not (ROOT / str(target)).exists():
+                broken.append(f"{rel} -> {href}")
+    check("C11 answers links resolve to existing files (no dead hrefs)", not broken,
+          f"{len(broken)} dead: {broken[:5]}")
 
 
 def main():

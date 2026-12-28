@@ -17,6 +17,10 @@ python3 docs/geo/redirect-checks.py → REDIRECT-CHECKS: ALL PASS (14 passed)
 python3 docs/geo/icp-checks.py  → ICP-CHECKS: ALL PASS (14 passed)
 ```
 
+> ⚠️ **新 worktree 第一件事**：`bash tools/fix-case-collision.sh`。
+> 本机 APFS 大小写不敏感，git 树里 `Contact/`（旧站跳转 stub，部署需要）与 `contact/`（真实联系页）同名共存；任何 checkout / merge / stash 都会让大写路径覆盖小写真页，三门同时变红。
+> `skip-worktree` 是**每个 worktree 各自的本地索引标记、不进 git** → 新 worktree 必须自己重设（验收：`git ls-files -v | grep -c '^S '` 应为 3）。已写进 `09_Website/AGENTS.md` 硬规则第 7 条。
+
 ## 三、本轮（Week1 之后）已交付
 
 | # | 交付 | commit | 证据 |
@@ -29,6 +33,8 @@ python3 docs/geo/icp-checks.py  → ICP-CHECKS: ALL PASS (14 passed)
 | 6 | **30 天复测 SOP**（提示词/引擎/判定口径全冻结） | `0c4f2bd` | `docs/geo/geo-retest-sop.md` |
 | 7 | 30 天复测 automation 已建 | `c72910ec` | 2027-01-28 09:00 CST 一次性唤醒，链 item 63 |
 | 8 | CN/RU Answer Hub（14 页） | ⏳ worker `ctx_9b2afeb3c42e` | 进行中 |
+| 9 | ICP 检查器 RED/GREEN 证据（补 task-gate 缺口） | `ec64af8` | `docs/geo/evidence/icp-checks-{RED,GREEN}.txt`（RED = 修前树复现，7 FAILED exit 1） |
+| 10 | **C04 hreflang 门禁改口径**（答案页三语互指） | `d4e8514` | 老规则会判死正确的 CN/RU 实现；新规则三语兄弟页落地后才强制，已做负向测试证明会红 |
 
 ## 四、三条关键发现（本轮实测，改变优先级）
 

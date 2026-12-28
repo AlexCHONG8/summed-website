@@ -1,0 +1,27 @@
+# A15 RED 证据 · 2026-12-29 07:02:22 CST
+# 检查: python3 docs/geo/answers-checks.py（A15 全站禁挂旧名 eSyrpen Dual / eSyrpen 双腔 / eSyrpen двухкамерн）
+
+## 验收 grep（RED 口径）
+$ grep -rni "eSyrpen Dual\|eSyrpen 双腔" --include="*.html" . | wc -l
+      86
+
+## answers-checks 输出
+[PASS] A1 all 21 answer-hub files exist (14 new + 7 EN) — missing: []
+[PASS] A2 hreflang trio (en/zh-CN/ru) on all 21 pages, exact URLs, targets exist
+[PASS] A3 canonical exactly once, production domain, no double slash, slug == dir
+[PASS] A4 FAQPage JSON-LD on content pages (question count == EN) + BreadcrumbList everywhere
+[PASS] A5 JSON-LD inLanguage correct (zh-CN / ru) on CN/RU pages
+[PASS] A6 ICP link + correct legal entity name on all 21 pages
+[PASS] A7 site-wide banned tokens absent (entity variants / Taiwan / Shanghai-HQ wording)
+[PASS] A7b 21 answer pages mention no Shanghai wording at all
+[PASS] A8 reusable/可重复使用/многоразов only attributed to eSyrpen/eSimject (heuristic)
+[PASS] A9 CN/RU new-page internal links stay in-language (only lang-switch EN exempt) and resolve
+[PASS] A15 every local href/src/content ref on new pages resolves to an existing file (asset depth)
+[PASS] A10 structure parity with EN (H1 question / H2 count / table rows / author / date / links)
+[PASS] A11 direct answer length (CN 60-120 chars, RU 40-60 words)
+[PASS] A12 approved figures carried over from EN per language convention
+[PASS] A13 hub pages list all 6 content pages
+[PASS] A14 CN/RU lang-switch trio interoperable (EN <-> 中文 <-> RU), targets exist
+[FAIL] A15 site-wide banned legacy dual-chamber name absent (product = eSimDuo) — 404.html:['eSyrpen Dual']; about/index.html:['eSyrpen Dual']; answers/anji-plant-audit-quality-system/index.html:['eSyrpen Dual']; answers/disposable-vs-reusable-pen-injector/index.html:['eSyrpen Dual']; answers/dual-chamber-pen-injector/index.html:['eSyrpen Dual']
+
+== ANSWERS-CHECKS: 1 CHECK(S) FAILED (16 passed) ==

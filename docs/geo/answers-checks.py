@@ -19,6 +19,9 @@
   A12 关键数字逐页对照 EN（1,000/50,000/044730/Type III/8 N/0.75/0.5 等，按语言书写约定）
   A13 hub 页列全 6 个内容页入口
   A14 CN/RU 页 lang-switch 三语按钮互通且目标存在
+  A15 全站禁挂旧名（item 63，Alex 12-20 定）：双腔产品商品名=eSimDuo，
+      "eSyrpen Dual" / "eSyrpen 双腔" / "eSyrpen двухкамерн" 全站 *.html 0 命中
+      （大小写不敏感，口径同 grep -rni；eSyrpen 单独出现仅限可重复使用平台语境）
 """
 import json
 import posixpath
@@ -432,6 +435,19 @@ def main():
                     bad.append(f"{rel}: lang-switch target missing: {href}")
     check("A14 CN/RU lang-switch trio interoperable (EN <-> 中文 <-> RU), targets exist", not bad,
           "; ".join(bad[:6]))
+
+    # ---------- A15 eSimDuo 术语：全站禁挂旧名（item 63） ----------
+    term_bad = []
+    term_tokens = ["eSyrpen Dual", "eSyrpen 双腔", "eSyrpen двухкамерн"]
+    term_files = [p.relative_to(ROOT).as_posix() for p in sorted(ROOT.rglob("*.html"))
+                  if not p.relative_to(ROOT).as_posix().startswith(("tools/", "docs/", "plans/"))]
+    for rel in term_files:
+        t = read(rel)
+        hits = [k for k in term_tokens if k.lower() in t.lower()]
+        if hits:
+            term_bad.append(f"{rel}:{hits}")
+    check("A15 site-wide banned legacy dual-chamber name absent (product = eSimDuo)",
+          not term_bad, "; ".join(term_bad[:5]))
 
     failed = [n for n, ok, _ in results if not ok]
     for n, ok, detail in results:

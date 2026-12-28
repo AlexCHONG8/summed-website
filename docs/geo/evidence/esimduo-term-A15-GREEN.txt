@@ -1,0 +1,42 @@
+# A15 GREEN 证据 · 2026-12-29 07:08:23 CST
+# 禁词检查 A15（esimduo-term）RED→GREEN，配套验收输出
+
+## 1. python3 docs/geo/answers-checks.py
+[PASS] A1 all 21 answer-hub files exist (14 new + 7 EN) — missing: []
+[PASS] A2 hreflang trio (en/zh-CN/ru) on all 21 pages, exact URLs, targets exist
+[PASS] A3 canonical exactly once, production domain, no double slash, slug == dir
+[PASS] A4 FAQPage JSON-LD on content pages (question count == EN) + BreadcrumbList everywhere
+[PASS] A5 JSON-LD inLanguage correct (zh-CN / ru) on CN/RU pages
+[PASS] A6 ICP link + correct legal entity name on all 21 pages
+[PASS] A7 site-wide banned tokens absent (entity variants / Taiwan / Shanghai-HQ wording)
+[PASS] A7b 21 answer pages mention no Shanghai wording at all
+[PASS] A8 reusable/可重复使用/многоразов only attributed to eSyrpen/eSimject (heuristic)
+[PASS] A9 CN/RU new-page internal links stay in-language (only lang-switch EN exempt) and resolve
+[PASS] A15 every local href/src/content ref on new pages resolves to an existing file (asset depth)
+[PASS] A10 structure parity with EN (H1 question / H2 count / table rows / author / date / links)
+[PASS] A11 direct answer length (CN 60-120 chars, RU 40-60 words)
+[PASS] A12 approved figures carried over from EN per language convention
+[PASS] A13 hub pages list all 6 content pages
+[PASS] A14 CN/RU lang-switch trio interoperable (EN <-> 中文 <-> RU), targets exist
+[PASS] A15 site-wide banned legacy dual-chamber name absent (product = eSimDuo)
+
+== ANSWERS-CHECKS: ALL PASS (17 passed) ==
+answers exit=0
+
+## 2. 验收 grep -rni 'eSyrpen Dual|eSyrpen 双腔' --include='*.html' .
+       0
+
+## 3. bash tools/gate-all.sh 摘要
+== GEO-CHECKS: ALL PASS (30 passed) ==
+== REDIRECT-CHECKS: ALL PASS (14 passed) ==
+GATE-ALL: ALL PASS
+gateA exit=0
+
+## 4. bash tools/design-check.sh
+designA exit=0
+
+## 5. 双腔三页状态/上市时间/zero-dose/JSON-LD
+- 状态: en 'In development'×3 · cn 在研+研发中 · ru 'В разработке'×3+'в активной разработке'
+- 上市时间: 仅'不公布'表述（No launch dates... / 现阶段不对外公布任何上市时间 / даты вывода на рынок не раскрываются）
+- zero dose-setting: 0 命中
+- JSON-LD Product.name 三页均为 eSimDuo

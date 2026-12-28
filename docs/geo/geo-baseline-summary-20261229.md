@@ -16,7 +16,7 @@
 
 | EN 词压制面 | Google | Gemini | | CN/OEM 压制面 | Google | Gemini |
 |---|---|---|---|---|---|---|
-| Ypsomed | 7 | 10 | | NEST（无锡耐思）¹ | 7 | 2 |
+| Ypsomed | 7 | 10 | | NEST（无锡耐思）¹ | 8 | 2 |
 | SHL | 4 | 8 | | 鑫富达 | 5 | 1 |
 | Haselmeier | 2 | 7 | | 翰尔西（苏州/昆山） | 4 | 3 |
 | Nemera | 2 | 6 | | Wanhai | 4 | 3 |
@@ -24,7 +24,7 @@
 | Owen Mumford | – | 5 | | Delfu | 2 | 3 |
 | Phillips-Medisize | 6 | 6 | | WEGO | 2 | 1 |
 
-¹ NEST 计数已剔除误匹配（HONEST VANTAGE / cell-nestbio / "nested cartridges"）；Gate④ 独立复审后修正。
+¹ NEST 计数已剔除误匹配（HONEST VANTAGE G2 / cell-nestbio G6 / "nested cartridges" M3；G11 NEST Scientific USA 未计入）；Gate④ 独立复审后修正。
 
 DMF 询词被竞品带号占位：Google #6 引 DMF 043516（Jiangsu Enjosim）；Gemini #6 列 ESC Medtech 040816/042838、Suzhou Jingwei 041467。**浙江询词（#17）两引擎都没提 Summed**——安吉主体在自己省份词上隐形。
 

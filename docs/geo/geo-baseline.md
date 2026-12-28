@@ -51,7 +51,7 @@
 | 9 | N | 无 | Phillips-Medisize, Ypsomed | 无 |
 | 10 | N | 无 | Wanhai, ZZLonsen | 无 |
 | 11 | N | 无 | NEST, SHL, ZZLonsen | AIO：「established OEMs accept 5,000 to 50,000 unit runs with custom branding」——与我站 MOQ 1,000 口径不符 |
-| 12 | N | 无 | Wanhai（sales@pen-injectors.com / luo@jswanhai.com）、ZZLonsen（admin@zzlonsen.com + WhatsApp）、HYTANBIO（RFQ 页）、Xinfuda | 竞品联系方式直接可抄；AIO 已生成但折叠（正文未点名）。注：本格首轮 AIO 未生成（"Can't generate an AI overview right now"），复跑一次才生成——AIO 输出不稳定，两轮均无 Summed |
+| 12 | N | 无 | Wanhai（sales@pen-injectors.com / luo@jswanhai.com）、ZZLonsen（admin@zzlonsen.com + WhatsApp）、HYTANBIO（RFQ 页）、Xinfuda、Wuxi NEST（TSA Disposable Pen Injector） | 竞品联系方式直接可抄；AIO 已生成但折叠（正文未点名）。注：本格首轮 AIO 未生成（"Can't generate an AI overview right now"），复跑一次才生成——AIO 输出不稳定，两轮均无 Summed |
 | 13 | N | 无 | 翰尔西（苏州）, HYTANBIO（info@hytanbio.com / WhatsApp +852 6240 8962） | 无 Summed |
 | 14 | N | 无 | AIO 中文点名：威高普瑞、无锡耐思（NEST）、鑫富达、正川、力诺 为有 DMF 披露的厂家 | DMF 口径被竞品占位 |
 | 15 | N | 无 | Wuxi NEST, Ypsomed（ServoPen）, Hanerxi Medical（MedicalExpo） | 无 |
@@ -102,7 +102,7 @@ ChatGPT · Perplexity · Bing Copilot = 3 引擎 × 20 提示词 = **60 格未�
 
 | 竞品 | Google | Gemini | | 竞品 | Google | Gemini |
 |---|---|---|---|---|---|---|
-| NEST（无锡耐思）¹ | 7 | 2 | | Delfu | 2 | 3 |
+| NEST（无锡耐思）¹ | 8 | 2 | | Delfu | 2 | 3 |
 | Ypsomed | 7 | 10 | | Gerresheimer | 2 | 5 |
 | 鑫富达 Xinfuda | 5 | 1 | | Haselmeier | 2 | 7 |
 | Wanhai | 4 | 3 | | Nemera | 2 | 6 |

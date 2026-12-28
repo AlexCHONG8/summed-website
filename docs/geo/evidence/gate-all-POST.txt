@@ -1,0 +1,186 @@
+== ./404.html
+[skip] redirect stub ./AboutSummed/index.html
+[skip] redirect stub ./AboutUs/index.html
+[skip] redirect stub ./ContactUs/index.html
+[skip] redirect stub ./ElectronicDDS/index.html
+[skip] redirect stub ./Injectionaid/index.html
+[skip] redirect stub ./Injectionpen/index.html
+[skip] redirect stub ./Multtipen/index.html
+[skip] redirect stub ./Multtipen1/index.html
+[skip] redirect stub ./New/index.html
+[skip] redirect stub ./OurProduct/index.html
+[skip] redirect stub ./Product/index.html
+[skip] redirect stub ./Recruitment/index.html
+[skip] redirect stub ./Recruitment1/index.html
+[skip] redirect stub ./SimjectEpi/index.html
+[skip] redirect stub ./SummedMedTechHome/index.html
+[skip] redirect stub ./SummedNews/index.html
+== ./about/index.html
+== ./answers/anji-plant-audit-quality-system/index.html
+== ./answers/disposable-vs-reusable-pen-injector/index.html
+== ./answers/dual-chamber-pen-injector/index.html
+== ./answers/how-to-start-pen-injector-oem-project/index.html
+== ./answers/index.html
+== ./answers/pen-injector-oem-faq-12-questions/index.html
+== ./answers/pen-injector-oem-moq-dmf-lead-time/index.html
+== ./capabilities/index.html
+== ./cn/404.html
+[skip] redirect stub ./cn/AboutSummed/index.html
+[skip] redirect stub ./cn/AboutUs/index.html
+[skip] redirect stub ./cn/ContactUs/index.html
+[skip] redirect stub ./cn/ElectronicDDS/index.html
+[skip] redirect stub ./cn/Injectionaid/index.html
+[skip] redirect stub ./cn/Injectionpen/index.html
+[skip] redirect stub ./cn/Multtipen/index.html
+[skip] redirect stub ./cn/Multtipen1/index.html
+[skip] redirect stub ./cn/New/index.html
+[skip] redirect stub ./cn/OurProduct/index.html
+[skip] redirect stub ./cn/Product/index.html
+[skip] redirect stub ./cn/Recruitment/index.html
+[skip] redirect stub ./cn/Recruitment1/index.html
+[skip] redirect stub ./cn/SimjectEpi/index.html
+[skip] redirect stub ./cn/SummedMedTechHome/index.html
+[skip] redirect stub ./cn/SummedNews/index.html
+== ./cn/about/index.html
+== ./cn/capabilities/index.html
+== ./cn/contact/index.html
+[skip] redirect stub ./cn/esimject/index.html
+[skip] redirect stub ./cn/esimject1/index.html
+[skip] redirect stub ./cn/esyrpen/index.html
+[skip] redirect stub ./cn/esyrpen1/index.html
+== ./cn/index.html
+== ./cn/news/index.html
+[skip] redirect stub ./cn/newsinfo/10746787.html
+[skip] redirect stub ./cn/newsinfo/10752465.html
+[skip] redirect stub ./cn/newsinfo/11439056.html
+[skip] redirect stub ./cn/newsinfo/11439112.html
+[skip] redirect stub ./cn/newsinfo/11439248.html
+[skip] redirect stub ./cn/newsinfo/11439257.html
+[skip] redirect stub ./cn/newsinfo/11440447.html
+[skip] redirect stub ./cn/newsinfo/1464481.html
+[skip] redirect stub ./cn/newsinfo/1464562.html
+[skip] redirect stub ./cn/newsinfo/1464601.html
+[skip] redirect stub ./cn/newsinfo/2384122.html
+[skip] redirect stub ./cn/newsinfo/5742230.html
+[skip] redirect stub ./cn/newsinfo/6192101.html
+[skip] redirect stub ./cn/newsinfo/6361555.html
+[skip] redirect stub ./cn/newsinfo/6466983.html
+[skip] redirect stub ./cn/newsinfo/6997410.html
+[skip] redirect stub ./cn/newsinfo/7658336.html
+[skip] redirect stub ./cn/newsinfo/7698331.html
+[skip] redirect stub ./cn/newsinfo/7726902.html
+[skip] redirect stub ./cn/newsinfo/7804495.html
+[skip] redirect stub ./cn/newsinfo/7979302.html
+[skip] redirect stub ./cn/newsinfo/8399508.html
+[skip] redirect stub ./cn/newsinfo/8516509.html
+== ./cn/products/dual-chamber/index.html
+== ./cn/products/esimject/index.html
+== ./cn/products/esyrpen/index.html
+== ./cn/products/index.html
+== ./cn/products/multtipen/index.html
+== ./cn/products/simject/index.html
+[skip] redirect stub ./cn/simject/index.html
+[skip] redirect stub ./cn/simject1/index.html
+[skip] redirect stub ./cn/syrpen/index.html
+[skip] redirect stub ./cn/syrpen1/index.html
+== ./contact/index.html
+[skip] redirect stub ./esimject/index.html
+[skip] redirect stub ./esimject1/index.html
+[skip] redirect stub ./esyrpen/index.html
+[skip] redirect stub ./esyrpen1/index.html
+== ./index.html
+== ./news/index.html
+[skip] redirect stub ./newsinfo/10746787.html
+[skip] redirect stub ./newsinfo/10752465.html
+[skip] redirect stub ./newsinfo/11439056.html
+[skip] redirect stub ./newsinfo/11439112.html
+[skip] redirect stub ./newsinfo/11439248.html
+[skip] redirect stub ./newsinfo/11439257.html
+[skip] redirect stub ./newsinfo/11440447.html
+[skip] redirect stub ./newsinfo/1464481.html
+[skip] redirect stub ./newsinfo/1464562.html
+[skip] redirect stub ./newsinfo/1464601.html
+[skip] redirect stub ./newsinfo/2384122.html
+[skip] redirect stub ./newsinfo/5742230.html
+[skip] redirect stub ./newsinfo/6192101.html
+[skip] redirect stub ./newsinfo/6361555.html
+[skip] redirect stub ./newsinfo/6466983.html
+[skip] redirect stub ./newsinfo/6997410.html
+[skip] redirect stub ./newsinfo/7658336.html
+[skip] redirect stub ./newsinfo/7698331.html
+[skip] redirect stub ./newsinfo/7726902.html
+[skip] redirect stub ./newsinfo/7804495.html
+[skip] redirect stub ./newsinfo/7979302.html
+[skip] redirect stub ./newsinfo/8399508.html
+[skip] redirect stub ./newsinfo/8516509.html
+== ./products/dual-chamber/index.html
+== ./products/esimject/index.html
+== ./products/esyrpen/index.html
+== ./products/index.html
+== ./products/multtipen/index.html
+== ./products/simject/index.html
+== ./ru/404.html
+[skip] redirect stub ./ru/AboutSummed/index.html
+[skip] redirect stub ./ru/AboutUs/index.html
+[skip] redirect stub ./ru/ContactUs/index.html
+[skip] redirect stub ./ru/ElectronicDDS/index.html
+[skip] redirect stub ./ru/Injectionaid/index.html
+[skip] redirect stub ./ru/Injectionpen/index.html
+[skip] redirect stub ./ru/Multtipen/index.html
+[skip] redirect stub ./ru/Multtipen1/index.html
+[skip] redirect stub ./ru/New/index.html
+[skip] redirect stub ./ru/OurProduct/index.html
+[skip] redirect stub ./ru/Product/index.html
+[skip] redirect stub ./ru/Recruitment/index.html
+[skip] redirect stub ./ru/Recruitment1/index.html
+[skip] redirect stub ./ru/SimjectEpi/index.html
+[skip] redirect stub ./ru/SummedMedTechHome/index.html
+[skip] redirect stub ./ru/SummedNews/index.html
+== ./ru/about/index.html
+== ./ru/capabilities/index.html
+== ./ru/contact/index.html
+[skip] redirect stub ./ru/esimject/index.html
+[skip] redirect stub ./ru/esimject1/index.html
+[skip] redirect stub ./ru/esyrpen/index.html
+[skip] redirect stub ./ru/esyrpen1/index.html
+== ./ru/index.html
+== ./ru/news/index.html
+[skip] redirect stub ./ru/newsinfo/10746787.html
+[skip] redirect stub ./ru/newsinfo/10752465.html
+[skip] redirect stub ./ru/newsinfo/11439056.html
+[skip] redirect stub ./ru/newsinfo/11439112.html
+[skip] redirect stub ./ru/newsinfo/11439248.html
+[skip] redirect stub ./ru/newsinfo/11439257.html
+[skip] redirect stub ./ru/newsinfo/11440447.html
+[skip] redirect stub ./ru/newsinfo/1464481.html
+[skip] redirect stub ./ru/newsinfo/1464562.html
+[skip] redirect stub ./ru/newsinfo/1464601.html
+[skip] redirect stub ./ru/newsinfo/2384122.html
+[skip] redirect stub ./ru/newsinfo/5742230.html
+[skip] redirect stub ./ru/newsinfo/6192101.html
+[skip] redirect stub ./ru/newsinfo/6361555.html
+[skip] redirect stub ./ru/newsinfo/6466983.html
+[skip] redirect stub ./ru/newsinfo/6997410.html
+[skip] redirect stub ./ru/newsinfo/7658336.html
+[skip] redirect stub ./ru/newsinfo/7698331.html
+[skip] redirect stub ./ru/newsinfo/7726902.html
+[skip] redirect stub ./ru/newsinfo/7804495.html
+[skip] redirect stub ./ru/newsinfo/7979302.html
+[skip] redirect stub ./ru/newsinfo/8399508.html
+[skip] redirect stub ./ru/newsinfo/8516509.html
+== ./ru/products/dual-chamber/index.html
+== ./ru/products/esimject/index.html
+== ./ru/products/esyrpen/index.html
+== ./ru/products/index.html
+== ./ru/products/multtipen/index.html
+== ./ru/products/simject/index.html
+[skip] redirect stub ./ru/simject/index.html
+[skip] redirect stub ./ru/simject1/index.html
+[skip] redirect stub ./ru/syrpen/index.html
+[skip] redirect stub ./ru/syrpen1/index.html
+[skip] redirect stub ./simject/index.html
+[skip] redirect stub ./simject1/index.html
+[skip] redirect stub ./syrpen/index.html
+[skip] redirect stub ./syrpen1/index.html
+GATE-ALL: ALL PASS
+GATE-ALL EXIT: 0

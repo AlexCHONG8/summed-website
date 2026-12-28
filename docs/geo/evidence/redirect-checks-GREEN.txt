@@ -1,0 +1,19 @@
+redirect-checks @ /Users/alexm5/orca/workspaces/09_Website/geo-redirects — 141/144 stubs on disk (+3 via git index), 184 html files in scope
+
+[PASS] R01 all 48 old-path stubs exist (dir+index.html; newsinfo as same-name .html file)
+[PASS] R02 all 96 hreflang twin stubs exist (cn/<old>/, ru/<old>/)
+[PASS] R03 no stray stub-titled files outside the expected 144 (missing covered by R01/R02)
+[PASS] R04 every stub has <meta http-equiv=refresh content="0; url=<mapped target>">
+[PASS] R05 exactly one canonical per stub, self path on production domain (trailing slash)
+[PASS] R06 every stub has <script>window.location.replace("<target>");</script>
+[PASS] R07 every stub hreflang trio = self cluster (en/cn/ru of same old path, trailing slash)
+[PASS] R08 every stub refresh target is a real repo page (no dead targets)
+[PASS] R09 no stub redirects to another stub (no loops/chains)
+[PASS] R10 stub canonicals all on https://www.summed-medtech.com/, zero github.io residue
+[PASS] R11 every stub title is exactly 'Redirecting — Summed Medtech' (uniform, EN)
+[PASS] R12 no real page links into the stub set (all site links go to real paths)
+[PASS] R13 case sampling verbatim per mapping: Injectionpen / Multtipen1 / ElectronicDDS (MAPPING + canonical + git index)
+[PASS] R14 redirect-manifest.txt exactly lists the 144 stub paths (gate-all skip list)
+
+== REDIRECT-CHECKS: ALL PASS (14 passed) ==
+GREEN EXIT: 0

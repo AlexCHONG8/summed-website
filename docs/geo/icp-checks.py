@@ -94,6 +94,22 @@ def _walk(node):
                 yield x
 
 
+def stub_paths():
+    """redirect stub 清单（redirect-manifest.txt 是唯一真源，144 行）。
+    stub 是 0s 跳转页，不该背 Organization 实体块；页脚法律主体全称已由
+    redirect-gen.py 模板保证（T02/T03c 全站口径覆盖到它们）。"""
+    mf = ROOT / "docs" / "geo" / "redirect-manifest.txt"
+    if not mf.exists():
+        return set()
+    out = set()
+    for line in mf.read_text(encoding="utf-8").splitlines():
+        rel = line.strip().lstrip("./")
+        if not rel:
+            continue
+        out.add(rel + "index.html" if rel.endswith("/") else rel)
+    return out
+
+
 def main():
     files = html_files()
     check("T00 文件清单非空", len(files) > 0, "{} 个 html".format(len(files)))
@@ -200,6 +216,29 @@ def main():
     check("T09b 存在 Organization 块且 Brand 块不带 legalName",
           n_org > 0 and not brand_with_legal,
           "org={} brand误带={}".format(n_org, sorted(set(brand_with_legal))[:4]))
+    # T09c 每个可索引内容页（非 stub 非 404）都必须有 Organization 实体锚点。
+    # 嵌在 Product.manufacturer 里的也算（老产品页的既有写法）。
+    # AI 引擎从任意 URL 落地都要能把这一页绑回法律主体 —— 这是 GEO 的基本盘。
+    stubs = stub_paths()
+    no_anchor = []
+    for rel, p in files:
+        if rel in stubs or is_404_page(rel):
+            continue
+        t = read(p)
+        found = False
+        for node in ld_nodes(t):
+            for x in _walk(node):
+                ty = x.get("@type")
+                tys = ty if isinstance(ty, list) else [ty]
+                if "Organization" in tys:
+                    found = True
+                    break
+            if found:
+                break
+        if not found:
+            no_anchor.append(rel)
+    check("T09c 每个可索引内容页都有 Organization 实体锚点", not no_anchor,
+          "缺: {}".format(sorted(no_anchor)[:6]))
 
     # T10 canonical 规范：无双斜杠、无 github.io 残留、指向生产域
     canon_bad = []

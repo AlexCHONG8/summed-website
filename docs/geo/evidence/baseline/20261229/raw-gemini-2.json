@@ -1,0 +1,17 @@
+{
+ "text": "Gemini 说\n\nMinimum order quantities (MOQs) for pen injector manufacturers vary widely depending on whether you are sourcing a standard off-the-shelf platform, requesting custom branding/colors, or developing a bespoke device.\n\nTypical MOQ Tiers\nOrder Type\tTypical MOQ (Units)\tBest For\nEngineering / Clinical / Feasibility Samples\t50 – 500\tDVT, human factors studies, stability/compatibility testing, or early clinical trials\nOff-the-Shelf (Standard Design, No Custom Tooling)\t5,000 – 50,000\tGeneric launches, regional pharma, or initial commercial runs\nSemi-Custom (Custom Colors, Printing, Minor Tweaks)\t50,000 – 100,000\tBranded drug launches requiring specific Pantone matching or custom labeling\nFully Custom / Proprietary Design\t250,000 – 1,000,000+\tHigh-volume blockbuster drugs (usually paired with NRE/tooling fees and multi-year supply agreements)\n\n(Note: For reusable pen injectors, MOQs are typically lower—often 1,000 to 10,000 units—since the same device is used for multiple years, whereas disposable multi-dose pens require much higher volumes to offset automated assembly line setup.)\n\nKey Factors That Affect MOQ\n\nDisposable vs. Reusable: Disposable pens require high-speed automated assembly and tighter mold amortization, pushing MOQs higher.\n\nSub-Assemblies vs. Finished Devices: Sourcing front/rear sub-assemblies without final drug-cartridge assembly can sometimes offer more flexible batch sizes than fully integrated fill-finish partnerships.\n\nRegional vs. Tier-1 Suppliers:\n\nTier-1 Global Suppliers (e.g., Ypsomed, SHL Medical, Owen Mumford, Haselmeier) generally enforce higher annual volume commitments and MOQs (often 100k–500k+ units/year) alongside dedicated platform licensing or NRE costs.\n\nAsian / Mid-Tier Manufacturers (e.g., in China or Taiwan) are often more flexible on initial commercial MOQs, sometimes starting at 5,000–20,000 units for standard ISO 11608-compliant platforms.\n\nRegulatory & Validation Costs: Even if a supplier agrees to a lower unit count, you will still need to account",
+ "links": [],
+ "rect": {
+  "x": 300,
+  "y": 188,
+  "w": 1158,
+  "h": 1324
+ },
+ "query": "pen injector manufacturer MOQ minimum order",
+ "engine": "gemini",
+ "n": 2,
+ "url": "https://gemini.google.com/app/5ef3d847fd14dee7",
+ "pageLinks": [
+  "https://www.google.com.hk/intl/zh-CN/about/products"
+ ]
+}

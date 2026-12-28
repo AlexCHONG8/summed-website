@@ -1,0 +1,17 @@
+{
+ "text": "Gemini 说\n\nZhejiang province (especially Hangzhou and Ningbo) has a growing cluster of drug-delivery, pharmaceutical packaging, and medical device suppliers, though the heaviest concentration of legacy Chinese insulin/pen-injector regulatory filings and OEM/ODM capacity also spans Jiangsu, Shanghai, and Guangdong.\n\nNotable Zhejiang-Based Names & Profiles\n\nZhejiang Kindly Medical Devices Co., Ltd. — Appears in FDA 510(k) records for pen injector devices intended for subcutaneous insulin delivery (e.g., K213183). Worth verifying directly for current commercial OEM/ODM scope and ISO 11608 / ISO 13485 documentation.\n\nKendor Technology (Zhejiang) Co., Ltd. — Headquartered in Ningbo (near Ningbo-Zhoushan Port), positioning around precision drug delivery devices, lab consumables, and pharmaceutical packaging materials, with stated pen injector production capacity.\n   \nkendortech.com\n\nHealthyTree Medical Device (Hangzhou) — Lists drug delivery devices including manual injector pens, reusable and disposable/GLP-1-style pens, multi-dose and single-dose auto-injectors (1 mL / 2.25 mL cartridge formats), smart electronic concepts, and assembly equipment.\n   \nCPHI Online\n\nHangzhou Sunrise Medical Co., Ltd. — Listed across B2B directories (e.g., Made-in-China / fillerinject) for reusable/aluminum injection pens, dual-chamber/auto-pen listings, cartridges, and prefilled syringe solutions with ISO 13485 / CE claims.\n (Always verify whether a listing is a direct manufacturer vs. export/trading entity.)   \nHangzhou Sunrise Medical Co., Ltd.\n\nPractical Due-Diligence Checks for Pen / Auto-Injector Sourcing\n\nDevice architecture & cartridge/PFS compatibility: Confirm whether they supply sub-assemblies (front/rear housings, drive mechanisms) or finished devices, and verify stack-up/tolerance compatibility with your exact primary container (e.g., 3 mL cartridges vs. 1 mL long PFS, lubricant/silicone state, needle guard/shield geometry).\n\nRegulatory & DHF readiness: Request actual ISO 13485 certificates, ISO 11608-1/-3 test reports, human factors/62366 rationale, and Design History File (DHF) traceability—especially if targeting NMPA combination-product registration, EMA MDR/Article 117, or FDA 510(k)/NDA/BLA cross-referencing.\n\nManufacturing & cleanroom controls: Audit molding/assembly tooling ownership, lot/batch traceability, incoming inspection for glass/elastomer variance, and change-control agreements (critical when non-Zhejiang trading entities appear on portals).\n\nIf you share your target format (disposable multi-dose, reusable, or auto-injector), primary container, or destination market (NMPA/FDA/EMA), I can narrow the screening criteria or comparison points.",
+ "links": [],
+ "pageLinks": [
+  "https://www.google.com.hk/intl/zh-CN/about/products"
+ ],
+ "rect": {
+  "x": 300,
+  "y": 188,
+  "w": 1158,
+  "h": 1181
+ },
+ "query": "pen injector manufacturer Zhejiang China",
+ "engine": "gemini",
+ "n": 17,
+ "url": "https://gemini.google.com/app/b1cee03eb7b23ea4"
+}

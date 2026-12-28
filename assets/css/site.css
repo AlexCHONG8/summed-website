@@ -461,3 +461,11 @@ h3 { font-size: 22px; line-height: 1.3; }
   .spec-band { gap: 24px; }
   .site-footer .footer-grid { grid-template-columns: 1fr; gap: 28px; }
 }
+
+/* ---------- tables on small screens (GEO answer hub, 390px gate) ---------- */
+@media (max-width: 640px) {
+  .spec-table th, .spec-table td { padding: 8px 10px; font-size: 13px; }
+}
+
+/* ---------- answer hub: long question headlines (GEO Week1) ---------- */
+.hero--answers h1 { font-size: clamp(30px, 6.5vw, 52px); line-height: 1.18; max-width: 30ch; }

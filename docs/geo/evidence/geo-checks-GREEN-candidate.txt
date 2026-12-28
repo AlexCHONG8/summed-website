@@ -1,0 +1,33 @@
+geo-checks @ /Users/alexm5/orca/workspaces/09_Website/geo-week1 — 43 html files in scope
+
+[PASS] C01 robots.txt sitemap line -> production domain
+[PASS] C01 robots.txt explicit Allow for OAI-SearchBot
+[PASS] C01 robots.txt explicit Allow for PerplexityBot
+[PASS] C01 robots.txt explicit Allow for Googlebot
+[PASS] C01 robots.txt explicit Allow for Bingbot
+[PASS] C01 robots.txt no Disallow (marketing site fully open)
+[PASS] C01 robots.txt extra AI crawlers listed
+[PASS] C02 sitemap covers every content page
+[PASS] C02 sitemap has no dead/extra URLs
+[PASS] C02 sitemap URLs all on production domain
+[PASS] C02 sitemap hreflang alternates complete on trilingual pages
+[PASS] C03 canonical present exactly once, points to production URL, on every page
+[PASS] C04 EN/CN/RU hreflang trio reciprocal, production domain, targets exist
+[PASS] C04 answer pages declare no broken zh/ru alternates
+[PASS] C05 Anji address string present on every page (per-language)
+[PASS] C05 zero Shanghai-era wording anywhere (site-wide)
+[PASS] C06 bd@summed-medtech.com crawlable on every page (contact + footer)
+[PASS] C07 all ld+json blocks parse as JSON
+[PASS] C07 Organization (Anji, bd@) on index.html
+[PASS] C07 Organization (Anji, bd@) on cn/index.html
+[PASS] C07 Organization (Anji, bd@) on ru/index.html
+[PASS] C07 Product schema on all 15 product detail pages
+[PASS] C07 FAQPage + BreadcrumbList on all 6 answer detail pages
+[PASS] C08 forbidden tokens absent (clients/NDA/FTO/FDA-approval/prices/Multtiject/undisclosed specs/ranking promises)
+[PASS] C09 terminology (Dual Chamber=Pen Injector; Reusable only eSyrpen/eSimject; Multtipen 3-element)
+[PASS] C10 all 7 answer-hub files exist
+[PASS] C10 answer pages: question H1 + 40-80 word answer + links + author/date
+[PASS] C10 MOQ/DMF/lead-time page carries approved figures (1,000 / 50,000 / 044730 / 4-6 weeks)
+[PASS] C11 answers hub linked from every page (nav/footer)
+
+== GEO-CHECKS: ALL PASS (29 passed) ==

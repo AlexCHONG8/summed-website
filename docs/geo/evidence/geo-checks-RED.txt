@@ -1,0 +1,31 @@
+geo-checks @ /Users/alexm5/orca/workspaces/09_Website/geo-week1 — 36 html files in scope
+
+[FAIL] C01 robots.txt exists
+[FAIL] C02 sitemap.xml exists
+[FAIL] C03 canonical present exactly once, points to production URL, on every page — about/index.html: []; capabilities/index.html: []; cn/about/index.html: []; cn/capabilities/index.html: []
+[FAIL] C04 EN/CN/RU hreflang trio reciprocal, production domain, targets exist — about/index.html en=https://alexchong8.github.io/summed-website/about/ expect=https://www.summed-medtech.com/about/; about/index.html zh-CN=https://alexchong8.github.io/summed-website/cn/about/ expect=https://www.summed-medtech.com/cn/about/; about/index.html ru=https://alexchong8.github.io/summed-website/ru/about/ expect=https://www.summed-medtech.com/ru/about/; capabilities/index.html en=https://alexchong8.github.io/summed-website/capabilities/ expect=https://www.summed-medtech.com/capabilities/
+[PASS] C04 answer pages declare no broken zh/ru alternates
+[FAIL] C05 Anji address string present on every page (per-language) — missing on 36: ['404.html', 'about/index.html', 'capabilities/index.html', 'cn/404.html', 'cn/about/index.html']
+[FAIL] C05 zero Shanghai-era wording anywhere (site-wide) — 404.html:['Shanghai', 'Tianshan', 'Changning']; about/index.html:['Shanghai', 'Tianshan', 'Changning']; capabilities/index.html:['Shanghai', 'Tianshan', 'Changning']; cn/404.html:['上海', '长宁', '思创大厦']; cn/about/index.html:['上海', '长宁', '思创大厦']
+[PASS] C06 bd@summed-medtech.com crawlable on every page (contact + footer)
+[PASS] C07 all ld+json blocks parse as JSON
+[FAIL] C07 Organization (Anji, bd@) on index.html
+[FAIL] C07 Organization (Anji, bd@) on cn/index.html
+[FAIL] C07 Organization (Anji, bd@) on ru/index.html
+[FAIL] C07 Product schema on all 15 product detail pages — found=15 missing=['cn/products/dual-chamber/index.html', 'cn/products/esimject/index.html', 'cn/products/esyrpen/index.html']
+Traceback (most recent call last):
+  File "/Users/alexm5/orca/workspaces/09_Website/geo-week1/docs/geo/geo-checks.py", line 394, in <module>
+    main()
+  File "/Users/alexm5/orca/workspaces/09_Website/geo-week1/docs/geo/geo-checks.py", line 383, in main
+    c07_jsonld(files)
+  File "/Users/alexm5/orca/workspaces/09_Website/geo-week1/docs/geo/geo-checks.py", line 270, in c07_jsonld
+    t = ld_types(read(a))
+  File "/Users/alexm5/orca/workspaces/09_Website/geo-week1/docs/geo/geo-checks.py", line 68, in read
+    return (ROOT / rel).read_text(encoding="utf-8")
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1256, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1242, in open
+    return io.open(self, mode, buffering, encoding, errors, newline,
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pathlib.py", line 1110, in _opener
+    return self._accessor.open(self, flags, mode)
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/alexm5/orca/workspaces/09_Website/geo-week1/answers/pen-injector-oem-faq-12-questions/index.html'

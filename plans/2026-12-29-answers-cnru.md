@@ -116,3 +116,11 @@
 
 **PASS：0 blocker / 0 major / 4 minor**，报告 `plans/2026-12-29-answers-cnru.md.review.md`。要点：EN diff 各恰 +3 行；三语 H2 数/表格行/FAQ 问题数逐一相等；数字全对上行号；禁词零命中；JSON-LD 26 块全合法；21 页 0 死链；已知决策 3 项全部落地。
 4 minor 处置：①CN/RU FAQ JSON-LD 为浓缩版（EN 逐句复制）——任务只要求问题对应，无事实漂移，不改；②SHL/Gerresheimer/Ypsomed 竞品名系 EN 源页已有（非客户名），如清除须 EN 同步立项，不改；③cn disposable hero 119 vs 117 字口径尾差，在 60–120 限内，不改；④RU 表格行「спецификация по…спецификации」重复——红线禁 URS 缩写、术语全称强制所致的结构性重复，改写有引入新错风险，记录不改。
+
+## 补件轮（task_07edd073b91c，2026-12-29，coordinator 三条 status 后）
+
+1. **merge origin/main（d4e8514）**：C04 门禁新口径（答案页三语落地后强制互指 + alternate 必须存在 + 属性顺序不敏感）。merge 干净（c6c730c），merge 后 geo-checks 30/30 ALL PASS——我此前的实现（EN 页带三语 hreflang）正是新口径要求，无返工。merge 后按规程重跑 `tools/fix-case-collision.sh`（3 个 S 标记全程保持 3）。
+2. **sitemap.xml 手工加 14 条**：cn/answers + ru/answers 各 7，插在 EN answers 组之后（同组聚拢，</urlset> 前），格式与 EN answers 条目同款（loc + lastmod 2026-12-29，无 xhtml alternates——C02 alternates 断言只查 MAIN_EN）。`grep -c "<loc>"` = **54**（基线 40）。
+3. **geo-checks.py `expected_urls()` 同步扩白名单**：硬冲突说明——白名单不含 cn/ru answers，只加 sitemap 必触发 C02「extra URLs」红，与「30/30 全绿」指令互斥。按 OWNER 改 C04 的同一逻辑，最小扩法：cn/ru 循环内补 `for a in ANSWER_PAGES`（+2 行）。此改动在我的分支上，请 coordinator 决定是否随分支合入或自行择取到 main。
+4. **补件轮门禁终态**：geo-checks 30/30 ALL PASS（C04 两条 PASS、C02 四条 PASS）；answers-checks exit=0（16 项）；redirect 14 PASS；icp 14 PASS；gate-all 见本轮最终记录。
+5. **补件轮 gate-all 终态**：GATE-ALL: ALL PASS（gate_exit=0，0 GATE FAILED），日志 /tmp/gate-all-final.txt。

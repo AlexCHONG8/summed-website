@@ -1,0 +1,65 @@
+=== dns-cutover-check mode=post host=www.summed-medtech.com ===
+PASS  新站 www.summed-medtech.com 200
+FAIL  正文不含 Anji
+PASS  正文无 Shanghai
+FAIL  apex 未跳 www ()
+PASS  robots.txt 200
+FAIL  robots 未提 OAI-SearchBot
+FAIL  robots 未提 PerplexityBot
+FAIL  robots 未提 Googlebot
+FAIL  robots 未提 Bingbot
+PASS  sitemap.xml 200
+FAIL  sitemap URL 仅 1 条
+  MISS /SummedMedTechHome
+  MISS /OurProduct
+  MISS /Product
+  MISS /Injectionpen
+  MISS /Injectionaid
+  MISS /ElectronicDDS
+  MISS /simject
+  MISS /simject1
+  MISS /Multtipen
+  MISS /Multtipen1
+  MISS /syrpen
+  MISS /esyrpen
+  MISS /esyrpen1
+  MISS /syrpen1
+  MISS /esimject
+  MISS /esimject1
+  MISS /SimjectEpi
+  MISS /AboutSummed
+  MISS /AboutUs
+  MISS /Contact
+  MISS /ContactUs
+  MISS /SummedNews
+  MISS /New
+  MISS /Recruitment
+  MISS /Recruitment1
+  MISS /newsinfo/1464481.html
+  MISS /newsinfo/1464562.html
+  MISS /newsinfo/1464601.html
+  MISS /newsinfo/2384122.html
+  MISS /newsinfo/5742230.html
+  MISS /newsinfo/6192101.html
+  MISS /newsinfo/6361555.html
+  MISS /newsinfo/6466983.html
+  MISS /newsinfo/6997410.html
+  MISS /newsinfo/7658336.html
+  MISS /newsinfo/7698331.html
+  MISS /newsinfo/7726902.html
+  MISS /newsinfo/7804495.html
+  MISS /newsinfo/7979302.html
+  MISS /newsinfo/8399508.html
+  MISS /newsinfo/8516509.html
+  MISS /newsinfo/10746787.html
+  MISS /newsinfo/10752465.html
+  MISS /newsinfo/11439056.html
+  MISS /newsinfo/11439112.html
+  MISS /newsinfo/11439248.html
+  MISS /newsinfo/11439257.html
+  MISS /newsinfo/11440447.html
+FAIL  旧 URL 重定向缺 48 条 (共 48)
+FAIL  Answer Hub FAQ 页 404
+PASS  MX 仍为腾讯企业邮
+PASS  SPF 未被动
+--- post 结束: PASS=6 FAIL=9 ---

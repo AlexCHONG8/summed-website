@@ -37,7 +37,7 @@ Logo `<img>` keeps explicit width/height (442×34 header, 390×30 footer) to avo
             </div>
             <div class="drop-group">
               <div class="drop-label">Innovation</div>
-              <a href="{DEPTH}products/dual-chamber/index.html">eSyrpen Dual Chamber<span class="drop-new">In development</span></a>
+              <a href="{DEPTH}products/dual-chamber/index.html">eSimDuo<span class="drop-new">In development</span></a>
             </div>
           </div>
         </li>

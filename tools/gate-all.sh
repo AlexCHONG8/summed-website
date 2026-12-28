@@ -15,5 +15,7 @@ while IFS= read -r f; do
   echo "== $f"
   /usr/bin/python3 tools/check_site.py "$f" | tail -1 | grep -q "ALL PASS" || { echo "GATE FAILED: $f"; fail=1; }
 done < <(find . -name "*.html" -not -path "./.superpowers/*" -not -path "./tools/fixtures/*" | sort)
+# geo-icp: 备案号 / 法律主体消歧断言（防占位符回流、防台湾地址混入）
+python3 docs/geo/icp-checks.py | tail -1 | grep -q "ALL PASS" || { echo "GATE FAILED: icp-checks"; fail=1; }
 [ "$fail" -eq 0 ] && echo "GATE-ALL: ALL PASS" || echo "GATE-ALL: FAILED"
 exit $fail

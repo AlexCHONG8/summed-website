@@ -1,0 +1,88 @@
+# baseline three static gate full outputs
+# baseline = commit 0e9ff4f (frozen copy for ICP/GEO; live worktree after local Contact casing fix for redirect-checks)
+
+$ /usr/bin/python3 docs/geo/icp-checks.py   # frozen /tmp/refine-baseline @ 0e9ff4f (temp git index for R13)
+[PASS] T00 文件清单非空
+[PASS] T01 无假备案号占位符
+[PASS] T02 每个 footer-legal 都有 ICP 链接
+[PASS] T03 ICP 链接与号码格式正确
+[PASS] T03b 每个 footer-legal 页恰有 1 个 ICP 锚点
+[PASS] T03c 全站 ICP 锚点总数 == footer-legal 页数（无游离锚点）
+[PASS] T04 EN/RU 页脚含法律主体全称
+[PASS] T05 全站无台湾地址/域名残留
+[PASS] T06 全站无 Shanghai/上海时期表述（站点级禁词）
+[PASS] T07 CN 页脚保留中文版权行
+[PASS] T08 无错误中文主体名变体
+[PASS] T09 Organization JSON-LD 均带 legalName
+[PASS] T09b 存在 Organization 块且 Brand 块不带 legalName
+[PASS] T09c 每个可索引内容页都有 Organization 实体锚点
+[PASS] T10 canonical 规范（无双斜杠/无 github.io/指向生产域）
+[PASS] T10b canonical 数量 > 0
+[PASS] T10c 404 页有 canonical 且指向生产域
+[PASS] T10d 404 页带 robots noindex
+
+== ICP-CHECKS: ALL PASS (18 passed) ==
+EXIT=0
+
+$ /usr/bin/python3 docs/geo/geo-checks.py   # frozen /tmp/refine-baseline @ 0e9ff4f
+geo-checks @ /private/tmp/refine-baseline — 198 html files in scope
+
+[PASS] C01 robots.txt sitemap line -> production domain
+[PASS] C01 robots.txt explicit Allow for OAI-SearchBot
+[PASS] C01 robots.txt explicit Allow for PerplexityBot
+[PASS] C01 robots.txt explicit Allow for Googlebot
+[PASS] C01 robots.txt explicit Allow for Bingbot
+[PASS] C01 robots.txt no Disallow (marketing site fully open)
+[PASS] C01 robots.txt extra AI crawlers listed
+[PASS] C02 sitemap covers every content page
+[PASS] C02 sitemap has no dead/extra URLs
+[PASS] C02 sitemap URLs all on production domain
+[PASS] C02 sitemap hreflang alternates complete on trilingual pages
+[PASS] C03 canonical present exactly once, points to production URL, on every page
+[PASS] C04 EN/CN/RU hreflang trio reciprocal, production domain, targets exist
+[PASS] C04 answer pages declare no broken zh/ru alternates
+[PASS] C05 Anji address string present on every page (per-language)
+[PASS] C05 zero Shanghai-era wording anywhere (site-wide)
+[PASS] C06 bd@summed-medtech.com crawlable on every page (contact + footer)
+[PASS] C07 all ld+json blocks parse as JSON
+[PASS] C07 Organization (Anji, bd@) on index.html
+[PASS] C07 Organization (Anji, bd@) on cn/index.html
+[PASS] C07 Organization (Anji, bd@) on ru/index.html
+[PASS] C07 Product schema on all 15 product detail pages
+[PASS] C07 FAQPage + BreadcrumbList on all 6 answer detail pages
+[PASS] C08 forbidden tokens absent (clients/NDA/FTO/FDA-approval/prices/Multtiject/undisclosed specs/ranking promises)
+[PASS] C09 terminology (Dual Chamber=Pen Injector; Reusable only eSyrpen/eSimject; Multtipen 3-element)
+[PASS] C10 all 7 answer-hub files exist
+[PASS] C10 answer pages: question H1 + 40-80 word answer + links + author/date
+[PASS] C10 MOQ/DMF/lead-time page carries approved figures (1,000 / 50,000 / 044730 / 4-6 weeks)
+[PASS] C11 answers hub linked from every page (nav/footer)
+[PASS] C11 answers links resolve to existing files (no dead hrefs)
+
+== GEO-CHECKS: ALL PASS (30 passed) ==
+EXIT=0
+
+$ /usr/bin/python3 docs/geo/redirect-checks.py   # live worktree @ 0e9ff4f after local casing fix, before content edits (captured 07:13)
+redirect-checks @ /Users/alexm5/orca/workspaces/09_Website/guitarfish — 141/144 stubs on disk (+3 via git index), 198 html files in scope
+
+[PASS] R01 all 48 old-path stubs exist (dir+index.html; newsinfo as same-name .html file)
+[PASS] R02 all 96 hreflang twin stubs exist (cn/<old>/, ru/<old>/)
+[PASS] R03 no stray stub-titled files outside the expected 144 (missing covered by R01/R02)
+[PASS] R04 every stub has <meta http-equiv=refresh content="0; url=<mapped target>">
+[PASS] R05 exactly one canonical per stub, self path on production domain (trailing slash)
+[PASS] R06 every stub has <script>window.location.replace("<target>");</script>
+[PASS] R07 every stub hreflang trio = self cluster (en/cn/ru of same old path, trailing slash)
+[PASS] R08 every stub refresh target is a real repo page (no dead targets)
+[PASS] R09 no stub redirects to another stub (no loops/chains)
+[PASS] R10 stub canonicals all on https://www.summed-medtech.com/, zero github.io residue
+[PASS] R11 every stub title is exactly 'Redirecting — Summed Medtech' (uniform, EN)
+[PASS] R12 no real page links into the stub set (all site links go to real paths)
+[PASS] R13 case sampling verbatim per mapping: Injectionpen / Multtipen1 / ElectronicDDS (MAPPING + canonical + git index)
+[PASS] R14 redirect-manifest.txt exactly lists the 144 stub paths (gate-all skip list)
+
+== REDIRECT-CHECKS: ALL PASS (14 passed) ==
+
+# gate-all baseline summary (live worktree @ 0e9ff4f after local casing fix, before content edits; full log in gate-before.txt)
+== ICP-CHECKS: ALL PASS (18 passed) ==
+== GEO-CHECKS: ALL PASS (30 passed) ==
+== REDIRECT-CHECKS: ALL PASS (14 passed) ==
+GATE-ALL: ALL PASS

@@ -84,7 +84,7 @@ Logo `<img>` keeps explicit width/height (442×34 header, 390×30 footer) to avo
           <li><a href="{DEPTH}news/index.html">News</a></li>
           <li><a href="{DEPTH}about/index.html">About</a></li>
           <li><a href="{DEPTH}contact/index.html">Contact</a></li>
-          <li><a href="mailto:alex.chong@summed-medtech.com">alex.chong@summed-medtech.com</a></li>
+          <li><a href="mailto:bd@summed-medtech.com">bd@summed-medtech.com</a></li>
         </ul>
       </div>
     </div>

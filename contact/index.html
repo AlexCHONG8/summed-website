@@ -108,7 +108,7 @@
       <div>
         <h2>Direct</h2>
         <p class="mt-24" style="font-size:17px"><strong>Email</strong><br><a href="mailto:bd@summed-medtech.com">bd@summed-medtech.com</a></p>
-        <p class="mt-24" style="font-size:17px"><strong>Phone / WhatsApp</strong><br>+86 186 1699 0383</p>
+        <p class="mt-24" style="font-size:17px"><strong>Phone / WhatsApp</strong><br><a href="tel:+8618616990383">+86 186 1699 0383</a> · <a href="https://wa.me/8618616990383" target="_blank" rel="noopener">WhatsApp</a></p>
         <p class="mt-24" style="font-size:17px"><strong>Address</strong><br>Room 201, 2nd Floor, Building 1, No. 1387, East Section of Sunshine Avenue,<br>Dipu Street, Anji County, Huzhou City,<br>Zhejiang Province, China</p>
       </div>
       <div>
@@ -116,22 +116,22 @@
         <form class="form-grid mt-24" id="contact-form" novalidate>
           <div class="form-field">
             <label for="cf-name">Name *</label>
-            <input type="text" id="cf-name" name="name" required>
+            <input type="text" id="cf-name" name="name" autocomplete="name" required>
             <span class="form-error" id="cf-name-err" hidden>Please enter your name.</span>
           </div>
           <div class="form-field">
             <label for="cf-company">Company *</label>
-            <input type="text" id="cf-company" name="company" required>
+            <input type="text" id="cf-company" name="company" autocomplete="organization" required>
             <span class="form-error" id="cf-company-err" hidden>Please enter your company.</span>
           </div>
           <div class="form-field" style="grid-column:1 / -1">
             <label for="cf-email">Email *</label>
-            <input type="email" id="cf-email" name="email" required>
+            <input type="email" id="cf-email" name="email" autocomplete="email" required>
             <span class="form-error" id="cf-email-err" hidden>Please enter a valid email.</span>
           </div>
           <div class="form-field" style="grid-column:1 / -1">
             <label for="cf-message">Message *</label>
-            <textarea id="cf-message" name="message" rows="6" required></textarea>
+            <textarea id="cf-message" name="message" rows="6" placeholder="Tell us your molecule or drug class, dose format, target market, and timeline." required></textarea>
             <span class="form-error" id="cf-message-err" hidden>Please enter a message.</span>
           </div>
           <div style="grid-column:1 / -1">

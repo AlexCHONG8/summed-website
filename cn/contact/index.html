@@ -108,7 +108,7 @@
       <div>
         <h2>直接联系</h2>
         <p class="mt-24" style="font-size:17px"><strong>邮箱</strong><br><a href="mailto:bd@summed-medtech.com">bd@summed-medtech.com</a></p>
-        <p class="mt-24" style="font-size:17px"><strong>电话 / WhatsApp</strong><br>+86 186 1699 0383</p>
+        <p class="mt-24" style="font-size:17px"><strong>电话 / WhatsApp</strong><br><a href="tel:+8618616990383">+86 186 1699 0383</a> · <a href="https://wa.me/8618616990383" target="_blank" rel="noopener">WhatsApp</a></p>
         <p class="mt-24" style="font-size:17px"><strong>地址</strong><br>浙江省湖州市安吉县递铺街道阳光大道东段1387号</p>
       </div>
       <div>
@@ -116,22 +116,22 @@
         <form class="form-grid mt-24" id="contact-form" novalidate>
           <div class="form-field">
             <label for="cf-name">姓名 *</label>
-            <input type="text" id="cf-name" name="name" required>
+            <input type="text" id="cf-name" name="name" autocomplete="name" required>
             <span class="form-error" id="cf-name-err" hidden>请输入您的姓名。</span>
           </div>
           <div class="form-field">
             <label for="cf-company">公司 *</label>
-            <input type="text" id="cf-company" name="company" required>
+            <input type="text" id="cf-company" name="company" autocomplete="organization" required>
             <span class="form-error" id="cf-company-err" hidden>请输入您的公司名称。</span>
           </div>
           <div class="form-field" style="grid-column:1 / -1">
             <label for="cf-email">邮箱 *</label>
-            <input type="email" id="cf-email" name="email" required>
+            <input type="email" id="cf-email" name="email" autocomplete="email" required>
             <span class="form-error" id="cf-email-err" hidden>请输入有效的邮箱地址。</span>
           </div>
           <div class="form-field" style="grid-column:1 / -1">
             <label for="cf-message">留言 *</label>
-            <textarea id="cf-message" name="message" rows="6" required></textarea>
+            <textarea id="cf-message" name="message" rows="6" placeholder="请简述分子或药物类别、剂型、目标市场与时间表。" required></textarea>
             <span class="form-error" id="cf-message-err" hidden>请输入留言内容。</span>
           </div>
           <div style="grid-column:1 / -1">

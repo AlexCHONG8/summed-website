@@ -6,7 +6,7 @@ function composeContactMailto(data) {
     '\nEmail: ' + data.email +
     '\n\n' + data.message.slice(0, 1500);
   var subject = 'Program inquiry — ' + data.company;
-  return 'mailto:alex.chong@summed-medtech.com?subject=' +
+  return 'mailto:bd@summed-medtech.com?subject=' +
     encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
 }
 

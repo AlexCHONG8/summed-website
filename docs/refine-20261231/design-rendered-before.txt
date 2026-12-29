@@ -1,0 +1,1010 @@
+===== 404.html @ 1440x900 =====
+===== 404.html @ 390x844 =====
+===== about/index.html @ 1440x900 =====
+
+http://localhost:8766/about/index.html
+  [line-length] ~96 chars on 3 of 4 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+
+1 anti-pattern found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/about/index.html
+  [unbalanced-heading] last of 2 lines is 28% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [straggler] "markets." alone on the last of 4 lines (9% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+2 advisory notes. Suppress with --no-advisory.
+===== about/index.html @ 390x844 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/about/index.html
+  [straggler] "pathway." alone on the last of 4 lines (22% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [unbalanced-heading] last of 2 lines is 30% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [unbalanced-heading] last of 3 lines is 23% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [unbalanced-heading] last of 2 lines is 16% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [straggler] "markets." alone on the last of 3 lines (26% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+5 advisory notes. Suppress with --no-advisory.
+===== answers/anji-plant-audit-quality-system/index.html @ 1440x900 =====
+
+http://localhost:8766/answers/anji-plant-audit-quality-system/index.html
+  [line-length] ~86 chars on 2 of 5 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+  [line-length] ~99 chars on 3 of 4 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+  [line-length] ~96 chars on 3 of 4 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+
+3 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/answers/anji-plant-audit-quality-system/index.html
+  [unbalanced-heading] last of 3 lines is 26% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [straggler] "support." alone on the last of 5 lines (10% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "specification." alone on the last of 4 lines (13% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [unbalanced-heading] last of 3 lines is 23% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+
+4 advisory notes. Suppress with --no-advisory.
+===== answers/anji-plant-audit-quality-system/index.html @ 390x844 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/answers/anji-plant-audit-quality-system/index.html
+  [unbalanced-heading] last of 2 lines is 33% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+
+1 advisory note. Suppress with --no-advisory.
+===== answers/disposable-vs-reusable-pen-injector/index.html @ 1440x900 =====
+
+http://localhost:8766/answers/disposable-vs-reusable-pen-injector/index.html
+  [line-length] ~89 chars on 2 of 5 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+  [line-length] ~97 chars on 4 of 5 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+
+2 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/answers/disposable-vs-reusable-pen-injector/index.html
+  [straggler] "bids." alone on the last of 5 lines (6% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+1 advisory note. Suppress with --no-advisory.
+===== answers/disposable-vs-reusable-pen-injector/index.html @ 390x844 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/answers/disposable-vs-reusable-pen-injector/index.html
+  [straggler] "s." alone on the last of 5 lines (4% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "platform." alone on the last of 4 lines (23% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+2 advisory notes. Suppress with --no-advisory.
+===== answers/dual-chamber-pen-injector/index.html @ 1440x900 =====
+
+http://localhost:8766/answers/dual-chamber-pen-injector/index.html
+  [line-length] ~90 chars on 2 of 4 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+  [line-length] ~97 chars on 2 of 3 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+  [line-length] ~96 chars on 5 of 5 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+
+3 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/answers/dual-chamber-pen-injector/index.html
+  [unbalanced-heading] last of 3 lines is 29% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [unbalanced-heading] last of 2 lines is 20% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+
+2 advisory notes. Suppress with --no-advisory.
+===== answers/dual-chamber-pen-injector/index.html @ 390x844 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/answers/dual-chamber-pen-injector/index.html
+  [unbalanced-heading] last of 3 lines is 28% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+
+1 advisory note. Suppress with --no-advisory.
+===== answers/how-to-start-pen-injector-oem-project/index.html @ 1440x900 =====
+
+http://localhost:8766/answers/how-to-start-pen-injector-oem-project/index.html
+  [line-length] ~89 chars on 3 of 5 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+  [line-length] ~95 chars on 3 of 5 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+
+2 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/answers/how-to-start-pen-injector-oem-project/index.html
+  [unbalanced-heading] last of 2 lines is 32% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [unbalanced-heading] last of 2 lines is 18% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+
+2 advisory notes. Suppress with --no-advisory.
+===== answers/how-to-start-pen-injector-oem-project/index.html @ 390x844 =====
+===== answers/index.html @ 1440x900 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/answers/index.html
+  [straggler] "program." alone on the last of 3 lines (18% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "registration." alone on the last of 3 lines (24% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+2 advisory notes. Suppress with --no-advisory.
+===== answers/index.html @ 390x844 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/answers/index.html
+  [straggler] "it." alone on the last of 3 lines (5% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [unbalanced-heading] last of 2 lines is 14% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [unbalanced-heading] last of 2 lines is 17% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [unbalanced-heading] last of 2 lines is 27% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [unbalanced-heading] last of 2 lines is 34% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+
+5 advisory notes. Suppress with --no-advisory.
+===== answers/pen-injector-oem-faq-12-questions/index.html @ 1440x900 =====
+
+http://localhost:8766/answers/pen-injector-oem-faq-12-questions/index.html
+  [line-length] ~97 chars on 2 of 3 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+  [line-length] ~99 chars on 4 of 5 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+  [line-length] ~99 chars on 2 of 3 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+  [line-length] ~96 chars on 3 of 4 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+  [line-length] ~99 chars on 2 of 3 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+  [line-length] ~99 chars on 3 of 4 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+  [line-length] ~97 chars on 4 of 5 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+  [line-length] ~97 chars on 3 of 4 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+  [line-length] ~100 chars on 4 of 4 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+  [line-length] ~102 chars on 3 of 4 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+  [line-length] ~98 chars on 4 of 4 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+
+11 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/answers/pen-injector-oem-faq-12-questions/index.html
+  [unbalanced-heading] last of 2 lines is 15% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [unbalanced-heading] last of 2 lines is 34% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [unbalanced-heading] last of 2 lines is 30% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [straggler] "commit." alone on the last of 5 lines (9% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+4 advisory notes. Suppress with --no-advisory.
+===== answers/pen-injector-oem-faq-12-questions/index.html @ 390x844 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/answers/pen-injector-oem-faq-12-questions/index.html
+  [unbalanced-heading] last of 2 lines is 34% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [straggler] "program." alone on the last of 10 lines (21% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+2 advisory notes. Suppress with --no-advisory.
+===== answers/pen-injector-oem-moq-dmf-lead-time/index.html @ 1440x900 =====
+
+http://localhost:8766/answers/pen-injector-oem-moq-dmf-lead-time/index.html
+  [line-length] ~96 chars on 3 of 3 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+  [line-length] ~96 chars on 3 of 4 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+  [line-length] ~99 chars on 3 of 4 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+
+3 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/answers/pen-injector-oem-moq-dmf-lead-time/index.html
+  [straggler] "market." alone on the last of 4 lines (8% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+1 advisory note. Suppress with --no-advisory.
+===== answers/pen-injector-oem-moq-dmf-lead-time/index.html @ 390x844 =====
+===== capabilities/index.html @ 1440x900 =====
+
+http://localhost:8766/capabilities/index.html
+  [line-length] ~97 chars on 2 of 3 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+
+1 anti-pattern found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/capabilities/index.html
+  [straggler] "system." alone on the last of 3 lines (8% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "tooling." alone on the last of 4 lines (16% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [unbalanced-heading] last of 2 lines is 13% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [straggler] "filings." alone on the last of 3 lines (14% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "expect." alone on the last of 3 lines (16% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [unbalanced-heading] last of 2 lines is 24% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+
+6 advisory notes. Suppress with --no-advisory.
+===== capabilities/index.html @ 390x844 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/capabilities/index.html
+  [straggler] "them." alone on the last of 5 lines (14% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+1 advisory note. Suppress with --no-advisory.
+===== cn/404.html @ 1440x900 =====
+===== cn/404.html @ 390x844 =====
+===== cn/about/index.html @ 1440x900 =====
+===== cn/about/index.html @ 390x844 =====
+===== cn/answers/anji-plant-audit-quality-system/index.html @ 1440x900 =====
+===== cn/answers/anji-plant-audit-quality-system/index.html @ 390x844 =====
+===== cn/answers/disposable-vs-reusable-pen-injector/index.html @ 1440x900 =====
+===== cn/answers/disposable-vs-reusable-pen-injector/index.html @ 390x844 =====
+===== cn/answers/dual-chamber-pen-injector/index.html @ 1440x900 =====
+===== cn/answers/dual-chamber-pen-injector/index.html @ 390x844 =====
+===== cn/answers/how-to-start-pen-injector-oem-project/index.html @ 1440x900 =====
+===== cn/answers/how-to-start-pen-injector-oem-project/index.html @ 390x844 =====
+===== cn/answers/index.html @ 1440x900 =====
+===== cn/answers/index.html @ 390x844 =====
+===== cn/answers/pen-injector-oem-faq-12-questions/index.html @ 1440x900 =====
+===== cn/answers/pen-injector-oem-faq-12-questions/index.html @ 390x844 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/cn/answers/pen-injector-oem-faq-12-questions/index.html
+  [straggler] "Chamber。或直接前往联系我们。" alone on the last of 3 lines (16% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+1 advisory note. Suppress with --no-advisory.
+===== cn/answers/pen-injector-oem-moq-dmf-lead-time/index.html @ 1440x900 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/cn/answers/pen-injector-oem-moq-dmf-lead-time/index.html
+  [unbalanced-heading] last of 2 lines is 14% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+
+1 advisory note. Suppress with --no-advisory.
+===== cn/answers/pen-injector-oem-moq-dmf-lead-time/index.html @ 390x844 =====
+===== cn/capabilities/index.html @ 1440x900 =====
+===== cn/capabilities/index.html @ 390x844 =====
+===== cn/contact/index.html @ 1440x900 =====
+===== cn/contact/index.html @ 390x844 =====
+===== cn/index.html @ 1440x900 =====
+===== cn/index.html @ 390x844 =====
+===== cn/news/index.html @ 1440x900 =====
+===== cn/news/index.html @ 390x844 =====
+===== cn/products/dual-chamber/index.html @ 1440x900 =====
+===== cn/products/dual-chamber/index.html @ 390x844 =====
+===== cn/products/esimject/index.html @ 1440x900 =====
+===== cn/products/esimject/index.html @ 390x844 =====
+===== cn/products/esyrpen/index.html @ 1440x900 =====
+===== cn/products/esyrpen/index.html @ 390x844 =====
+===== cn/products/index.html @ 1440x900 =====
+===== cn/products/index.html @ 390x844 =====
+===== cn/products/multtipen/index.html @ 1440x900 =====
+===== cn/products/multtipen/index.html @ 390x844 =====
+===== cn/products/simject/index.html @ 1440x900 =====
+===== cn/products/simject/index.html @ 390x844 =====
+===== contact/index.html @ 1440x900 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/contact/index.html
+  [straggler] "bd@summed-medtech.com." alone on the last of 2 lines (16% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+1 advisory note. Suppress with --no-advisory.
+===== contact/index.html @ 390x844 =====
+===== index.html @ 1440x900 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/index.html
+  [straggler] "production." alone on the last of 3 lines (14% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [unbalanced-heading] last of 2 lines is 18% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [straggler] "path." alone on the last of 3 lines (11% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [unbalanced-heading] last of 2 lines is 25% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [straggler] "freeze." alone on the last of 4 lines (15% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "system." alone on the last of 3 lines (17% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+6 advisory notes. Suppress with --no-advisory.
+===== index.html @ 390x844 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/index.html
+  [straggler] "variant." alone on the last of 3 lines (18% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "workflow." alone on the last of 3 lines (24% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "plan." alone on the last of 4 lines (12% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "controls." alone on the last of 2 lines (22% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "markets." alone on the last of 2 lines (25% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+5 advisory notes. Suppress with --no-advisory.
+===== news/index.html @ 1440x900 =====
+===== news/index.html @ 390x844 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/news/index.html
+  [straggler] "Medtech." alone on the last of 3 lines (27% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+1 advisory note. Suppress with --no-advisory.
+===== products/dual-chamber/index.html @ 1440x900 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/products/dual-chamber/index.html
+  [unbalanced-heading] last of 2 lines is 23% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [unbalanced-heading] last of 2 lines is 33% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [unbalanced-heading] last of 2 lines is 28% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [unbalanced-heading] last of 2 lines is 10% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [straggler] "shape." alone on the last of 2 lines (8% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+5 advisory notes. Suppress with --no-advisory.
+===== products/dual-chamber/index.html @ 390x844 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/products/dual-chamber/index.html
+  [straggler] "bubbles." alone on the last of 4 lines (29% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "syringe" alone on the last of 2 lines (22% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "stage." alone on the last of 4 lines (15% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+3 advisory notes. Suppress with --no-advisory.
+===== products/esimject/index.html @ 1440x900 =====
+
+http://localhost:8766/products/esimject/index.html
+  [line-length] ~91 chars on 2 of 3 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+
+1 anti-pattern found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/products/esimject/index.html
+  [straggler] "program." alone on the last of 3 lines (11% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [unbalanced-heading] last of 2 lines is 19% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+
+2 advisory notes. Suppress with --no-advisory.
+===== products/esimject/index.html @ 390x844 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/products/esimject/index.html
+  [straggler] "pathways." alone on the last of 6 lines (27% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "variant." alone on the last of 3 lines (21% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "device." alone on the last of 3 lines (20% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+3 advisory notes. Suppress with --no-advisory.
+===== products/esyrpen/index.html @ 1440x900 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/products/esyrpen/index.html
+  [straggler] "device." alone on the last of 2 lines (9% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+1 advisory note. Suppress with --no-advisory.
+===== products/esyrpen/index.html @ 390x844 =====
+===== products/index.html @ 1440x900 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/products/index.html
+  [straggler] "applications." alone on the last of 3 lines (28% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+1 advisory note. Suppress with --no-advisory.
+===== products/index.html @ 390x844 =====
+===== products/multtipen/index.html @ 1440x900 =====
+
+http://localhost:8766/products/multtipen/index.html
+  [line-length] ~95 chars on 2 of 2 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+
+1 anti-pattern found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/products/multtipen/index.html
+  [straggler] "submission." alone on the last of 4 lines (16% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [unbalanced-heading] last of 2 lines is 20% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+
+2 advisory notes. Suppress with --no-advisory.
+===== products/multtipen/index.html @ 390x844 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/products/multtipen/index.html
+  [unbalanced-heading] last of 2 lines is 32% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+
+1 advisory note. Suppress with --no-advisory.
+===== products/simject/index.html @ 1440x900 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/products/simject/index.html
+  [unbalanced-heading] last of 2 lines is 13% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [unbalanced-heading] last of 2 lines is 25% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [straggler] "Asia." alone on the last of 2 lines (10% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+3 advisory notes. Suppress with --no-advisory.
+===== products/simject/index.html @ 390x844 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/products/simject/index.html
+  [unbalanced-heading] last of 2 lines is 28% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [straggler] "counts." alone on the last of 5 lines (19% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "sponsors." alone on the last of 4 lines (25% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "plan." alone on the last of 5 lines (13% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+4 advisory notes. Suppress with --no-advisory.
+===== ru/404.html @ 1440x900 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/ru/404.html
+  [straggler] "переехало." alone on the last of 2 lines (15% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+1 advisory note. Suppress with --no-advisory.
+===== ru/404.html @ 390x844 =====
+===== ru/about/index.html @ 1440x900 =====
+
+http://localhost:8766/ru/about/index.html
+  [line-length] ~90 chars on 3 of 4 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+
+1 anti-pattern found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/ru/about/index.html
+  [unbalanced-heading] last of 3 lines is 31% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [unbalanced-heading] last of 2 lines is 20% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [straggler] "изделий." alone on the last of 3 lines (20% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [unbalanced-heading] last of 2 lines is 28% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+
+4 advisory notes. Suppress with --no-advisory.
+===== ru/about/index.html @ 390x844 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/ru/about/index.html
+  [unbalanced-heading] last of 2 lines is 31% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [unbalanced-heading] last of 2 lines is 28% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+
+2 advisory notes. Suppress with --no-advisory.
+===== ru/answers/anji-plant-audit-quality-system/index.html @ 1440x900 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/ru/answers/anji-plant-audit-quality-system/index.html
+  [straggler] "III)." alone on the last of 6 lines (3% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [unbalanced-heading] last of 2 lines is 29% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [unbalanced-heading] last of 2 lines is 23% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+
+3 advisory notes. Suppress with --no-advisory.
+===== ru/answers/anji-plant-audit-quality-system/index.html @ 390x844 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/ru/answers/anji-plant-audit-quality-system/index.html
+  [straggler] "2026-12-29." alone on the last of 3 lines (26% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+1 advisory note. Suppress with --no-advisory.
+===== ru/answers/disposable-vs-reusable-pen-injector/index.html @ 1440x900 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/ru/answers/disposable-vs-reusable-pen-injector/index.html
+  [straggler] "предложений." alone on the last of 6 lines (17% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [unbalanced-heading] last of 2 lines is 29% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [unbalanced-heading] last of 2 lines is 23% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+
+3 advisory notes. Suppress with --no-advisory.
+===== ru/answers/disposable-vs-reusable-pen-injector/index.html @ 390x844 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/ru/answers/disposable-vs-reusable-pen-injector/index.html
+  [unbalanced-heading] last of 2 lines is 16% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [straggler] "2026-12-29." alone on the last of 3 lines (26% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+2 advisory notes. Suppress with --no-advisory.
+===== ru/answers/dual-chamber-pen-injector/index.html @ 1440x900 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/ru/answers/dual-chamber-pen-injector/index.html
+  [unbalanced-heading] last of 3 lines is 29% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [straggler] "Chamber." alone on the last of 7 lines (10% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [unbalanced-heading] last of 2 lines is 23% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+
+3 advisory notes. Suppress with --no-advisory.
+===== ru/answers/dual-chamber-pen-injector/index.html @ 390x844 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/ru/answers/dual-chamber-pen-injector/index.html
+  [straggler] "пациента." alone on the last of 11 lines (27% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "2026-12-29." alone on the last of 3 lines (26% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+2 advisory notes. Suppress with --no-advisory.
+===== ru/answers/how-to-start-pen-injector-oem-project/index.html @ 1440x900 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/ru/answers/how-to-start-pen-injector-oem-project/index.html
+  [unbalanced-heading] last of 2 lines is 30% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [unbalanced-heading] last of 2 lines is 25% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [unbalanced-heading] last of 2 lines is 33% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [straggler] "секунды." alone on the last of 4 lines (20% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [unbalanced-heading] last of 2 lines is 23% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+
+5 advisory notes. Suppress with --no-advisory.
+===== ru/answers/how-to-start-pen-injector-oem-project/index.html @ 390x844 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/ru/answers/how-to-start-pen-injector-oem-project/index.html
+  [unbalanced-heading] last of 2 lines is 27% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [straggler] "2026-12-29." alone on the last of 3 lines (26% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+2 advisory notes. Suppress with --no-advisory.
+===== ru/answers/index.html @ 1440x900 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/ru/answers/index.html
+  [unbalanced-heading] last of 3 lines is 33% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [straggler] "досье." alone on the last of 4 lines (14% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "сообщении." alone on the last of 3 lines (29% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [unbalanced-heading] last of 2 lines is 23% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+
+4 advisory notes. Suppress with --no-advisory.
+===== ru/answers/index.html @ 390x844 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/ru/answers/index.html
+  [straggler] "досье." alone on the last of 5 lines (18% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "2026-12-29." alone on the last of 3 lines (26% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+2 advisory notes. Suppress with --no-advisory.
+===== ru/answers/pen-injector-oem-faq-12-questions/index.html @ 1440x900 =====
+
+http://localhost:8766/ru/answers/pen-injector-oem-faq-12-questions/index.html
+  [line-length] ~86 chars on 2 of 5 rendered lines (aim for <80)
+    → Text lines wider than ~80 characters are hard to read. The eye loses its place tracking back to the start of the next line, so it is measured on the lines that rendered and charged when more than one of them runs long. Add a max-width (65ch to 75ch) to text containers.
+
+1 anti-pattern found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/ru/answers/pen-injector-oem-faq-12-questions/index.html
+  [unbalanced-heading] last of 3 lines is 22% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [straggler] "ним." alone on the last of 5 lines (6% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "производство." alone on the last of 7 lines (15% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [unbalanced-heading] last of 2 lines is 27% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [straggler] "конфиденциальности." alone on the last of 5 lines (24% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [unbalanced-heading] last of 2 lines is 23% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+
+6 advisory notes. Suppress with --no-advisory.
+===== ru/answers/pen-injector-oem-faq-12-questions/index.html @ 390x844 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/ru/answers/pen-injector-oem-faq-12-questions/index.html
+  [straggler] "ним." alone on the last of 11 lines (13% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "пациента." alone on the last of 7 lines (25% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "устройств." alone on the last of 13 lines (26% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "мощности." alone on the last of 13 lines (27% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [unbalanced-heading] last of 2 lines is 15% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [straggler] "контактов." alone on the last of 4 lines (30% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "2026-12-29." alone on the last of 3 lines (26% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+7 advisory notes. Suppress with --no-advisory.
+===== ru/answers/pen-injector-oem-moq-dmf-lead-time/index.html @ 1440x900 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/ru/answers/pen-injector-oem-moq-dmf-lead-time/index.html
+  [unbalanced-heading] last of 3 lines is 18% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [unbalanced-heading] last of 2 lines is 22% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [unbalanced-heading] last of 3 lines is 22% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [unbalanced-heading] last of 2 lines is 23% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+
+4 advisory notes. Suppress with --no-advisory.
+===== ru/answers/pen-injector-oem-moq-dmf-lead-time/index.html @ 390x844 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/ru/answers/pen-injector-oem-moq-dmf-lead-time/index.html
+  [straggler] "2026-12-29." alone on the last of 3 lines (26% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+1 advisory note. Suppress with --no-advisory.
+===== ru/capabilities/index.html @ 1440x900 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/ru/capabilities/index.html
+  [straggler] "Чжэцзян)." alone on the last of 4 lines (13% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "ним." alone on the last of 4 lines (10% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "заказчиков." alone on the last of 3 lines (14% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [unbalanced-heading] last of 2 lines is 20% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [straggler] "заказчики." alone on the last of 4 lines (27% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+5 advisory notes. Suppress with --no-advisory.
+===== ru/capabilities/index.html @ 390x844 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/ru/capabilities/index.html
+  [straggler] "оснастку." alone on the last of 5 lines (25% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "лиц." alone on the last of 6 lines (11% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+2 advisory notes. Suppress with --no-advisory.
+===== ru/contact/index.html @ 1440x900 =====
+===== ru/contact/index.html @ 390x844 =====
+===== ru/index.html @ 1440x900 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/ru/index.html
+  [unbalanced-heading] last of 2 lines is 34% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [straggler] "команды." alone on the last of 6 lines (21% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "досье." alone on the last of 6 lines (15% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [unbalanced-heading] last of 2 lines is 20% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+
+4 advisory notes. Suppress with --no-advisory.
+===== ru/index.html @ 390x844 =====
+Error: Protocol error: connection closed (WebSocket protocol error: Connection reset without closing handshake)
+===== ru/news/index.html @ 1440x900 =====
+===== ru/news/index.html @ 390x844 =====
+===== ru/products/dual-chamber/index.html @ 1440x900 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/ru/products/dual-chamber/index.html
+  [straggler] "пациент»." alone on the last of 4 lines (15% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+1 advisory note. Suppress with --no-advisory.
+===== ru/products/dual-chamber/index.html @ 390x844 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/ru/products/dual-chamber/index.html
+  [unbalanced-heading] last of 2 lines is 30% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [straggler] "пациент»." alone on the last of 7 lines (27% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "предметы" alone on the last of 2 lines (30% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+3 advisory notes. Suppress with --no-advisory.
+===== ru/products/esimject/index.html @ 1440x900 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/ru/products/esimject/index.html
+  [straggler] "программу." alone on the last of 4 lines (15% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "конфигурация." alone on the last of 4 lines (20% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "устройстве." alone on the last of 3 lines (26% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [unbalanced-heading] last of 2 lines is 21% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+
+4 advisory notes. Suppress with --no-advisory.
+===== ru/products/esimject/index.html @ 390x844 =====
+===== ru/products/esyrpen/index.html @ 1440x900 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/ru/products/esyrpen/index.html
+  [unbalanced-heading] last of 2 lines is 27% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [straggler] "доверяют." alone on the last of 3 lines (12% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "класса." alone on the last of 3 lines (10% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [unbalanced-heading] last of 2 lines is 27% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+
+4 advisory notes. Suppress with --no-advisory.
+===== ru/products/esyrpen/index.html @ 390x844 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/ru/products/esyrpen/index.html
+  [straggler] "класса." alone on the last of 5 lines (20% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [straggler] "Азии." alone on the last of 4 lines (15% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+2 advisory notes. Suppress with --no-advisory.
+===== ru/products/index.html @ 1440x900 =====
+===== ru/products/index.html @ 390x844 =====
+===== ru/products/multtipen/index.html @ 1440x900 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/ru/products/multtipen/index.html
+  [straggler] "изменений." alone on the last of 3 lines (17% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [unbalanced-heading] last of 2 lines is 27% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+
+2 advisory notes. Suppress with --no-advisory.
+===== ru/products/multtipen/index.html @ 390x844 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/ru/products/multtipen/index.html
+  [unbalanced-heading] last of 2 lines is 21% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [straggler] "ручку." alone on the last of 6 lines (16% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+
+2 advisory notes. Suppress with --no-advisory.
+===== ru/products/simject/index.html @ 1440x900 =====
+
+0 anti-patterns found.
+
+── Advisory (not counted as failures) ──
+
+http://localhost:8766/ru/products/simject/index.html
+  [unbalanced-heading] last of 2 lines is 17% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+  [straggler] "заказчиков." alone on the last of 3 lines (16% of the measure)
+    → The last line of this paragraph holds one word, which leaves a hole under the block. Set text-wrap: pretty on body copy (Chrome, Safari) to pull a word down beside it. Where a browser ignores it, edit the last sentence or bind the last two words with a no-break space. Keep it if the break is intended.
+  [unbalanced-heading] last of 2 lines is 34% as wide as the line above
+    → This heading wraps with its last line far shorter than the line above, often one word alone. Set text-wrap: balance on headings so the lines come out near even, or rewrite it to fit. Keep it if the break carries weight on purpose.
+
+3 advisory notes. Suppress with --no-advisory.
+===== ru/products/simject/index.html @ 390x844 =====
+DONE

@@ -1,0 +1,40 @@
+# Push and staging verification (A/B initial record)
+
+## Push A/B
+push_start=2026-12-30T01:12:39Z
+head_sha=8f15d8094f01f60a8d15e8388cf700efc178b907
+--- attempt 1 2026-12-30T01:12:39Z
+To https://github.com/AlexCHONG8/summed-website.git
+   dc875f3..8f15d80  HEAD -> main
+push_exit=0
+remote_main=8f15d8094f01f60a8d15e8388cf700efc178b907
+head_sha=8f15d8094f01f60a8d15e8388cf700efc178b907
+
+## Commits in this push
+8f15d80 docs(cleanup): record post-fix case check and acceptance evidence
+d74a3dc cleanup: close audit #8/#9/#13/#15/#16/#17/#18/#20 with evidence
+
+## Staging verification
+checked_at=2026-12-30T01:14:08Z
+base=https://alexchong8.github.io/summed-website
+200 / bytes=13695
+200 /contact/ bytes=9360
+200 /products/ bytes=8721
+200 /answers/pen-injector-oem-faq-12-questions/ bytes=24771
+200 /cn/products/esimject/ bytes=10129
+200 /ru/products/esimject/ bytes=13316
+200 /cn/contact/ bytes=9346
+200 /ru/contact/ bytes=10756
+200 /assets/css/site.css bytes=14892
+200 /assets/js/site.js bytes=6051
+404 /tools/fixtures/bad_content.html bytes=4948
+--- content assertions
+en_contact_copy_email_markup=1 en_contact_copy_email_label=1
+cn_product_descriptor=3 ru_product_descriptor=2
+faq_bare_titlecase_dual_chamber=0 faq_pen_injector=7
+css_brand_text_token=1
+cn_plan_blocked_terms=0 ru_plan_blocked_terms=0
+
+## Notes
+- Deleted fixture URL /tools/fixtures/bad_content.html returned HTTP 404 on staging (deploy confirmed at 2026-12-30T01:13:46Z when /contact/ exposed id="copy-email").
+- No production DNS/ICP changes were made; only GitHub Pages branch content was pushed.

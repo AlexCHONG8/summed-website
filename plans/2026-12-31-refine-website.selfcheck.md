@@ -92,7 +92,7 @@ Totals in first commit `c951a84`: **56 files changed, +2521/−136** (41 tracked
 - Reproducible tool: `tools/check-links.py` (`python3 tools/check-links.py .`).
 - Independent review: `plans/2026-12-31-refine-website.review.md`.
 - Staging URL: `https://alexchong8.github.io/summed-website/`.
-- Commit/push: `c951a84` (`0e9ff4f..c951a84`, 56 files, +2521/−136) pushed to `origin/main` on retry 3 after two transient GitHub connect failures (2026-12-30 07:47 CST, `PUSH_EXIT=0`). `origin/main = c951a84`; staging verified `/contact/` HTTP 200 with `tel:+8618616990383` / `wa.me/8618616990383` and `site.js` → `mailto:bd@summed-medtech.com`. Follow-up review-fix commit on top of `c951a84` adds the B1 12-file cleanup + evidence/tool/review updates and is pushed to `origin/main`; details in `docs/refine-20261231/git-log-push.txt`.
+- Commit/push: `c951a84` (`0e9ff4f..c951a84`, 56 files, +2521/−136) pushed to `origin/main` on retry 3 after two transient GitHub connect failures (2026-12-30 07:47 CST, `PUSH_EXIT=0`). Follow-up `bb89e55` (`c951a84..bb89e55`, 23 files, +284/−49) adds the B1 12-file cleanup + evidence/tool updates; pushed on attempt 1 (2026-12-30 08:02 CST, `PUSH_EXIT=0`, `origin/main = bb89e55`). Cumulative `0e9ff4f..bb89e55`: 65 files, +2772/−152. Staging after `bb89e55`: all 12 changed pages show the new 3-step/format wording with 0 banned chamber terms; `/contact/` HTTP 200 with `tel:+8618616990383` / `wa.me/8618616990383`; `site.js` → `mailto:bd@summed-medtech.com`. Final evidence/reviewer sign-off commit and push log follow in the last commit on `origin/main`; details in `docs/refine-20261231/git-log-push.txt`.
 
 ### 3.5 Open items handed off (not fixed)
 
@@ -105,4 +105,4 @@ Totals in first commit `c951a84`: **56 files changed, +2521/−136** (41 tracked
 ## Gate 4 — Independent review
 
 - Fresh independent subagent `reviewer` (not fork) reviewed `c951a84` and wrote `plans/2026-12-31-refine-website.review.md`: initial verdict **BLOCK** (B1 three-language eSimDuo chamber-internal wording; B2 evidence/selfcheck not in pushed commit; S1 totals, S2 reproducible link check, S3 audit markdown).
-- Fixes applied: B1 12-page three-language cleanup with gate-all + rendered rescan; B2 follow-up commit/push with all evidence; S1 totals updated; S2 `tools/check-links.py` committed and used; S3 markdown fixed. Re-review requested for the follow-up commit.
+- Fixes applied: B1 12-page three-language cleanup with gate-all + rendered rescan; B2 follow-up `bb89e55` committed/pushed with all evidence; S1 totals updated; S2 `tools/check-links.py` committed and used; S3 markdown fixed. Re-review requested for `bb89e55` (and final evidence commit).

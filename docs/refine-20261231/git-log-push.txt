@@ -16,3 +16,33 @@ staging_url: https://alexchong8.github.io/summed-website/
 # staging verification 2026-12-30 07:49:36 CST
 GET https://alexchong8.github.io/summed-website/contact/ -> HTTP 200 (8792 bytes); contains tel:+8618616990383 and wa.me/8618616990383; old alex.chong@ count=0
 GET https://alexchong8.github.io/summed-website/assets/js/site.js -> mailto:bd@summed-medtech.com?subject=
+
+# follow-up review-fix commit F (B1 12-page cleanup + evidence/tool)
+# git push origin HEAD:main (retry after transient GitHub connectivity failure)
+=== attempt 1 2026-12-30 08:02:26 CST ===
+To https://github.com/AlexCHONG8/summed-website.git
+   c951a84..bb89e55  HEAD -> main
+PUSH_EXIT=0
+=== remote 2026-12-30 08:02:29 CST ===
+bb89e55b65bd349a4d22b00bac9ebb361bf39926	refs/heads/main
+LS_REMOTE_EXIT=0
+HEAD: bb89e55b65bd349a4d22b00bac9ebb361bf39926
+origin/main: bb89e55b65bd349a4d22b00bac9ebb361bf39926
+staging_url: https://alexchong8.github.io/summed-website/
+# staging verification after F push
+staging verification 2026-12-30 08:04:47 CST
+GET /answers/index.html -> HTTP 200; new wording present; banned present=0; bytes=10682
+GET /cn/answers/index.html -> HTTP 200; new wording present; banned present=0; bytes=9182
+GET /ru/answers/index.html -> HTTP 200; new wording present; banned present=0; bytes=10922
+GET /answers/pen-injector-oem-faq-12-questions/ -> HTTP 200; new wording present; banned present=0; bytes=24628
+GET /cn/answers/pen-injector-oem-faq-12-questions/ -> HTTP 200; new wording present; banned present=0; bytes=16446
+GET /ru/answers/pen-injector-oem-faq-12-questions/ -> HTTP 200; new wording present; banned present=0; bytes=23123
+GET /answers/dual-chamber-pen-injector/ -> HTTP 200; new wording present; banned present=0; bytes=11305
+GET /cn/answers/dual-chamber-pen-injector/ -> HTTP 200; new wording present; banned present=0; bytes=9288
+GET /ru/answers/dual-chamber-pen-injector/ -> HTTP 200; new wording present; banned present=0; bytes=11527
+GET / -> HTTP 200; new wording present; banned present=0; bytes=13591
+GET /cn/index.html -> HTTP 200; new wording present; banned present=0; bytes=11153
+GET /ru/index.html -> HTTP 200; new wording present; banned present=0; bytes=14016
+GET /contact/ -> HTTP 200 (8716 bytes); tel:+8618616990383=1; wa.me/8618616990383=1; old alex.chong@=0
+GET /assets/js/site.js -> HTTP 200; mailto:bd@summed-medtech.com?subject= 1
+STAGING_OK

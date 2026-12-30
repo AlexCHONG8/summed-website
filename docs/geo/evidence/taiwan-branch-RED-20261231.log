@@ -1,0 +1,27 @@
+[PASS] T00 文件清单非空
+[PASS] T01 无假备案号占位符
+[PASS] T02 每个 footer-legal 都有 ICP 链接
+[PASS] T03 ICP 链接与号码格式正确
+[PASS] T03b 每个 footer-legal 页恰有 1 个 ICP 锚点
+[PASS] T03c 全站 ICP 锚点总数 == footer-legal 页数（无游离锚点）
+[PASS] T04 EN/RU 页脚含法律主体全称
+[PASS] T05 台湾 token 只出现在 Taiwan branch 声明里（旧站残留可能为 0）
+[PASS] T06 全站无 Shanghai/上海时期表述（站点级禁词）
+[PASS] T07 CN 页脚保留中文版权行
+[PASS] T08 无错误中文主体名变体
+[PASS] T09 Organization JSON-LD 均带 legalName
+[PASS] T09b 存在 Organization 块且 Brand 块不带 legalName
+[FAIL] T09c 每个可索引内容页都有 Organization 实体锚点 — 缺: ['vote/chooser-archive-20261231-v2.html']
+[PASS] T10 canonical 规范（无双斜杠/无 github.io/指向生产域）
+[PASS] T10b canonical 数量 > 0
+[PASS] T10c 404 页有 canonical 且指向生产域
+[PASS] T10d 404 页带 robots noindex
+[PASS] T11 分支声明排在浙江主法律主体之后
+[PASS] T12 页脚法律主体块内主体全称在台湾之前
+[PASS] T13 Organization 主 address 不是台湾（addressCountry=CN）
+[PASS] T14 subOrganization 分支合法（name+TW+parent→浙江）
+[FAIL] T15 三语 Contact 页有台湾分支声明且浙江在前 — 异常: ['contact/index.html: 无分支声明', 'cn/contact/index.html: 无分支声明', 'ru/contact/index.html: 无分支声明']
+[PASS] T16 台湾/桃园不得被写成 HQ/总部
+[FAIL] T17 台湾分支声明已落地（页数>0 且 JSON-LD subOrganization>0） — 页数=0 subOrganization=0
+
+== ICP-CHECKS: 3 FAILED (22 passed) ==

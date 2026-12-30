@@ -33,6 +33,7 @@ run_gate () {
   fi
 }
 run_gate docs/geo/icp-checks.py     icp-checks      # 备案号 / 法律主体消歧 / 台湾·上海残留
+run_gate docs/geo/answers-checks.py answers-checks  # Answer Hub 21 页 / A7 台湾 token 只准在分支声明里
 run_gate docs/geo/geo-checks.py     geo-checks      # canonical / hreflang / sitemap / 禁词 / Answer Hub
 run_gate docs/geo/redirect-checks.py redirect-checks # 144 跳转 stub 的大小写与清单一致性
 

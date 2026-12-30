@@ -11,7 +11,9 @@
   A4  内容页有 FAQPage JSON-LD（hub 页除外），Question 数与 EN 对应页一致 + BreadcrumbList
   A5  CN/RU 页 JSON-LD 带 inLanguage（zh-CN / ru）
   A6  每页有 ICP 链接 + 正确法律主体名（CN=浙江森迈合创医疗科技有限公司，EN/RU=Zhejiang Summed Medtech Co., Ltd.）
-  A7  全站禁词: 上海总部/Shanghai-based/错体中文名/Taiwan/Taoyuan/summed-tech.com.tw；21 页另禁 上海/Shanghai 任何写法
+  A7  全站禁词: 上海总部/Shanghai-based/错体中文名；台湾 token（Taiwan/Taoyuan/summed-tech.com.tw/
+      台湾/桃园）只准出现在合法 Taiwan branch 声明里（2026-12-31 item 73），旧站残留写法零容忍；
+      21 页另禁 上海/Shanghai 任何写法
   A8  Reusable/可重复使用/многоразов 只归 eSyrpen/eSimject（行级归因启发式，照 geo-checks C09 扩展）
   A9  CN/RU 新页内链不指向 EN 页（唯一豁免: lang-switch 的 EN 按钮指向本页 EN 对应页）；目标文件必须存在
   A10 结构对齐 EN: H1 恰 1 且问句 / H2 数=EN / 表格行数=EN / 作者行 / 日期 2026-12-29 / 产品页+联系页内链
@@ -246,14 +248,25 @@ def main():
     check("A6 ICP link + correct legal entity name on all 21 pages", not bad, "; ".join(bad[:6]))
 
     # ---------- A7 全站禁词 ----------
+    # 2026-12-31（item 73，Alex 拍板：桃园 = 自营分支）：台湾 token 由「全站禁」改为
+    # 「只准出现在分支声明语境」，与 icp-checks T05/T11 同口径；旧站污染写法仍零容忍。
     site_bad, pages_bad = [], []
     tokens = ["上海总部", "Shanghai-based", "浙江森迈医疗科技有限公司",
-              "浙江森迈合创医疗有限公司", "Taiwan", "Taoyuan", "summed-tech.com.tw", "台湾"]
+              "浙江森迈合创医疗有限公司"]
+    tw_tokens = ["Taiwan", "Taoyuan", "summed-tech.com.tw", "台湾", "桃园", "桃園"]
+    branch_anchors = ["Taiwan branch", "台湾分公司", "Тайване"]
+    tw_legacy_bad = ["summed-tech.com.tw", "桃園", "info@summed", "Yiwen First St", "No.86-2"]
     files = [p.relative_to(ROOT).as_posix() for p in sorted(ROOT.rglob("*.html"))
              if not p.relative_to(ROOT).as_posix().startswith(("tools/", "docs/", "plans/"))]
     for rel in files:
         t = read(rel)
         hits = [k for k in tokens if k in t]
+        tw = [k for k in tw_tokens if k in t]
+        if tw and not any(a in t for a in branch_anchors):
+            hits.append("台湾 token 无分支声明:" + str(tw))
+        legacy = [k for k in tw_legacy_bad if k in t]
+        if legacy:
+            hits.append("旧站残留:" + str(legacy))
         if hits:
             site_bad.append(f"{rel}:{hits}")
     for _, _, rel in pages:
@@ -261,7 +274,7 @@ def main():
         hits = [k for k in ("上海", "Shanghai", "Шанха") if k in h]
         if hits:
             pages_bad.append(f"{rel}:{hits}")
-    check("A7 site-wide banned tokens absent (entity variants / Taiwan / Shanghai-HQ wording)",
+    check("A7 全站禁词（错体中文名 / 台湾 token 只准在分支声明里 / 旧站残留）",
           not site_bad, "; ".join(site_bad[:5]))
     check("A7b 21 answer pages mention no Shanghai wording at all", not pages_bad,
           "; ".join(pages_bad[:5]))

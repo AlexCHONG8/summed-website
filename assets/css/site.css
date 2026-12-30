@@ -365,6 +365,10 @@ p, li { text-wrap: pretty; }
 .site-footer a:hover { color: #FFFFFF; }
 .site-footer .footer-tag { color: var(--brand-pale); font-size: 16px; max-width: 40ch; margin-top: 12px; }
 .site-footer .footer-legal { border-top: 1px solid rgba(255, 255, 255, 0.18); margin-top: 40px; padding-top: 20px; font-size: 13px; color: var(--brand-pale); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+/* 2026-12-31 item 73：Taiwan branch 声明独立占一整行，不与版权行/备案号挤在一条线上 */
+.footer-legal .footer-branch { flex-basis: 100%; opacity: .82; }
+/* flex-basis 只在 flex 容器里生效；footer-legal 未声明 display:flex 的页面
+   （部分老页）分支行自然按块级独占一行，效果一致。 */
 
 /* ---------- contact form ---------- */
 

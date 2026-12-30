@@ -1,0 +1,9 @@
+===== contact/index.html @ 1440x900 =====
+===== contact/index.html @ 390x844 =====
+===== index.html @ 1440x900 =====
+
+http://localhost:8766/index.html
+  [low-contrast] 3.8:1 (need 4.5:1) — text #0080c0 on #e6f2fa
+    → Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.
+
+1 anti-pattern found.

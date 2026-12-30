@@ -1,0 +1,24 @@
+$ git branch -a -vv
++ AlexCHONG8/geo-answers-cnru                   396088e (/Users/alexm5/orca/workspaces/09_Website/geo-answers-cnru) sitemap: add 14 cn/ru answers URLs; extend geo-checks expected_urls whitelist
++ AlexCHONG8/geo-esimduo-term                   3d84666 (/Users/alexm5/orca/workspaces/09_Website/hammerhead) docs(geo): independent review PASS + minor fixes (task-gate gate 4)
++ AlexCHONG8/geo-external                       39e9ebe (/Users/alexm5/orca/workspaces/09_Website/geo-external) docs(geo): GEO external corroboration — directory matrix, listing payload, earned-media drafts, LinkedIn consistency
++ AlexCHONG8/geo-redirects                      3db8d3e (/Users/alexm5/orca/workspaces/09_Website/geo-redirects) geo-redirects: 48 old-URL static redirect stubs (144 incl. en/cn/ru twins)
++ AlexCHONG8/geo-week1                          d78698c (/Users/alexm5/orca/workspaces/09_Website/geo-week1) [origin/AlexCHONG8/geo-week1] Gate4 final fix: NEST Google freq 7->8 (G12 rerun surfaced real Wuxi NEST), add Wuxi NEST to G12 competitor cell, align NEST footnote across both docs
++ AlexCHONG8/item-109-v2-1                      0e9ff4f (/Users/alexm5/orca/workspaces/09_Website/gudgeon) Merge branch AlexCHONG8/geo-esimduo-term: eSimDuo naming + OSS/CDN runbook v2
++ AlexCHONG8/shareable-chooser-profile          dc875f3 (/Users/alexm5/orca/workspaces/09_Website/char) docs: record reviewer PASS at 73193fa and final Gate 4 close-out
+* AlexCHONG8/summed-site-refresh                dc875f3 docs: record reviewer PASS at 73193fa and final Gate 4 close-out
+  agent/uiux-fix-pass-75c0db7d0767              e5ae087 [fork/agent/uiux-fix-pass-75c0db7d0767] fix(site): apply Impeccable 4.8.0 audit — remove AI-pattern scaffolding
++ main                                          dc875f3 (/Users/alexm5/Summed/09_Website) [origin/main] docs: record reviewer PASS at 73193fa and final Gate 4 close-out
++ site-refresh-geo                              5c6a5f3 (/Users/alexm5/orca/workspaces/09_Website/site-refresh-geo) docs: finalize site-refresh selfcheck (commit hash, clean tree)
++ uiux-evidence-75c0db7d0767                    5bf5545 (/private/tmp/summed-evidence) [fork/uiux-evidence-75c0db7d0767] docs(uiux): refreshed after — CN/RU home
+  remotes/fork/agent/uiux-fix-pass-75c0db7d0767 e5ae087 fix(site): apply Impeccable 4.8.0 audit — remove AI-pattern scaffolding
+  remotes/fork/uiux-evidence-75c0db7d0767       5bf5545 docs(uiux): refreshed after — CN/RU home
+  remotes/origin/AlexCHONG8/geo-week1           d78698c Gate4 final fix: NEST Google freq 7->8 (G12 rerun surfaced real Wuxi NEST), add Wuxi NEST to G12 competitor cell, align NEST footnote across both docs
+  remotes/origin/HEAD                           -> origin/main
+  remotes/origin/main                           dc875f3 docs: record reviewer PASS at 73193fa and final Gate 4 close-out
+$ ancestor checks
+origin/AlexCHONG8/geo-week1: ancestor
+site-refresh-geo: not-ancestor
+uiux-evidence-75c0db7d0767: not-ancestor
+fork/agent/uiux-fix-pass-75c0db7d0767: not-ancestor
+fork/uiux-evidence-75c0db7d0767: not-ancestor

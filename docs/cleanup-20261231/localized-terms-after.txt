@@ -1,0 +1,12 @@
+$ grep CN/RU standard descriptors
+      89
+cn/products/esyrpen/index.html:6:<title>森迈医疗 — eSyrpen 可重复使用电子智能笔式注射器平台</title>
+cn/products/esyrpen/index.html:7:<meta name="description" content="面向慢性病治疗领域的可重复使用电子智能笔式注射器平台——一支装置，疗程全程。">
+cn/products/esyrpen/index.html:10:<meta property="og:title" content="eSyrpen 可重复使用电子智能笔式注射器平台">
+cn/products/esyrpen/index.html:11:<meta property="og:description" content="面向慢性病治疗领域的可重复使用电子智能笔式注射器平台——一支装置，疗程全程。">
+cn/products/esyrpen/index.html:72:    <p class="hero-sub">面向慢性病治疗领域的可重复使用电子智能笔式注射器平台——一支装置，疗程全程。</p>
+cn/products/esyrpen/index.html:81:    <img src="../../../assets/img/esyrpen.jpg" alt="eSyrpen 可重复使用电子智能笔式注射器" width="813" height="1000" style="display:block;margin:0 auto;border-radius:8px;max-height:640px;width:auto;max-width:100%">
+cn/products/esyrpen/index.html:199:  "description": "可重复使用电子智能笔式注射器平台，面向采用可更换药液容器的慢性病治疗，通过 eHealthSync 应用实现联网给药。",
+ru/products/esyrpen/index.html:6:<title>Summed Medtech — eSyrpen: многоразовая электронная умная шприц-ручка</title>
+ru/products/esyrpen/index.html:10:<meta property="og:title" content="eSyrpen — многоразовая электронная умная шприц-ручка">
+ru/products/esyrpen/index.html:81:    <img src="../../../assets/img/esyrpen.jpg" alt="Многоразовая электронная умная шприц-ручка eSyrpen" width="813" height="1000" style="display:block;margin:0 auto;border-radius:8px;max-height:640px;width:auto;max-width:100%">

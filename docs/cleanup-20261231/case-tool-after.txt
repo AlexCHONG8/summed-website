@@ -1,0 +1,10 @@
+$ python3 tools/test_fix_case_collision.py
+test_auto_discovers_collision_outside_hardcoded_pairs (__main__.TestFixCaseCollision) ... ok
+test_check_detects_directory_casing_mismatch (__main__.TestFixCaseCollision) ... ok
+test_fix_normalizes_dirs_restores_canonical_and_flags_variants (__main__.TestFixCaseCollision) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.907s
+
+OK
+exit=0

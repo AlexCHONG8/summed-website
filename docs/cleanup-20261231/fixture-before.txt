@@ -1,0 +1,5 @@
+$ fixt
+-rw-r--r--@ 1 alexm5  staff  1375 Dec 30 07:05 tools/fixtures/bad_content.html
+30:        code, out = self.run_checker('tools/fixtures/bad_content.html')
+$ staging HTTP status (body discarded)
+200

@@ -346,8 +346,25 @@ def c08_forbidden(files):
 # ---------- C09 术语 ----------
 def c09_terminology(files):
     bad = []
+    localized = {
+        "cn/products/multtipen/index.html": ("单患者使用", "剂量可调节", "抛弃式"),
+        "ru/products/multtipen/index.html": ("одного пациента", "регулируемой дозой", "одноразов"),
+        "cn/products/simject/index.html": ("单患者使用", "抛弃式", "多剂次"),
+        "ru/products/simject/index.html": ("одного пациента", "одноразов", "многодозов"),
+        "cn/products/esyrpen/index.html": ("可重复使用", "电子智能"),
+        "ru/products/esyrpen/index.html": ("многоразов", "электронн", "умн"),
+    }
     for rel in files:
-        for line in visible_text(read(rel)).splitlines():
+        raw = read(rel)
+        for n, line in enumerate(raw.splitlines(), 1):
+            if "Dual Chamber" in line:
+                bad.append(f"{rel}:{n}: bare 'Dual Chamber' -> use Pen Injector")
+        if rel in localized:
+            vis = visible_text(raw).lower()
+            miss = [tok for tok in localized[rel] if tok.lower() not in vis]
+            if miss:
+                bad.append(f"{rel}: localized descriptor missing {miss}")
+        for line in visible_text(raw).splitlines():
             l = line.lower()
             if "dual chamber" in l and ("auto-injector" in l or "auto injector" in l):
                 bad.append(f"{rel}: dual-chamber called auto injector: {line.strip()[:60]}")
@@ -364,7 +381,7 @@ def c09_terminology(files):
                 ok = all(t in l for t in ("single patient use", "multi dose", "disposable"))
                 if not ok:
                     bad.append(f"{rel}: Multtipen 3-element description incomplete: {line.strip()[:70]}")
-    check("C09 terminology (Dual Chamber=Pen Injector; Reusable only eSyrpen/eSimject; Multtipen 3-element)",
+    check("C09 terminology (Pen Injector only, no bare Dual Chamber; Reusable only eSyrpen/eSimject; Multtipen 3-element; CN/RU standards)",
           not bad, "; ".join(bad[:4]))
 
 

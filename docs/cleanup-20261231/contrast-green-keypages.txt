@@ -1,0 +1,6 @@
+===== index.html @ 1440x900 =====
+===== index.html @ 390x844 =====
+===== contact/index.html @ 1440x900 =====
+===== contact/index.html @ 390x844 =====
+===== cn/contact/index.html @ 1440x900 =====
+===== ru/contact/index.html @ 1440x900 =====

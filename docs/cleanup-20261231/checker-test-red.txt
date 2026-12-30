@@ -1,0 +1,13 @@
+....F
+======================================================================
+FAIL: test_no_forbidden_fixture_in_repo (__main__.TestChecker)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/alexm5/orca/workspaces/09_Website/guitarfish/tools/test_check_site.py", line 40, in test_no_forbidden_fixture_in_repo
+    self.assertFalse((REPO / 'tools/fixtures/bad_content.html').exists(),
+AssertionError: True is not false : forbidden-term fixture must not live in the published repo
+
+----------------------------------------------------------------------
+Ran 5 tests in 21.231s
+
+FAILED (failures=1)

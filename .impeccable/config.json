@@ -22,15 +22,6 @@
         "reason": "section-kicker is the established design language of this branch on all 40 pages (pre-existing, not introduced by GEO Week1); remediation is owned by the separate uiux audit branch agent/uiux-fix-pass-75c0db7d0767, out of Week 0-1 scope."
       },
       {
-        "rule": "low-contrast",
-        "value": "*",
-        "files": [
-          "**/*.html"
-        ],
-        "createdAt": "2026-12-29T00:00:00.000Z",
-        "reason": "findings come from the shared brand palette tokens in site.css (#0080c0/#e6f2fa/#fafbfc) untouched by GEO Week1; contrast retune is owned by the uiux audit branch, out of Week 0-1 scope."
-      },
-      {
         "rule": "side-tab",
         "value": "*",
         "files": [

@@ -1,0 +1,2 @@
+$ grep CN/RU forbidden tokens
+match_count=0

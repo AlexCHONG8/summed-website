@@ -1,0 +1,12 @@
+$ git diff --check
+exit=0
+$ test -e tools/fixtures/bad_content.html
+exists=no
+$ git ls-files tools/fixtures/bad_content.html
+tracked_count=0
+$ grep -RIn --include="*.html" "\bDual Chamber\b" . --exclude-dir=.git --exclude-dir=tools
+match_count=0
+$ CN/RU raw blocked terms grep
+match_count=0
+$ optional URS chamber wording
+match_count=0

@@ -1,0 +1,14 @@
+$ bash tools/fix-case-collision.sh --check
+[OK]   contact/index.html = Summed Medtech — Contact | Contact/index.html 仅在 git 树 (flag=S)
+[OK]   cn/contact/index.html = 森迈医疗 — 联系我们 | cn/Contact/index.html 仅在 git 树 (flag=S)
+[OK]   ru/contact/index.html = Summed Medtech — Контакты | ru/Contact/index.html 仅在 git 树 (flag=S)
+CASE-COLLISION: OK (3 pairs clean)
+exit=0
+$ git ls-files -v | grep ^S
+S Contact/index.html
+S cn/Contact/index.html
+S ru/Contact/index.html
+$ find disk case dirs
+./contact
+./cn/contact
+./ru/contact

@@ -1,0 +1,11 @@
+baseline palette contrast (text <4.5 fails AA normal):
+#0080C0 on #FFFFFF: 4.33:1
+#0080C0 on #FAFBFC: 4.18:1
+#0080C0 on #E6F2FA: 3.80:1
+#B8651A on #FFFFFF: 4.27:1
+#FFFFFF on #0080C0: 4.33:1
+#FAFBFC on #002080: 13.35:1
+#E6F2FA on #002080: 12.15:1
+#475569 on #FFFFFF: 7.58:1
+#475569 on #E6F2FA: 6.66:1
+#002080 on #E6F2FA: 12.15:1

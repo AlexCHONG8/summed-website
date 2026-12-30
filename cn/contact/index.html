@@ -107,7 +107,7 @@
     <div class="grid grid--2">
       <div>
         <h2>直接联系</h2>
-        <p class="mt-24" style="font-size:17px"><strong>邮箱</strong><br><a href="mailto:bd@summed-medtech.com">bd@summed-medtech.com</a></p>
+        <p class="mt-24" style="font-size:17px"><strong>邮箱</strong><br><a href="mailto:bd@summed-medtech.com">bd@summed-medtech.com</a> <button type="button" class="copy-btn" id="copy-email" data-copy-email="bd@summed-medtech.com" data-copied-label="已复制" data-copy-error="复制失败">复制邮箱</button><span class="copy-status" id="copy-status" role="status" aria-live="polite"></span></p>
         <p class="mt-24" style="font-size:17px"><strong>电话 / WhatsApp</strong><br><a href="tel:+8618616990383">+86 186 1699 0383</a> · <a href="https://wa.me/8618616990383" target="_blank" rel="noopener">WhatsApp</a></p>
         <p class="mt-24" style="font-size:17px"><strong>地址</strong><br>浙江省湖州市安吉县递铺街道阳光大道东段1387号</p>
       </div>
@@ -136,7 +136,9 @@
           </div>
           <div style="grid-column:1 / -1">
             <button type="submit" class="btn btn--primary">发送留言</button>
-            <p style="font-size:14px;color:var(--ink-soft);margin-top:12px">提交后将打开您的邮件客户端并预填留言内容。也可直接致函 <a href="mailto:bd@summed-medtech.com">bd@summed-medtech.com</a>。</p>
+            <button type="button" class="copy-btn" id="cf-copy" data-copied-label="已复制" data-copy-error="复制失败">复制询盘</button>
+            <span class="copy-status" id="cf-copy-status" role="status" aria-live="polite"></span>
+            <p style="font-size:14px;color:var(--ink-soft);margin-top:12px">提交后将打开您的邮件客户端并预填主题与留言内容；如未配置邮件客户端，可复制询盘内容。也可直接致函 <a href="mailto:bd@summed-medtech.com">bd@summed-medtech.com</a>。</p>
             <noscript><p class="form-error">此表单需要 JavaScript。请直接发邮件至：bd@summed-medtech.com</p></noscript>
           </div>
         </form>

@@ -1,0 +1,13 @@
+$ capabilities date/labels
+193:        <div class="lbl">Customer combination product registration — estimated approval Mar 2027</div>
+197:        <div class="lbl">Simject program, English notified body — approval expected Mar 2027</div>
+$ capabilities lines 190-198
+    <div class="spec-band">
+      <div class="data-callout">
+        <div class="num">US FDA</div>
+        <div class="lbl">Customer combination product registration — estimated approval Mar 2027</div>
+      </div>
+      <div class="data-callout">
+        <div class="num">UK · NB</div>
+        <div class="lbl">Simject program, English notified body — approval expected Mar 2027</div>
+      </div>

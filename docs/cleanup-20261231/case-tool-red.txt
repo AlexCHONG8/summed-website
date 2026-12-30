@@ -1,0 +1,41 @@
+test_auto_discovers_collision_outside_hardcoded_pairs (__main__.TestFixCaseCollision) ... FAIL
+test_check_detects_directory_casing_mismatch (__main__.TestFixCaseCollision) ... FAIL
+test_fix_normalizes_dirs_restores_canonical_and_flags_variants (__main__.TestFixCaseCollision) ... FAIL
+
+======================================================================
+FAIL: test_auto_discovers_collision_outside_hardcoded_pairs (__main__.TestFixCaseCollision)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/alexm5/orca/workspaces/09_Website/guitarfish/tools/test_fix_case_collision.py", line 130, in test_auto_discovers_collision_outside_hardcoded_pairs
+    self.assertIn('Docs', r.stdout)
+AssertionError: 'Docs' not found in '[FIX]  contact/index.html =  | Contact/index.html flag= in_index=no\n[FIX]  cn/contact/index.html =  | cn/Contact/index.html flag= in_index=no\n[FIX]  ru/contact/index.html =  | ru/Contact/index.html flag= in_index=no\nCASE-COLLISION: BROKEN\n'
+
+======================================================================
+FAIL: test_check_detects_directory_casing_mismatch (__main__.TestFixCaseCollision)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/alexm5/orca/workspaces/09_Website/guitarfish/tools/test_fix_case_collision.py", line 91, in test_check_detects_directory_casing_mismatch
+    self.assertEqual(r.returncode, 1, r.stdout + r.stderr)
+AssertionError: 0 != 1 : [OK]   contact/index.html = Real contact | Contact/index.html 仅在 git 树 (flag=S)
+[OK]   cn/contact/index.html = Real cn/contact | cn/Contact/index.html 仅在 git 树 (flag=S)
+[OK]   ru/contact/index.html = Real ru/contact | ru/Contact/index.html 仅在 git 树 (flag=S)
+CASE-COLLISION: OK (3 pairs clean)
+
+
+======================================================================
+FAIL: test_fix_normalizes_dirs_restores_canonical_and_flags_variants (__main__.TestFixCaseCollision)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/alexm5/orca/workspaces/09_Website/guitarfish/tools/test_fix_case_collision.py", line 113, in test_fix_normalizes_dirs_restores_canonical_and_flags_variants
+    self.assertEqual(actual_dir_casing(root, f'{prefix}contact'), f'{prefix}contact')
+AssertionError: 'Contact' != 'contact'
+- Contact
+? ^
++ contact
+? ^
+
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.618s
+
+FAILED (failures=3)

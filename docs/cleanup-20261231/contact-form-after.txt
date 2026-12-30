@@ -1,0 +1,13 @@
+$ python3 tools/test_contact_form.py
+test_all_languages_have_explicit_email_and_copy_buttons (__main__.TestContactForm) ... ok
+test_copy_email_copies_visible_address (__main__.TestContactForm) ... ok
+test_copy_inquiry_copies_subject_and_body (__main__.TestContactForm) ... ok
+test_localized_payload_labels (__main__.TestContactForm) ... ok
+test_mailto_prefills_subject_and_body (__main__.TestContactForm) ... ok
+test_no_third_party_form_endpoint (__main__.TestContactForm) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.799s
+
+OK
+exit=0

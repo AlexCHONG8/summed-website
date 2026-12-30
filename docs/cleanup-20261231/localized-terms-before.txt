@@ -1,0 +1,31 @@
+$ localized descriptors
+       6
+cn/index.html:107:          <p>单患者使用注射笔，对标国际同类标杆的注射体验。获美国 DMF No. 044730（Type III）支持。</p>
+cn/products/index.html:126:        <p>单患者使用注射笔，对标国际同类标杆的注射体验——亚洲开发的同类首款，获美国 DMF No. 044730（Type III）支持。</p>
+cn/products/multtipen/index.html:7:<meta name="description" content="单患者使用注射笔——对标国际同类标杆的注射体验，亚洲开发的同类首款。">
+cn/products/multtipen/index.html:11:<meta property="og:description" content="单患者使用注射笔——对标国际同类标杆的注射体验，亚洲开发的同类首款。">
+cn/products/multtipen/index.html:72:    <p class="hero-sub">单患者使用注射笔——对标国际同类标杆的注射体验，亚洲开发的同类首款。</p>
+cn/products/esyrpen/index.html:129:        <p>单患者使用注射笔，对标国际标杆体验——亚洲同类首款。</p>
+--- RU Multtipen
+ru/index.html:107:          <p>Шприц-ручка одноразового применения, разработанная до уровня инъекционного опыта класса FlexTouch. Поддержана DMF США № 044730 (Type III).</p>
+ru/products/index.html:126:        <p>Шприц-ручка одноразового применения, разработанная до уровня инъекционного опыта класса FlexTouch — первая шприц-ручка этого класса, созданная в Азии, при поддержке DMF США № 044730 (Type III).</p>
+ru/products/multtipen/index.html:7:<meta name="description" content="Шприц-ручка одноразового применения, разработанная до уровня инъекционного опыта класса FlexTouch — первая шприц-ручка этого класса, созданная в Азии.">
+ru/products/multtipen/index.html:11:<meta property="og:description" content="Шприц-ручка одноразового применения, разработанная до уровня инъекционного опыта класса FlexTouch — первая шприц-ручка этого класса, созданная в Азии.">
+ru/products/multtipen/index.html:72:    <p class="hero-sub">Шприц-ручка одноразового применения — разработанная до уровня инъекционного опыта класса FlexTouch и ставшая первой шприц-ручкой этого класса, созданной в Азии.</p>
+ru/products/esyrpen/index.html:129:        <p>Шприц-ручка одноразового применения с опытом уровня FlexTouch — первая в своём классе в Азии.</p>
+--- CN eSyrpen title/meta
+<title>森迈医疗 — eSyrpen 可重复使用注射笔</title>
+<meta name="description" content="面向慢性病治疗领域的可重复使用注射笔平台——一支装置，疗程全程。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="森迈医疗 Summed Medtech">
+<meta property="og:title" content="eSyrpen 可重复使用注射笔">
+<meta property="og:description" content="面向慢性病治疗领域的可重复使用注射笔平台——一支装置，疗程全程。">
+<meta property="og:image" content="../../../assets/img/summed-logo.png">
+--- RU eSyrpen title/meta
+<title>Summed Medtech — eSyrpen</title>
+<meta name="description" content="Платформа многоразовых шприц-ручек для хронической терапии — доза за дозой, на одном долговечном устройстве.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Summed Medtech">
+<meta property="og:title" content="eSyrpen">
+<meta property="og:description" content="Платформа многоразовых шприц-ручек для хронической терапии — доза за дозой, на одном долговечном устройстве.">
+<meta property="og:image" content="../../../assets/img/summed-logo.png">

@@ -1,0 +1,7 @@
+$ grep CN/RU forbidden terms
+-- cn
+cn/products/multtipen/index.html:221:  "description": "Single patient use, adjustable multi dose, disposable pen injector for 3 mL cartridges. Headline figures: ~8 N injection force, under 10 s for a 0.75 mL dose. Covered by US DMF No. 044730 (Type III).",
+cn/products/esyrpen/index.html:199:  "description": "Reusable electronic smart pen injector platform for cartridge-based chronic therapies, with connected dosing via the eHealthSync app.",
+-- ru
+ru/products/multtipen/index.html:221:  "description": "Single patient use, adjustable multi dose, disposable pen injector for 3 mL cartridges. Headline figures: ~8 N injection force, under 10 s for a 0.75 mL dose. Covered by US DMF No. 044730 (Type III).",
+ru/products/esyrpen/index.html:199:  "description": "Reusable electronic smart pen injector platform for cartridge-based chronic therapies, with connected dosing via the eHealthSync app.",

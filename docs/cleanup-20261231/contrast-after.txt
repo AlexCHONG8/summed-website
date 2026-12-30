@@ -1,0 +1,13 @@
+after palette contrast (text <4.5 fails AA normal):
+#006DA3 on #FFFFFF (brand-text / white): 5.65:1
+#006DA3 on #FAFBFC (brand-text / cream): 5.45:1
+#006DA3 on #E6F2FA (brand-text / pale): 4.96:1
+#FFFFFF on #006DA3 (white / primary button): 5.65:1
+#A55212 on #FFFFFF (form-error / white): 5.50:1
+#FAFBFC on #002080 (cream / brand-dark): 13.35:1
+#E6F2FA on #002080 (pale / brand-dark): 12.15:1
+#475569 on #FFFFFF (ink-soft / white): 7.58:1
+#475569 on #E6F2FA (ink-soft / pale): 6.66:1
+#002080 on #E6F2FA (brand-dark / pale): 12.15:1
+config low-contrast exemption present: False
+ALL USED PALETTE COMBINATIONS >= 4.5:1

@@ -209,3 +209,80 @@ M	ru/products/index.html
  ru/products/index.html                             |    6 +-
  tools/check-links.py                               |   52 +
  65 files changed, 2772 insertions(+), 152 deletions(-)
+
+# evidence G diff stat: bb89e55..73193fa (docs/evidence + audit/selfcheck updates)
+ docs/refine-20261231.md                      | 10 +--
+ docs/refine-20261231/diff-stat.txt           | 94 ++++++++++++++++++++++++++++
+ docs/refine-20261231/git-log-push.txt        | 30 +++++++++
+ plans/2026-12-31-refine-website.selfcheck.md |  4 +-
+ 4 files changed, 131 insertions(+), 7 deletions(-)
+
+# cumulative diff stat: 0e9ff4f..73193fa (base origin/main -> G)
+ about/index.html                                   |    4 +-
+ answers/anji-plant-audit-quality-system/index.html |    6 +-
+ .../disposable-vs-reusable-pen-injector/index.html |    4 +-
+ answers/dual-chamber-pen-injector/index.html       |   10 +-
+ .../index.html                                     |    4 +-
+ answers/index.html                                 |    4 +-
+ .../pen-injector-oem-faq-12-questions/index.html   |   28 +-
+ .../pen-injector-oem-moq-dmf-lead-time/index.html  |    8 +-
+ assets/css/site.css                                |    7 +-
+ assets/js/site.js                                  |    2 +-
+ cn/about/index.html                                |    2 +-
+ .../anji-plant-audit-quality-system/index.html     |    4 +-
+ .../disposable-vs-reusable-pen-injector/index.html |    2 +-
+ cn/answers/dual-chamber-pen-injector/index.html    |    8 +-
+ .../index.html                                     |    2 +-
+ cn/answers/index.html                              |    2 +-
+ .../pen-injector-oem-faq-12-questions/index.html   |   26 +-
+ .../pen-injector-oem-moq-dmf-lead-time/index.html  |    6 +-
+ cn/contact/index.html                              |   10 +-
+ cn/index.html                                      |    2 +-
+ cn/products/dual-chamber/index.html                |    6 +-
+ cn/products/esyrpen/index.html                     |    2 +-
+ cn/products/index.html                             |    6 +-
+ contact/index.html                                 |   10 +-
+ docs/chrome.md                                     |    2 +-
+ docs/refine-20261231.md                            |  163 ++++
+ docs/refine-20261231/RED-evidence.txt              |  116 +++
+ docs/refine-20261231/design-rendered-after.txt     |  119 +++
+ .../refine-20261231/design-rendered-b1-changed.txt |   25 +
+ docs/refine-20261231/design-rendered-before.txt    | 1010 ++++++++++++++++++++
+ docs/refine-20261231/design-static-after.txt       |    5 +
+ docs/refine-20261231/design-static-before.txt      |    5 +
+ .../design-summary-before-after.txt                |  158 +++
+ docs/refine-20261231/diff-stat.txt                 |  211 ++++
+ docs/refine-20261231/gate-after.txt                |  203 ++++
+ docs/refine-20261231/gate-before.txt               |  203 ++++
+ docs/refine-20261231/git-log-push.txt              |   48 +
+ docs/refine-20261231/greps-after.txt               |   59 ++
+ docs/refine-20261231/links-after.txt               |    1 +
+ docs/refine-20261231/links-before.txt              |    1 +
+ docs/refine-20261231/three-gates-after.txt         |   81 ++
+ docs/refine-20261231/three-gates-before.txt        |   88 ++
+ index.html                                         |    8 +-
+ plans/2026-12-31-refine-website.md                 |   85 ++
+ plans/2026-12-31-refine-website.selfcheck.md       |  108 +++
+ products/dual-chamber/index.html                   |    6 +-
+ products/esimject/index.html                       |    4 +-
+ products/esyrpen/index.html                        |   10 +-
+ products/index.html                                |   16 +-
+ products/multtipen/index.html                      |    8 +-
+ products/simject/index.html                        |    8 +-
+ ru/about/index.html                                |    2 +-
+ .../anji-plant-audit-quality-system/index.html     |    4 +-
+ .../disposable-vs-reusable-pen-injector/index.html |    2 +-
+ ru/answers/dual-chamber-pen-injector/index.html    |    8 +-
+ .../index.html                                     |    2 +-
+ ru/answers/index.html                              |    2 +-
+ .../pen-injector-oem-faq-12-questions/index.html   |   28 +-
+ .../pen-injector-oem-moq-dmf-lead-time/index.html  |    6 +-
+ ru/contact/index.html                              |   10 +-
+ ru/index.html                                      |    2 +-
+ ru/products/dual-chamber/index.html                |    6 +-
+ ru/products/esyrpen/index.html                     |    2 +-
+ ru/products/index.html                             |    6 +-
+ tools/check-links.py                               |   52 +
+ 65 files changed, 2896 insertions(+), 152 deletions(-)
+
+# final sign-off commit H (tracked review.md + final Gate 4/audit/selfcheck/log/stat updates) is docs-only; H SHA and push recorded in the delivery receipt.

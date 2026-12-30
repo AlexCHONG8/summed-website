@@ -46,3 +46,23 @@ GET /ru/index.html -> HTTP 200; new wording present; banned present=0; bytes=140
 GET /contact/ -> HTTP 200 (8716 bytes); tel:+8618616990383=1; wa.me/8618616990383=1; old alex.chong@=0
 GET /assets/js/site.js -> HTTP 200; mailto:bd@summed-medtech.com?subject= 1
 STAGING_OK
+
+# evidence commit G (F push/staging log + final stats + re-review request)
+# git push origin HEAD:main (evidence commit G)
+=== attempt 1 2026-12-30 08:06:23 CST ===
+To https://github.com/AlexCHONG8/summed-website.git
+   bb89e55..73193fa  HEAD -> main
+PUSH_EXIT=0
+=== remote 2026-12-30 08:06:26 CST ===
+73193faf0b5d07e3a4c1739b0e8c48c36016dd19	refs/heads/main
+LS_REMOTE_EXIT=0
+HEAD: 73193faf0b5d07e3a4c1739b0e8c48c36016dd19
+origin/main: 73193faf0b5d07e3a4c1739b0e8c48c36016dd19
+# post-G staging spot check (G is docs/evidence-only; site content unchanged from F)
+post-G staging spot check 2026-12-30 08:12:36 CST
+GET /answers/pen-injector-oem-faq-12-questions/ -> HTTP 200; expected=True; bytes=24628
+GET /ru/answers/pen-injector-oem-faq-12-questions/ -> HTTP 200; expected=True; bytes=23123
+GET /cn/answers/dual-chamber-pen-injector/ -> HTTP 200; expected=True; bytes=9288
+GET /contact/ -> HTTP 200; expected=True; bytes=8716
+GET /assets/js/site.js -> HTTP 200; bd@ mailto=1
+STAGING_SPOT_OK

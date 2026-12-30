@@ -1,0 +1,94 @@
+# Acceptance evidence — after cleanup (commit d74a3dc + case-tool fix)
+
+## 1. Gate / links / diff check
+$ tail -5 docs/cleanup-20261231/gate-after.txt
+== ICP-CHECKS: ALL PASS (18 passed) ==
+== GEO-CHECKS: ALL PASS (30 passed) ==
+== REDIRECT-CHECKS: ALL PASS (14 passed) ==
+GATE-ALL: ALL PASS
+exit=0
+$ python3 tools/check-links.py .
+files=198 checked=3243 broken=0
+exit=0
+$ git diff --check
+exit=0
+
+## 2. Checker regression, fixture removal, no new literal
+$ python3 tools/test_check_site.py
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 21.536s
+
+OK
+exit=0
+fixture_exists=no
+tracked_fixture_count=0
+new_files_scanned=36 (34 added in d74a3dc + case-check-after.txt + acceptance-after.txt) new_file_unannounced_token_hits=0 modified_added_line_hits=0
+(historical literal remains only in tools/check_site.py and unchanged lines of docs/geo/geo-checks.py per plan)
+
+## 3. Terminology / bare Dual Chamber / CN-RU banned terms
+$ grep -RIn --include="*.html" "\\bDual Chamber\\b" . --exclude-dir=.git --exclude-dir=tools | wc -l
+       0
+$ python3 docs/geo/geo-checks.py | grep "C09"
+[PASS] C09 terminology (Pen Injector only, no bare Dual Chamber; Reusable only eSyrpen/eSimject; Multtipen 3-element; CN/RU standards)
+$ grep -RInE --include="*.html" "多剂量|multi-dose|卡式瓶|cartridge" cn ru | wc -l
+       0
+$ grep -RInE --include="*.html" "已注册|已批准|已上市" cn ru | wc -l
+       0
+localized-terms-after lines=      12
+
+## 4. Contrast
+$ tail -3 docs/cleanup-20261231/contrast-after.txt
+#002080 on #E6F2FA (brand-dark / pale): 12.15:1
+config low-contrast exemption present: False
+ALL USED PALETTE COMBINATIONS >= 4.5:1
+config_low_contrast_count=0
+$ tail -1 docs/cleanup-20261231/contrast-rendered-after.txt
+DONE runs=114 fail=0
+
+## 5. Capabilities dates
+$ grep -nE "Mar 2027|2027|estimated approval|approval expected" capabilities/index.html | wc -l
+       0
+
+## 6. Contact form
+$ python3 tools/test_contact_form.py
+test_all_languages_have_explicit_email_and_copy_buttons (__main__.TestContactForm) ... ok
+test_copy_email_copies_visible_address (__main__.TestContactForm) ... ok
+test_copy_inquiry_copies_subject_and_body (__main__.TestContactForm) ... ok
+test_localized_payload_labels (__main__.TestContactForm) ... ok
+test_mailto_prefills_subject_and_body (__main__.TestContactForm) ... ok
+test_no_third_party_form_endpoint (__main__.TestContactForm) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.887s
+
+OK
+exit=0
+contact/index.html bd_email=6 copy_email=1 copy_inquiry=1
+cn/contact/index.html bd_email=6 copy_email=1 copy_inquiry=1
+ru/contact/index.html bd_email=6 copy_email=1 copy_inquiry=1
+
+## 7. Case collision
+$ python3 tools/test_fix_case_collision.py
+test_auto_discovers_collision_outside_hardcoded_pairs (__main__.TestFixCaseCollision) ... ok
+test_check_detects_directory_casing_mismatch (__main__.TestFixCaseCollision) ... ok
+test_fix_normalizes_dirs_restores_canonical_and_flags_variants (__main__.TestFixCaseCollision) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.727s
+
+OK
+exit=0
+$ bash tools/fix-case-collision.sh --check
+[OK]   cn/contact/index.html canonical on disk; variant(s) in git tree only: cn/Contact/index.html
+[OK]   contact/index.html canonical on disk; variant(s) in git tree only: Contact/index.html
+[OK]   ru/contact/index.html canonical on disk; variant(s) in git tree only: ru/Contact/index.html
+CASE-COLLISION: OK (3 pairs clean)
+exit=0
+skip_worktree_count=3
+
+## 8. Branches
+$ git merge-base --is-ancestor origin/AlexCHONG8/geo-week1 HEAD; echo $?
+0
+$ git log --merges --oneline main..HEAD
+branch_review_rows=6

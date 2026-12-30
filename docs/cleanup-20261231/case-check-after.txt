@@ -1,0 +1,23 @@
+$ bash tools/fix-case-collision.sh
+[OK]   cn/contact/index.html restored; variant(s) skip-worktree: cn/Contact/index.html
+[OK]   contact/index.html restored; variant(s) skip-worktree: Contact/index.html
+[OK]   ru/contact/index.html restored; variant(s) skip-worktree: ru/Contact/index.html
+--- 已修复（git 树未改动，只修磁盘与 index 标志）---
+CASE-COLLISION: OK (3 pairs clean)
+fix_exit=0
+$ bash tools/fix-case-collision.sh --check
+[OK]   cn/contact/index.html canonical on disk; variant(s) in git tree only: cn/Contact/index.html
+[OK]   contact/index.html canonical on disk; variant(s) in git tree only: Contact/index.html
+[OK]   ru/contact/index.html canonical on disk; variant(s) in git tree only: ru/Contact/index.html
+CASE-COLLISION: OK (3 pairs clean)
+check_exit=0
+$ git ls-files -v | grep "^S "
+S Contact/index.html
+S cn/Contact/index.html
+S ru/Contact/index.html
+$ ls -ld contact cn/contact ru/contact
+drwxr-xr-x@ 3 alexm5  staff  96 Dec 30 07:18 cn/contact
+drwxr-xr-x@ 3 alexm5  staff  96 Dec 30 07:18 contact
+drwxr-xr-x@ 3 alexm5  staff  96 Dec 30 07:18 ru/contact
+$ git status --short
+?? docs/cleanup-20261231/case-check-after.txt

@@ -1,0 +1,35 @@
+[PASS] HTML 文件存在
+[PASS] 零外链 (http/https 引用=0)
+[PASS] 零 @import 字体/样式
+[PASS] Creative Voltage: 电蓝 #0066ff
+[PASS] Creative Voltage: 荧光黄 #d4ff00
+[PASS] Creative Voltage: 暗黑 #1a1a2e
+[PASS] 非上一页风格: Swiss Modern 橙 #ff4d00 不出现
+[PASS] 正文≥22px (--fs-body 声明)
+[PASS] 页标题≥52px (--fs-title 声明)
+[PASS] 内容: 白话解释「数字员工」在位
+[PASS] 内容: 成果块1: CRM 名片
+[PASS] 内容: 名片量级数字 400-500
+[PASS] 内容: 名片量级数字 400-500 (上界)
+[PASS] 内容: 成果块2: 微信触达
+[PASS] 内容: 成果块3: 节日邮件(圣诞)
+[PASS] 内容: 成果块3: 节日邮件(新年)
+[PASS] 内容: Tony 安利块标题在位
+[PASS] 内容: 转述金句区在位
+[PASS] 内容: 「初步口径」标注在位
+[PASS] 内容: 抬头: 呈蔡总
+[PASS] 内容: 抬头: 汇报人
+[PASS] 内容: 日期在位
+[PASS] 转述金句 ≥3 句
+[PASS] 内联 SVG ≥1 (流程图/图元素)
+[PASS] 以前→现在 对比元素
+[PASS] 无错拼术语
+[PASS] 禁写死: DMF 不出现
+[PASS] 禁写死: 8N 不出现
+[PASS] 禁写死: <10s 不出现
+[PASS] @page A4 landscape 打印声明
+[PASS] <title> 正确
+[PASS] lang="zh"
+[PASS] 1280×720 舞台类名 .stage
+[PASS] 自适应缩放 JS (resize/zoom/scale)
+VERIFY: PASS (34 passed, 0 failed)

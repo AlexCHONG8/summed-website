@@ -1,0 +1,35 @@
+[FAIL] HTML 文件存在 :: /Users/alexm5/Summed/09_Website/redesign-20261230/tools/../automation-wins-onepager-cai-20261231.html
+[PASS] 零外链 (http/https 引用=0)
+[PASS] 零 @import 字体/样式
+[FAIL] Creative Voltage: 电蓝 #0066ff
+[FAIL] Creative Voltage: 荧光黄 #d4ff00
+[FAIL] Creative Voltage: 暗黑 #1a1a2e
+[PASS] 非上一页风格: Swiss Modern 橙 #ff4d00 不出现
+[FAIL] 正文≥22px (--fs-body 声明) :: 未找到 --fs-body
+[FAIL] 页标题≥52px (--fs-title 声明) :: 未找到 --fs-title
+[FAIL] 内容: 白话解释「数字员工」在位
+[FAIL] 内容: 成果块1: CRM 名片
+[FAIL] 内容: 名片量级数字 400-500
+[FAIL] 内容: 名片量级数字 400-500 (上界)
+[FAIL] 内容: 成果块2: 微信触达
+[FAIL] 内容: 成果块3: 节日邮件(圣诞)
+[FAIL] 内容: 成果块3: 节日邮件(新年)
+[FAIL] 内容: Tony 安利块标题在位
+[FAIL] 内容: 转述金句区在位
+[FAIL] 内容: 「初步口径」标注在位
+[FAIL] 内容: 抬头: 呈蔡总
+[FAIL] 内容: 抬头: 汇报人
+[FAIL] 内容: 日期在位
+[FAIL] 转述金句 ≥3 句 :: class=quote×0
+[FAIL] 内联 SVG ≥1 (流程图/图元素)
+[FAIL] 以前→现在 对比元素
+[PASS] 无错拼术语
+[PASS] 禁写死: DMF 不出现
+[PASS] 禁写死: 8N 不出现
+[PASS] 禁写死: <10s 不出现
+[FAIL] @page A4 landscape 打印声明
+[FAIL] <title> 正确
+[FAIL] lang="zh"
+[FAIL] 1280×720 舞台类名 .stage
+[FAIL] 自适应缩放 JS (resize/zoom/scale)
+VERIFY: FAIL (7 passed, 27 failed)

@@ -1,3 +1,7 @@
+# rendered design scan: impeccable@4.8.0 detect (cached npx binary)
+# pages: 57 x 2 viewports (1440x900, 390x844)
+# baseline server: http://localhost:8766 ; after server: http://localhost:8765
+# output: warnings/advisories verbatim; clean pages emit only the section header
 ===== 404.html @ 1440x900 =====
 ===== 404.html @ 390x844 =====
 ===== about/index.html @ 1440x900 =====

@@ -1,4 +1,4 @@
-# after three static gate outputs (live worktree, final edits)
+# after three static gate outputs (post review B1 cleanup, 2026-12-30 CST)
 $ /usr/bin/python3 docs/geo/icp-checks.py
 [PASS] T00 文件清单非空
 [PASS] T01 无假备案号占位符
@@ -21,6 +21,7 @@ $ /usr/bin/python3 docs/geo/icp-checks.py
 
 == ICP-CHECKS: ALL PASS (18 passed) ==
 EXIT=0
+
 $ /usr/bin/python3 docs/geo/geo-checks.py
 geo-checks @ /Users/alexm5/orca/workspaces/09_Website/guitarfish — 198 html files in scope
 
@@ -57,6 +58,7 @@ geo-checks @ /Users/alexm5/orca/workspaces/09_Website/guitarfish — 198 html fi
 
 == GEO-CHECKS: ALL PASS (30 passed) ==
 EXIT=0
+
 $ /usr/bin/python3 docs/geo/redirect-checks.py
 redirect-checks @ /Users/alexm5/orca/workspaces/09_Website/guitarfish — 141/144 stubs on disk (+3 via git index), 198 html files in scope
 

@@ -9,11 +9,14 @@ mailto:alex.chong hits:
 Single-patient-use hits: 0
 Four/Four platforms/四大/Четыре hits: 0
 
-## 3. eSimDuo platform attribution exact phrases (should be 0)
-0
-eSimDuo JSON-LD description (EN): products/dual-chamber/index.html:226: "description": "eSimDuo, a smart dual-chamber pen injector in development: two molecules, one pen, three steps — mix, purge, inject."
-eSimDuo JSON-LD lyophilized/diluent hits: 0
-Note: EN body retains traditional two-vial problem copy ("diluent"/"powder vial") at products/dual-chamber/index.html:91,96,140,141; this describes the conventional comparator workflow, not eSimDuo internals. CN/RU body has 0 lyophilized/diluent hits.
+## 3. eSimDuo platform attribution and chamber-internal wording (should be 0)
+eSimDuo platform-attribution exact phrases site-wide (excl. tools/fixtures): 0
+eSimDuo product JSON-LD description (EN): products/dual-chamber/index.html:226: "description": "eSimDuo, a smart dual-chamber pen injector in development: two molecules, one pen, three steps — mix, purge, inject."
+eSimDuo chamber-internal layout phrases across the 12 cleaned pages (patterns: one chamber / other chamber / separate chambers / 分驻两腔 / 两个腔室 / в отдельных камерах / две камеры): 0
+FAQ JSON-LD acceptedAnswer chamber-layout terms (EN/CN/RU): 0
+Residual format wording in FAQ JSON-LD is the buyer question title only: EN :94, CN :96, RU :96 ("dual-chamber formats — lyophilized drug plus diluent in one pen" / "双腔剂型——冻干药物与稀释液装进同一支笔" / "двухкамерные форматы — лиофилизат плюс растворитель в одной ручке"). This asks about the drug format, not chamber layout; the answer is the 3-step story. Visible question titles are mirrored at EN :255,:316; CN :258,:320; RU :258,:320, and comparison-table format labels at EN :388 / CN :393 / RU :393.
+Note: answers/dual-chamber (EN/CN/RU) are category explainers and retain format/comparator wording (lyophilized/powder + diluent mixed in one pen; conventional two-vial comparator steps). They contain 0 eSimDuo chamber-layout phrases after cleanup.
+Note: EN products/dual-chamber body retains traditional two-vial problem copy ("diluent"/"powder vial") at products/dual-chamber/index.html:91,96,140,141; this describes the conventional comparator workflow, not eSimDuo internals. CN/RU product body has 0 lyophilized/diluent hits.
 
 ## 4. unannounced-project token (rendered pages; tools/fixtures excluded by gate-all)
 hits in *.html excluding tools/fixtures: 0

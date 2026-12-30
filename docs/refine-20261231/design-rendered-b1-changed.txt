@@ -1,0 +1,25 @@
+===== index.html @ 1440x900 =====
+===== index.html @ 390x844 =====
+===== cn/index.html @ 1440x900 =====
+===== cn/index.html @ 390x844 =====
+===== ru/index.html @ 1440x900 =====
+===== ru/index.html @ 390x844 =====
+===== answers/index.html @ 1440x900 =====
+===== answers/index.html @ 390x844 =====
+===== cn/answers/index.html @ 1440x900 =====
+===== cn/answers/index.html @ 390x844 =====
+===== ru/answers/index.html @ 1440x900 =====
+===== ru/answers/index.html @ 390x844 =====
+===== answers/dual-chamber-pen-injector/index.html @ 1440x900 =====
+===== answers/dual-chamber-pen-injector/index.html @ 390x844 =====
+===== cn/answers/dual-chamber-pen-injector/index.html @ 1440x900 =====
+===== cn/answers/dual-chamber-pen-injector/index.html @ 390x844 =====
+===== ru/answers/dual-chamber-pen-injector/index.html @ 1440x900 =====
+===== ru/answers/dual-chamber-pen-injector/index.html @ 390x844 =====
+===== answers/pen-injector-oem-faq-12-questions/index.html @ 1440x900 =====
+===== answers/pen-injector-oem-faq-12-questions/index.html @ 390x844 =====
+===== cn/answers/pen-injector-oem-faq-12-questions/index.html @ 1440x900 =====
+===== cn/answers/pen-injector-oem-faq-12-questions/index.html @ 390x844 =====
+===== ru/answers/pen-injector-oem-faq-12-questions/index.html @ 1440x900 =====
+===== ru/answers/pen-injector-oem-faq-12-questions/index.html @ 390x844 =====
+DONE

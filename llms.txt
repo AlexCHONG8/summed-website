@@ -1,0 +1,42 @@
+# Summed Medtech — Pen Injector & Auto-Injector OEM (CDMO)
+
+> Zhejiang Summed Medtech Co., Ltd. (浙江森迈合创医疗科技有限公司) develops and manufactures pen injectors and auto-injectors for pharmaceutical sponsors and compounding pharmacies — from concept to regulated production at its Anji and Jiashan plants in Zhejiang, China. OEM by design: every platform is configured to the customer's user requirement specification (URS); devices are not sold to patients.
+
+Official site: https://www.summed-medtech.com/ — also reachable at https://alexchong8.github.io/summed-website/ during staging.
+
+## Device platforms
+
+- [Multtipen](https://www.summed-medtech.com/products/multtipen/): single patient use, adjustable multi dose, disposable pen injector — FlexTouch-class injection experience, first of its class developed in Asia; headline figures ~8 N injection force, full dose <10 s @ 0.75 mL; covered by US DMF No. 044730 (Type III), available for cross-reference in FDA submissions.
+- [Simject](https://www.summed-medtech.com/products/simject/): single patient use, disposable, multi dose auto-injector platform configured to each program's URS; epinephrine-ready EAI variant delivers injection in <0.5 s.
+- [eSimject](https://www.summed-medtech.com/products/esimject/): reusable electronic smart auto injector — automatic injection with logged dose data via the eHealthSync app and backend platform; Bluetooth/4G connectivity covered by a granted China patent.
+- [eSyrpen](https://www.summed-medtech.com/products/esyrpen/): reusable electronic smart pen injector platform for chronic therapy areas — one durable drive, replaceable drug containers, dose after dose on one device.
+- [eSimDuo — dual-chamber pen injector, in development](https://www.summed-medtech.com/products/dual-chamber/): two molecules, one pen, three steps; mixes a lyophilized drug and its diluent at the moment of injection, replacing the two-vial preparation workflow.
+
+## Answers — buyer FAQ (English)
+
+- [Pen injector OEM: 12 questions buyers ask](https://www.summed-medtech.com/answers/pen-injector-oem-faq-12-questions/): OEM scope, process steps, MOQ, documentation, lead time, and more — with the numbers behind each answer.
+- [MOQ, documentation, and lead time](https://www.summed-medtech.com/answers/pen-injector-oem-moq-dmf-lead-time/): clinical batches from 1,000 pens per batch; commercial orders suggested from 50,000 pens; clinical lead time 4–6 weeks after receipt of order; Multtipen covered by US DMF No. 044730 (Type III).
+- [Disposable or reusable pen injector — which fits?](https://www.summed-medtech.com/answers/disposable-vs-reusable-pen-injector/): Multtipen and Simject are single patient use; only the electronic family eSyrpen and eSimject is reusable.
+- [Can one pen mix a lyophilized drug and diluent at injection?](https://www.summed-medtech.com/answers/dual-chamber-pen-injector/): yes — the eSimDuo dual-chamber pen injector, in development.
+- [Anji plant audit and quality system](https://www.summed-medtech.com/answers/anji-plant-audit-quality-system/): audits arranged by appointment; plant audited on site in GMP format by Korean and US clients; quality system aligned to device standards.
+- [How to start a pen injector OEM project](https://www.summed-medtech.com/answers/how-to-start-pen-injector-oem-project/): five steps — inquiry, mutual confidentiality agreement, specification freeze from your URS, fit test at the plant, documentation set and production start.
+
+## Answers — 中文 / Русский
+
+- [常见问题解答（中文）](https://www.summed-medtech.com/cn/answers/): 六个主题的中文完整版，含 OEM 范围、最小起订量、DMF 文件与交期。
+- [Часто задаваемые вопросы (русский)](https://www.summed-medtech.com/ru/answers/): полные ответы на шесть вопросов покупателей — объём OEM, MOQ, документация DMF, сроки.
+
+Each answer topic exists in English, Chinese (zh-CN), and Russian under the same path: `/answers/…`, `/cn/answers/…`, `/ru/answers/…`.
+
+## Company
+
+- [About](https://www.summed-medtech.com/about/): injection device developer and manufacturer based in Zhejiang, China; Anji and Jiashan plants; OEM by design — your molecule, your URS, your market.
+- [Capabilities](https://www.summed-medtech.com/capabilities/): development path from URS to regulated production — design controls, verification, and documentation for pharmaceutical sponsors.
+- [News](https://www.summed-medtech.com/news/): announcements and program updates.
+- [Contact](https://www.summed-medtech.com/contact/): bd@summed-medtech.com · phone/WhatsApp +86 186 1699 0383 · Room 201, 2nd Floor, Building 1, No. 1387, East Section of Sunshine Avenue, Dipu Street, Anji County, Huzhou City, Zhejiang Province, China.
+
+## Legal entity
+
+Zhejiang Summed Medtech Co., Ltd. (浙江森迈合创医疗科技有限公司) · ICP licence 浙ICP备2021012962号 · 公安备案 沪公网安备31010702004236号.
+
+Specifications on this site are class-level engineering figures for the named applications only; everything else is tailored to each customer's user requirement specification. DMF 044730 is listed as "covered by / available for cross-reference" — never as "approved".

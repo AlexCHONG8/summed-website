@@ -1,0 +1,95 @@
+# Summed Medtech — full reference for AI assistants
+
+> Zhejiang Summed Medtech Co., Ltd. (浙江森迈合创医疗科技有限公司) develops and manufactures pen injectors and auto-injectors for pharmaceutical sponsors and compounding pharmacies — from concept to regulated production at its Anji and Jiashan plants in Zhejiang, China. OEM by design: every platform is configured to the customer's user requirement specification (URS); devices are not sold to patients.
+
+This file expands [llms.txt](https://www.summed-medtech.com/llms.txt) with the content behind each link. All figures below are the released, public figures from the corresponding pages.
+
+## Company profile
+
+Summed Medtech is an injection device developer and manufacturer based in Zhejiang, China. Development and production run across two plants — Anji (Anji County, Huzhou City) and Jiashan — with quality and documentation practices built for international pharmaceutical customers and their auditors. The company does not sell to patients: every platform is developed for pharmaceutical sponsors, configured to the customer's user requirement specification.
+
+Five platforms cover the injection form factors: two auto-injectors (Simject single patient use, eSimject reusable electronic smart), two pen injectors (Multtipen single patient use disposable, eSyrpen reusable electronic smart), and the eSimDuo dual-chamber pen injector program in development.
+
+## Device platforms
+
+### Multtipen — single patient use, disposable pen injector
+
+Single patient use, adjustable multi dose, disposable pen injector engineered to a FlexTouch-class injection experience — the first pen injector of its class developed in Asia.
+
+- Injection semantics follow the pen injector class leaders: press to inject, release to stop.
+- Headline figures: ~8 N injection force; full dose <10 s at 0.75 mL.
+- Covered by US DMF No. 044730 (Type III) — available for cross-reference in FDA submissions.
+- Developed under design controls for pharmaceutical partners; dose format, primary container, and human factors configured to the customer's URS.
+
+### Simject — single patient use, disposable auto-injector
+
+Single patient use, disposable, multi dose auto-injector platform configured to each molecule, patient group, and market.
+
+- Epinephrine (EAI) application: injection delivered in under half a second (<0.5 s), engineered to customer URS for emergency use.
+- SimjectEpi adapts the platform to emergency epinephrine applications with the same development and quality pathway.
+- Actuation force, dose volumes, needle systems, and safety mechanisms are program decisions, not catalog constraints.
+
+### eSimject — reusable electronic smart auto injector
+
+Reusable electronic smart auto injector for chronic therapies — automatic injection with logged dose data.
+
+- Needle insertion and injection happen automatically at the press of a button; every dose is logged electronically, so adherence and dose history travel with the device.
+- Companion eHealthSync app and backend platform are ready today, with tailor-made configuration for programs needing their own data pathways.
+- Smart-pen Bluetooth and 4G communication is covered by a granted China patent.
+- One durable electronic device across a treatment course with replaceable drug containers — lower device cost per dose for chronic programs.
+
+### eSyrpen — reusable electronic smart pen injector
+
+Reusable electronic smart pen injector platform for chronic therapy areas — dose after dose, on one device.
+
+- Durable, reusable drive with replaceable drug containers — less waste per dose, lower cost per patient-year.
+- Dose selection and injection operation follow pen injector conventions chronic-therapy patients already know.
+- Dose format, container system, and human factors configured to the customer's URS.
+
+### eSimDuo — dual-chamber pen injector (in development)
+
+Two molecules, one pen, three steps. The dual-chamber program replaces the two-vial preparation workflow: a lyophilized drug and its diluent combine inside the device at the moment of injection — no vial-to-vial transfer in the patient's hands. Roughly ten two-vial steps become three steps: twist to mix, dial the dose, inject.
+
+## Answers in full — buyer FAQ (English)
+
+### MOQ, documentation, and lead time
+
+Clinical pen injector batches start from 1,000 pens per batch. Commercial first orders are suggested from 50,000 pens; the exact floor is set by the confirmed specification. Multtipen is covered by US DMF No. 044730 (Type III), available for cross-reference in FDA submissions. Clinical lead time runs 4 to 6 weeks after receipt of order. Everything else — including the exact MOQ floor — is set by the confirmed specification.
+
+### Disposable or reusable — which platform fits
+
+It depends on therapy and cost model. Multtipen and Simject are single patient use devices — disposable after the patient's course. Only the electronic family — eSyrpen and eSimject — is reusable, with connected dosing via the eHealthSync app. The wording changes cleaning, cost per patient, and the regulatory file, so fix it before comparing bids.
+
+### Dual-chamber pen injector
+
+Yes — one pen injector can mix a lyophilized drug and diluent at the moment of injection. That is what the eSimDuo dual-chamber pen injector program is built for: three steps replace the ten-step two-vial workflow, with no vial-to-vial transfer in the patient's hands.
+
+### Anji plant audit and quality system
+
+Yes, the Anji plant can be audited. The Anji plant in Zhejiang is the main manufacturing and quality base for the Multtipen pen injector line. It has been audited on site by Korean and US clients in GMP format, and audits are arranged by appointment. Manufacturing runs under a quality system aligned to device standards, with US DMF No. 044730 (Type III) documentation support. Two plants: Anji (Multtipen pen injector line) and Jiashan (Jiashan, Zhejiang Province).
+
+### How to start an OEM project — five steps
+
+1. First message: send molecule, dose format, market, and rough volume to bd@summed-medtech.com — engineering maps them to a platform.
+2. Sign a mutual confidentiality agreement.
+3. Freeze the specification from the customer's user requirement specification.
+4. Run a fit test and function verification at the plant.
+5. Receive the documentation set and start production — clinical lead time 4 to 6 weeks after receipt of order.
+
+### The twelve questions buyers ask
+
+Generic drug makers, compounding pharmacies, clinic groups, and distributors ask the same twelve questions — from OEM scope and MOQ to DMF documentation, lead time, dual chamber, and audits. Each answer, with the numbers behind it, is on the [answers hub](https://www.summed-medtech.com/answers/pen-injector-oem-faq-12-questions/).
+
+## Answers in other languages
+
+Every answer topic exists in English, Chinese (zh-CN), and Russian under the same path: `/answers/…` (EN), `/cn/answers/…` (中文), `/ru/answers/…` (Русский). Hubs: [EN](https://www.summed-medtech.com/answers/) · [中文](https://www.summed-medtech.com/cn/answers/) · [Русский](https://www.summed-medtech.com/ru/answers/).
+
+## Contact and legal
+
+- Email: bd@summed-medtech.com
+- Phone / WhatsApp: +86 186 1699 0383
+- Address: Room 201, 2nd Floor, Building 1, No. 1387, East Section of Sunshine Avenue, Dipu Street, Anji County, Huzhou City, Zhejiang Province, China
+- Legal entity: Zhejiang Summed Medtech Co., Ltd. (浙江森迈合创医疗科技有限公司)
+- ICP licence: 浙ICP备2021012962号 · 公安备案: 沪公网安备31010702004236号
+
+Scope note: specifications on this site are class-level engineering figures for the named applications only; everything else is tailored to each customer's user requirement specification. US DMF 044730 is listed as "covered by / available for cross-reference" — never as "approved".

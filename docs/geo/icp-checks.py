@@ -47,6 +47,25 @@ def check(name, ok, detail=""):
 
 
 def html_files():
+    """2026-12-31: 改为 git tracked 公开页（与 geo-checks all_public_html 同口径）。
+    旧 rglob 全盘扫会把 untracked 草稿（brand/ 品牌稿、redesign-20261230/ 改版草稿、
+    无 footer 的 deck）当站点页验 footer/ICP/主体 → 5 个假 FAIL。Pages 只部署 tracked
+    文件，交付面以 git 为真源；无 git 环境回退磁盘全扫（旧口径）。"""
+    import subprocess
+    try:
+        r = subprocess.run(["git", "-C", str(ROOT), "ls-files", "--", "*.html"],
+                           capture_output=True, text=True, timeout=10)
+        tracked = [l.strip() for l in r.stdout.splitlines() if l.strip()]
+        if tracked:
+            # brand/（untracked 品牌稿，双保险）、redesign-20261230/（改版草稿+one-pager
+            # deck：slide 无站点 chrome，非交付页）、vote/（内部选稿工具）——
+            # 与 geo-checks SITE_DIR_EXCLUDE 同口径。
+            return [(rel, ROOT / rel) for rel in tracked
+                    if not rel.startswith(("docs/", "tools/", "brand/",
+                                           "redesign-20261230/", "vote/"))
+                    and ".git" not in rel]
+    except Exception:
+        pass
     out = []
     for p in sorted(ROOT.rglob("*.html")):
         rel = p.relative_to(ROOT).as_posix()

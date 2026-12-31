@@ -6,10 +6,16 @@ geo-checks.py — GEO MVP Week 0-1 验收门（静态校验，纯 stdlib）
 覆盖: robots / sitemap / canonical / hreflang / JSON-LD / 地址口径 /
       bd@ 可抓取 / 禁词(客户名/NDA/FTO/FDA批准/价格/Multtiject/未放行规格) /
       术语(Dual Chamber=Pen Injector, Reusable 专属 eSyrpen/eSimject) /
-      Answer Hub 结构(6页, H1问句, 40-80词直接答案, FAQPage schema, 作者/日期, 互链)
+      Answer Hub 结构(6页, H1问句, 40-80词直接答案, FAQPage schema, 作者/日期, 互链) /
+      llms.txt / llms-full.txt (llmstxt.org 格式, 主体一致, 引用 URL 不死链)
+范围: 结构类检查(C03/C04/C05每页/C06/C10/C11)只看「站点交付面」= git tracked html
+      再排除辅助目录 brand/、redesign-20261230/、plans/；内容类扫描(C05全站禁词/
+      C07解析/C08/C09)看「全部 tracked 公开页」。untracked 草稿不进任何门
+      （GitHub Pages 只部署 tracked 文件；deck/草稿无站点 chrome 属 checker 范围蔓延）。
 """
 import json
 import re
+import subprocess
 import sys
 import xml.etree.ElementTree as ET
 from html import unescape
@@ -54,14 +60,45 @@ def check(name, ok, detail=""):
         print(f"[FAIL] {name}" + (f" — {detail}" if detail else ""))
 
 
+PUB_DIR_EXCLUDE = ("tools/", "docs/")   # checker 与夹具，非站点页面
+SITE_DIR_EXCLUDE = PUB_DIR_EXCLUDE + ("brand/", "redesign-20261230/", "plans/", "vote/")
+
+
+def _tracked_html():
+    """git tracked html = 公开部署面真源（Pages 部署的就是 tracked 文件）。
+    无 git 环境回退磁盘全扫（旧行为）。"""
+    try:
+        r = subprocess.run(["git", "-C", str(ROOT), "ls-files", "--", "*.html"],
+                           capture_output=True, text=True, timeout=10)
+        files = [l.strip() for l in r.stdout.splitlines() if l.strip()]
+        if files:
+            return files
+    except Exception:
+        pass
+    return [p.relative_to(ROOT).as_posix() for p in sorted(ROOT.rglob("*.html"))]
+
+
+def all_public_html():
+    """全部 tracked 公开页（内容类扫描用）。"""
+    return [r for r in _tracked_html()
+            if ".git" not in r and not r.startswith(PUB_DIR_EXCLUDE)]
+
+
 def rel_html_files():
-    files = []
-    for p in sorted(ROOT.rglob("*.html")):
-        r = p.relative_to(ROOT).as_posix()
-        if r.startswith(("tools/", "docs/")) or ".git" in r:
-            continue
-        files.append(r)
-    return files
+    """站点交付面（结构类检查用）：tracked html 再排除辅助目录（brand/ 品牌工作文件、
+    redesign-20261230/ 改版草稿+1280×720 one-pager deck——deck 无站点页脚/导航，跑 chrome
+    检查属范围蔓延、plans/ 台账、vote/ 内部选稿工具）；再排除 redirect-manifest 清单上的
+    跳转 stub（144 个 meta-refresh 页：结构检查交由 redirect-checks.py R 系专门验，
+    canonical/hreflang/address/email 对跳转页无意义）。"""
+    stubs = set()
+    mf = ROOT / "docs" / "geo" / "redirect-manifest.txt"
+    if mf.exists():
+        for line in mf.read_text(encoding="utf-8").splitlines():
+            line = line.strip()
+            if line:
+                stubs.add(line.lstrip("./"))
+    return [r for r in all_public_html()
+            if not r.startswith(SITE_DIR_EXCLUDE) and r not in stubs]
 
 
 def read(rel):
@@ -234,7 +271,7 @@ def c04_hreflang(files):
 
 
 # ---------- C05 address 口径 ----------
-def c05_address(files):
+def c05_address(files, pub):
     bad = []
     for rel in files:
         h = read(rel)
@@ -253,7 +290,14 @@ def c05_address(files):
         for t in banned:
             if t.lower() in h.lower():
                 hits.setdefault(rel, []).append(t)
-    check("C05 zero Shanghai-era wording anywhere (site-wide)", not hits,
+    banned = ["Shanghai", "上海", "Шанха", "Tianshan", "Changning", "长宁", "思创大厦"]
+    hits = {}
+    for rel in pub:
+        h = read(rel)
+        for t in banned:
+            if t.lower() in h.lower():
+                hits.setdefault(rel, []).append(t)
+    check("C05 zero Shanghai-era wording anywhere (site-wide, tracked pages)", not hits,
           "; ".join(f"{k}:{v}" for k, v in list(hits.items())[:5]))
 
 
@@ -280,14 +324,15 @@ def ld_types(html):
     return out
 
 
-def c07_jsonld(files):
+def c07_jsonld(files, pub):
     parse_bad = []
-    for rel in files:
+    for rel in pub:
         try:
             ld_blocks(read(rel))
         except json.JSONDecodeError as e:
             parse_bad.append(f"{rel}: {e}")
-    check("C07 all ld+json blocks parse as JSON", not parse_bad, "; ".join(parse_bad[:3]))
+    check("C07 all ld+json blocks parse as JSON (all tracked public pages)", not parse_bad,
+          "; ".join(parse_bad[:3]))
     for lang in ("", "cn/", "ru/"):
         rel = f"{lang}index.html"
         orgs = [n for n in _flatten(read(rel)) if n.get("@type") == "Organization"]
@@ -446,20 +491,64 @@ def c11_interlink(files):
           f"{len(broken)} dead: {broken[:5]}")
 
 
+# ---------- C12 llms.txt / llms-full.txt ----------
+def c12_llms():
+    lt, lf = ROOT / "llms.txt", ROOT / "llms-full.txt"
+    ok = lt.exists() and lf.exists()
+    check("C12 llms.txt + llms-full.txt exist at site root", ok)
+    if not ok:
+        return
+    lt_t, lf_t = lt.read_text(encoding="utf-8"), lf.read_text(encoding="utf-8")
+    check("C12 both files start with H1 title (llmstxt.org format)",
+          lt_t.lstrip().startswith("# ") and lf_t.lstrip().startswith("# "))
+    core = ["Zhejiang Summed Medtech", "浙江森迈合创医疗科技有限公司",
+            "浙ICP备2021012962号", "bd@summed-medtech.com", DOMAIN]
+    miss = [t for t in core if t not in lt_t or t not in lf_t]
+    check("C12 llms files carry legal entity + ICP + bd@ + production domain", not miss, str(miss))
+    tri = [f"{DOMAIN}/answers/", f"{DOMAIN}/cn/answers/", f"{DOMAIN}/ru/answers/"]
+    miss = [u for u in tri if u not in lt_t]
+    check("C12 llms.txt lists trilingual answers hubs (EN/CN/RU)", not miss, str(miss))
+    for name, t in (("llms.txt", lt_t), ("llms-full.txt", lf_t)):
+        hits = [tok for tok in FORBIDDEN if tok.lower() in t.lower()]
+        if re.search(r"\bNDA\b", t):
+            hits.append("NDA")
+        if re.search(r"\bFTO\b", t):
+            hits.append("FTO")
+        for m in re.finditer(r"DMF[^\n]{0,120}(approv|获批|批准)", t, re.I):
+            if not re.search(r"never as|cross-reference|covered by", m.group(0), re.I):
+                hits.append("DMF-as-approval")
+                break
+        check(f"C12 {name} forbidden tokens absent (same policy as pages)", not hits, str(hits))
+    bad = []
+    for name, t in (("llms.txt", lt_t), ("llms-full.txt", lf_t)):
+        for u in sorted(set(re.findall(r"https://www\.summed-medtech\.com/[^\s)\"'<>,;]*", t))):
+            path = u[len(DOMAIN):].split("#")[0].rstrip(".")
+            if path in ("", "/"):
+                continue
+            local = ROOT / path.lstrip("/")
+            if not local.exists() and not (local / "index.html").exists():
+                bad.append(f"{name} -> {path}")
+    check("C12 every summed-medtech.com URL in llms files resolves to a site file",
+          not bad, "; ".join(bad[:5]))
+
+
 def main():
     files = rel_html_files()
-    print(f"geo-checks @ {ROOT} — {len(files)} html files in scope\n")
+    pub = all_public_html()
+    print(f"geo-checks @ {ROOT} — {len(files)} site pages "
+          f"(+{len(pub)} tracked public pages for content scans)\n")
     c01_robots()
     c02_sitemap()
     c03_canonical(files)
     c04_hreflang(files)
-    c05_address(files)
+    c05_address(files, pub)
     c06_email(files)
-    c07_jsonld(files)
-    c08_forbidden(files)
-    c09_terminology(files)
+    c07_jsonld(files, pub)
+    c08_forbidden(pub)
+    c09_terminology(pub)
     c10_answer_hub(files)
     c11_interlink(files)
+    c12_llms()
     print(f"\n== GEO-CHECKS: {'ALL PASS' if not failures else f'{len(failures)} CHECK(S) FAILED'} "
           f"({passed} passed) ==")
     sys.exit(1 if failures else 0)
